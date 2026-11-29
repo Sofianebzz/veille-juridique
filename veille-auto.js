@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-11-28T16:31:43
+// Dernière collecte : 2026-11-29T16:39:27
 window.AUTO_VEILLE = [
   {
     id: "auto-1794935760-70",
@@ -59,6 +59,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-27",
     cat: "Jurisprudence",
     desc: "Après s'être déplacé à Metz, Nantes, et Pau en 2019, à Lyon en 2020, à Bourges en 2021, à Marseille et à Montpellier en 2022, à Bordeaux et à Douai en 2023, à Toulouse et à Rennes en 2024, Versailles en 2025, Mende en mai 2026, le Conseil constitutionnel a siégé une nouvelle fois hors de ses murs, l",
+    auto: true
+  },
+  {
+    id: "auto-1795970350-26",
+    title: "Modèle économique des réseaux de portage de la presse",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques.html",
+    source: "ARCEP",
+    date: "2026-11-26",
+    cat: "Plateformes",
+    desc: "L’Arcep et la direction générale des médias et des industries culturelles publient une étude du modèle économique des réseaux de portage de la presse réalisée par EY-Parthenon.",
     auto: true
   },
   {
@@ -791,15 +801,5 @@ window.AUTO_VEILLE = [
     desc: "La CNIL organise une nouvelle Journée RGPD à Poitiers le 1er décembre 2026. Cet évènement sera l’occasion d’échanger avec les acteurs du territoire sur les actualités en matière de protection des données personnelles et les enjeux concrets auxquels sont confrontés les professionnels.",
     auto: true
   },
-  {
-    id: "auto-1795883485-26",
-    title: "Un mois, deux juridictions : la cour administrative d’appel et le tribunal administratif de Nantes",
-    url: "http://www.conseil-etat.fr/actualites/un-mois-deux-juridictions-la-cour-administrative-d-appel-et-le-tribunal-administratif-de-nantes2",
-    source: "Conseil d'État",
-    date: "2026-10-19",
-    cat: "Jurisprudence",
-    desc: "Les 12 et 13 octobre 2026, la cour administrative d’appel et le tribunal administratif de Nantes ont accueilli le vice-président du Conseil d’État, Marc Guillaume, dans le cadre de ses rencontres mensuelles dans les juridictions administratives. L’occasion de revenir sur l’activité des deux juridict",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-11-28T16:31:43";
+window.AUTO_VEILLE_UPDATED = "2026-11-29T16:39:27";

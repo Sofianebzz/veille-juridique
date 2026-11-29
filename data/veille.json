@@ -60,6 +60,16 @@
     "auto": true
   },
   {
+    "id": "auto-1795970350-26",
+    "title": "Modèle économique des réseaux de portage de la presse",
+    "url": "https://www.arcep.fr/actualites/actualites-et-communiques.html",
+    "source": "ARCEP",
+    "date": "2026-11-26",
+    "cat": "Plateformes",
+    "desc": "L’Arcep et la direction générale des médias et des industries culturelles publient une étude du modèle économique des réseaux de portage de la presse réalisée par EY-Parthenon.",
+    "auto": true
+  },
+  {
     "id": "auto-1795801541-44",
     "title": "CEDPO Webinar – Light Speed or the Right Speed?",
     "url": "https://cedpo.eu/cedpo-webinar-light-speed-or-the-right-speed/",
@@ -787,16 +797,6 @@
     "date": "2026-10-20",
     "cat": "RGPD",
     "desc": "La CNIL organise une nouvelle Journée RGPD à Poitiers le 1er décembre 2026. Cet évènement sera l’occasion d’échanger avec les acteurs du territoire sur les actualités en matière de protection des données personnelles et les enjeux concrets auxquels sont confrontés les professionnels.",
-    "auto": true
-  },
-  {
-    "id": "auto-1795883485-26",
-    "title": "Un mois, deux juridictions : la cour administrative d’appel et le tribunal administratif de Nantes",
-    "url": "http://www.conseil-etat.fr/actualites/un-mois-deux-juridictions-la-cour-administrative-d-appel-et-le-tribunal-administratif-de-nantes2",
-    "source": "Conseil d'État",
-    "date": "2026-10-19",
-    "cat": "Jurisprudence",
-    "desc": "Les 12 et 13 octobre 2026, la cour administrative d’appel et le tribunal administratif de Nantes ont accueilli le vice-président du Conseil d’État, Marc Guillaume, dans le cadre de ses rencontres mensuelles dans les juridictions administratives. L’occasion de revenir sur l’activité des deux juridict",
     "auto": true
   }
 ]

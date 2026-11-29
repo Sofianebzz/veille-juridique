@@ -1,6 +1,376 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-11-28T16:31:46
+// Dernière collecte : 2026-11-29T16:39:31
 window.AUTO_TECH = [
+  {
+    id: "tech-1795970368-0",
+    title: "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+    url: "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+    source: "The Verge",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here, but [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-1",
+    title: "Iran reportedly used Starlink in war with US",
+    url: "https://www.theverge.com/science/1045688/iran-starlink-war",
+    source: "The Verge",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those [&#8230;",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-2",
+    title: "The best Cyber Monday deals on our favorite smart home gear",
+    url: "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+    source: "The Verge",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-3",
+    title: "The tech blogger’s portable espresso grinder of choice is on sale",
+    url: "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+    source: "The Verge",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-4",
+    title: "GTA VI’s Instagram clone is a time waster that’s worth your time",
+    url: "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+    source: "The Verge",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-5",
+    title: "The AO3 outage that threw the fanfic world into chaos",
+    url: "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+    source: "The Verge",
+    date: "2026-11-29",
+    cat: "IA & Modèles",
+    desc: "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-8",
+    title: "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    url: "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    source: "TechCrunch",
+    date: "2026-11-29",
+    cat: "Startups & VC",
+    desc: "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-39",
+    title: "Bose QuietComfort : Amazon sort un tarif meurtrier sur le casque à J-1 de la fin du Black Friday",
+    url: "https://www.01net.com/bons-plans/bose-quietcomfort-amazon-sort-un-tarif-meurtrier-sur-le-casque-a-j-1-de-la-fin-du-black-friday.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "La folie du Black Friday détruit tout sur son passage, même le prix de cet excellent casque sans fil Bose à réduction de bruit active.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-40",
+    title: "À seulement 124€, la Forerunner 55 est la montre qui fera plaisir à coup sûr à Noël",
+    url: "https://www.01net.com/bons-plans/a-seulement-124e-la-forerunner-55-est-la-montre-qui-fera-plaisir-a-coup-sur-a-noel.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Si vous avez un budget ultra short après avoir fait votre shopping de Noël, mais que vous souhaitez quand même vous faire plaisir, cette montre connectée GPS multisports qui surveille vos constantes, suit votre sommeil et vous aide à vous préparer au mieux pour un semi-marathon est à prix éclaté pour le Black Friday.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-41",
+    title: "2x moins cher que les AirPods Max, la réf ultime des casques Sony tape droit dans le mille (-41%)",
+    url: "https://www.01net.com/bons-plans/2x-moins-cher-que-les-airpods-max-la-ref-ultime-des-casques-sony-tape-droit-dans-le-mille-41.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Le WH-1000XM6, dernier casque haut de gamme sans fil de Sony, a droit à un rabais fou pendant le Black Friday. On ne l'a jamais vu affiché à un prix aussi avantageux sur Amazon.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-42",
+    title: "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
+    url: "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "IA & Modèles",
+    desc: "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-43",
+    title: "Noël, ski, chocolat… les pirates connaissent ces mots de passe aussi bien que le Père Noël",
+    url: "https://www.01net.com/actualites/noel-ski-chocolat-les-pirates-connaissent-ces-mots-de-passe-aussi-bien-que-le-pere-noel.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Un éditeur suédois de solutions de cybersécurité a cherché des références à Noël et à l'hiver dans plus de 260 millions de mots de passe compromis cette année. Le résultat prête à sourire, mais il rappelle surtout qu'un mot de passe facile à retenir est aussi facile à deviner.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-44",
+    title: "Pourquoi prendre une Apple Watch Ultra à 899 € quand la Garmin fēnix 8 est à 530 € ?",
+    url: "https://www.01net.com/bons-plans/pourquoi-prendre-une-apple-watch-ultra-a-899-e-quand-la-garmin-fenix-8-est-a-530-e.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Cette montre connectée dispose de caractéristiques premium et d'une autonomie nettement supérieure à toutes les montres auxquelles elle se frotte. Alors qu'elle vaut 799 euros en temps normal, cette chute de prix au Black Friday la rend beaucoup plus abordable. C'est le moment d'en profiter !",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-45",
+    title: "GP du Qatar 2026 : comment regarder la course de F1 en direct et en streaming gratuit ?",
+    url: "https://www.01net.com/actualites/gp-du-qatar-2026-comment-regarder-la-course-de-f1-en-direct-et-en-streaming-gratuit.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Dimanche à 17 h, la F1 dispute à Lusail son avant-dernier Grand Prix de 2026. Et si vous le regardiez en direct sans abonnement, depuis votre canapé ?",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-46",
+    title: "Et si votre télé tournait une série sur vous grâce à l’IA ? L’étonnant projet de Google",
+    url: "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Un brevet déposé en 2025 décrit une chaîne de télévision générée par IA, nourrie de votre visage, de votre voix et de vos données. Avec de la publicité insérée directement dans vos propres aventures.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-47",
+    title: "Black Friday : LEGO dans tous ses états, 7 deals FOUS qui disparaissent lundi soir ⚡️",
+    url: "https://www.01net.com/bons-plans/black-friday-lego-dans-tous-ses-etats-7-deals-fous-qui-disparaissent-lundi-soir.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Star Wars, Pokémon, Harry Potter, Le Seigneur des Anneaux, Marvel, Jurassic World… Difficile de ne pas retrouver une licence qui couvre une passion ou un souvenir dans notre sélection LEGO pour les dernières heures du Black Friday.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-48",
+    title: "Black Friday finit demain, pourtant le Pixel 11 Pro se prend quand même une ristourne : il est à 893€",
+    url: "https://www.01net.com/bons-plans/black-friday-finit-demain-pourtant-le-pixel-11-pro-se-prend-quand-meme-une-ristourne-il-est-a-893e.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Le Pixel 11 Pro est un smartphone haut de gamme, c'est le modèle de la dernière génération de Google. Ses qualités principales sont la photo, les performances et les fonctionnalités d'IA qui accompagnent Android. Si Amazon termine son Black Friday lundi au soir, il ne se gêne pas pour passer ce modèle à -25%.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-49",
+    title: "Déjà plus avantageux qu’à l’unité, ce lot de 4 AirTags dégringole de -29% pour finir Black Friday",
+    url: "https://www.01net.com/bons-plans/deja-plus-avantageux-que-lunite-le-lot-de-4-airtags-voit-son-prix-degringoler-au-black-friday.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Vous êtes du genre à perdre souvent vos clés ? Avec ce petit traceur d'objets made by Apple, c'est fini. En ce moment, Amazon vous permet de faire le plein à prix malin : pour 4 achetés, vous en avez un offert.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-50",
+    title: "Que signifie l’icône de satellite qui s’affiche parfois en haut de votre iPhone ?",
+    url: "https://www.01net.com/astuces/que-signifie-licone-de-satellite-qui-saffiche-parfois-en-haut-de-votre-iphone.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Votre iPhone peut dans certaines situations afficher le logo d’un satellite dans la barre de statut de votre iPhone. Ce symbole, qui a une signification bien particulière, pourrait même vous sauver la vie.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-51",
+    title: "Recalé au contrôle technique, il utilise l’IA pour pirater sa vieille Jeep de 1994",
+    url: "https://www.01net.com/actualites/recale-controle-technique-utilise-ia-pour-pirater-vieille-jeep-1994-passe-contre-visite-haut-la-main.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Startups & VC",
+    desc: "Une vieille Jeep échouant au test antipollution du contrôle technique, c’est assez prévisible. Un Américain ne s’est pourtant pas dégonflé et a piraté le calculateur de son véhicule à l’aide de l’intelligence artificielle. Résultat, un examen décroché haut la main !",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-52",
+    title: "Microsoft fait fort pour clôturer Black Friday, il envoie -350€ sur sa Surface Pro 12",
+    url: "https://www.01net.com/bons-plans/microsoft-fait-fort-pour-cloturer-black-friday-il-envoie-350e-sur-sa-surface-pro-12.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Si vous souhaitez vous équiper d'une tablette performante, cette offre du Black Friday tombe à pic et vous permet de réaliser de grosses économies qui pourront être mises ailleurs, comme dans des cadeaux de Noël.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-53",
+    title: "Dyson V10 : Amazon dégaine un prix dingue, le stock va partir à mille à l’heure ⚡️",
+    url: "https://www.01net.com/bons-plans/dyson-v10-amazon-degaine-un-prix-dingue-le-stock-va-partir-a-mille-a-lheure.html",
+    source: "01net",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "Le Dyson V10 Cyclone est un aspirateur balai sans fil et sans sac. Capable de se transformer en aspirateur à main, il mise sur sa polyvalence, son format compact et ses technologies d'aspiration. Avec Black Friday, son tarif tombe sous la barre de 330 euros sur Amazon, c'est exceptionnel, mais soyez rapide à cause des stocks limités.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-64",
+    title: "Un dragon, six lignées et des idées abandonnées : Ankama nous raconte la création des Bellaphones de Dofus",
+    url: "https://www.numerama.com/pop-culture/2363911-un-dragon-six-lignees-et-des-idees-abandonnees-ankama-nous-raconte-la-creation-des-bellaphones-de-dofus.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Un dragon, six lignées et une exigence : rester accessible. Pour créer les Bellaphones, la vingtième classe de Dofus, Ankama a multiplié les versions et renoncé à certaines idées. Deux de ses concepteurs nous racontent les coulisses de ce chantier.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-65",
+    title: "Et si GTA 6 était aussi un formidable outil de création artistique ? Ces joueurs repoussent les limites du jeu grâce à son mode photo",
+    url: "https://www.numerama.com/pop-culture/2386555-et-si-gta-6-etait-aussi-un-formidable-outil-de-creation-artistique-ces-joueurs-repoussent-les-limites-du-jeu-grace-a-son-mode-photo.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Avec son monde ouvert ultra-détaillé et son Mode Photo particulièrement complet, GTA 6 est aussi un formidable terrain de création artistique. Sur les réseaux sociaux, des joueuses et des joueurs, également photographes IRL, immortalisent Leonida et ses habitants. Et le résultat est magnifique.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-66",
+    title: "Pour le Black Friday, Cdiscount retire 40 € au SSD de SanDisk qui s’aimante au dos de votre smartphone",
+    url: "https://www.numerama.com/tech/2386807-pour-le-black-friday-cdiscount-retire-40-e-au-ssd-de-sandisk-qui-saimante-au-dos-de-votre-smartphone.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "[Deal du jour] En plein Black Friday, Cdiscount fait baisser le prix du SSD Creator Phone de SanDisk. Ce petit disque externe se fixe au dos d'un iPhone par aimant, et il passe à 159,99 € au lieu de 199,99 €.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-67",
+    title: "Le loup mal-aimé d’Intermarché est de retour : découvrez le teaser de la publicité de Noël 2026",
+    url: "https://www.numerama.com/politique/2387271-le-loup-mal-aime-dintermarche-est-de-retour-decouvrez-le-teaser-de-la-publicite-de-noel-2026.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Intermarché a dévoilé ce samedi 28 novembre 2026 le teaser de sa nouvelle publicité de Noël, qui marque le retour très attendu de son loup « mal-aimé ». L'an dernier, le personnage de ce conte de Noël publicitaire avait ému une bonne partie d'Internet.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-68",
+    title: "La visualisation du Tesla FSD interdite en Europe, un prix de la recharge imbattable chez Auchan et le véhicule autonome n’aurait aucun avenir : le récap Vroom de la semaine",
+    url: "https://www.numerama.com/vroom/2386921-la-visualisation-du-tesla-fsd-interdite-en-europe-un-prix-de-la-recharge-imbattable-chez-auchan-et-le-vehicule-autonome-naurait-aucun-avenir-le-recap-vroom-de-la-semaine.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Big Tech",
+    desc: "À la une sur Vroom cette semaine : la nouvelle visualisation du FSD v15 de Tesla a toutes les chances d’être interdite en Europe, Le Plein dégaine la recharge la moins chère de France pour Noël à 0,09 cts/kWh et un journaliste démonte en direct à la TV la voiture autonome.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-69",
+    title: "Pommes de terre toxiques en supermarché, 1 million de satellites SpaceX en orbite, El Niño en 2027 – le récap’ sciences de la semaine",
+    url: "https://www.numerama.com/sciences/2386641-pommes-de-terre-toxiques-en-supermarche-1-million-de-satellites-spacex-en-orbite-el-nino-en-2027-le-recap-sciences-de-la-semaine.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Des pommes de terre vendues chez Auchan, Leclerc ou Lidl sont devenues naturellement toxiques. La FCC a autorisé SpaceX à déployer jusqu’à 1 million de satellites en orbite. Un climatologue nous explique à quoi s'attendre pour El Niño en 2027. C'est le récap' sciences de la semaine !",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-70",
+    title: "L’iPhone fête ses 19 ans en France… et il ne fonctionnera plus dans deux semaines",
+    url: "https://www.numerama.com/tech/2386125-liphone-fete-ses-19-ans-en-france-et-il-ne-fonctionnera-plus-dans-deux-semaines.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "Le 29 novembre 2007, l'iPhone arrivait en France en exclusivité chez Orange. Le smartphone qui allait tout changer avait une grosse limite : il ne fonctionnait qu'en 2G. 19 ans plus tard, cette limite le condamne. Dans quelques jours, il ne pourra plus téléphoner.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-71",
+    title: "Le paradoxe français : BYD, d’ennemie à sauveur de l’automobile nationale",
+    url: "https://www.numerama.com/vroom/2386573-le-paradoxe-francais-byd-dennemie-a-sauveur-de-lautomobile-nationale.html",
+    source: "Numerama",
+    date: "2026-11-29",
+    cat: "Numérique & Société",
+    desc: "BYD en Moselle, c'est peut-être 900 emplois sauvés. Mais à quel prix pour notre souveraineté industrielle ? L'usine de Hambach était au coeur de l'édito de la newsletter Watt Else du 26 novembre 2026.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-6",
+    title: "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    url: "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    source: "The Verge",
+    date: "2026-11-28",
+    cat: "Big Tech",
+    desc: "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-7",
+    title: "A tech girlie’s Black Friday guide to fabulous nails",
+    url: "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    source: "The Verge",
+    date: "2026-11-28",
+    cat: "Big Tech",
+    desc: "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-9",
+    title: "Iran reportedly used Starlink in military operations against U.S.",
+    url: "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    source: "TechCrunch",
+    date: "2026-11-28",
+    cat: "Big Tech",
+    desc: "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-10",
+    title: "Anthropic denies that Claude is ‘trained to sabotage work’",
+    url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    source: "TechCrunch",
+    date: "2026-11-28",
+    cat: "IA & Modèles",
+    desc: "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-11",
+    title: "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    url: "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    source: "TechCrunch",
+    date: "2026-11-28",
+    cat: "IA & Modèles",
+    desc: "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-72",
+    title: "Les Anneaux de pouvoir saison 3 : pourquoi la scène du Balrog fait hurler une partie des fans",
+    url: "https://www.numerama.com/pop-culture/2385665-les-anneaux-de-pouvoir-saison-3-pourquoi-la-scene-du-balrog-fait-hurler-une-partie-des-fans.html",
+    source: "Numerama",
+    date: "2026-11-28",
+    cat: "Big Tech",
+    desc: "Une séquence enflamme la communauté du Seigneur des Anneaux depuis la mise en ligne, ce mercredi 25 novembre 2026, de l’épisode 7 de la saison 3 des Anneaux de pouvoir sur Prime Video. La série d’Amazon s’attire les foudres d’une partie des fans, lettre de J.R.R. Tolkien à l’appui, au sujet du Balrog.",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-73",
+    title: "Essai McLaren Artura : l’électrique en fait une meilleure supercar, mais la marque ne veut pas aller plus loin",
+    url: "https://www.numerama.com/vroom/2384895-essai-mclaren-artura-lelectrique-en-fait-une-meilleure-supercar-mais-la-marque-ne-veut-pas-aller-plus-loin.html",
+    source: "Numerama",
+    date: "2026-11-28",
+    cat: "Numérique & Société",
+    desc: "Sur la piste de Dunsfold, ancien terrain de jeu de Top Gear, nous avons testé l'Artura, la supercar hybride rechargeable de McLaren. Son moteur électrique gomme le temps de réponse des turbos et rend la voiture plus vive et plus lisible. Pourtant, selon son ingénieur en chef, les clients de ce niveau veulent le drame d'un moteur thermique, pas celu",
+    auto: true
+  },
   {
     id: "tech-1795883503-0",
     title: "Police reportedly turn water cannons on protesters outside Meta offices in India",
@@ -312,6 +682,106 @@ window.AUTO_TECH = [
     auto: true
   },
   {
+    id: "tech-1795970368-74",
+    title: "Carte bancaire : qui connaît vraiment votre code PIN ?",
+    url: "https://next.ink/228974/carte-bancaire-qui-connait-vraiment-votre-code-pin/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Numérique & Société",
+    desc: "Beaucoup de questions simples appellent des réponses complexes, surtout quand on touche à la cryptographie, domaine qui ne tolère aucun raccourci ou approximation. Une question simple qui peut venir à l’esprit en étrennant sa nouvelle carte de paiement est : les banques disent ne pas connaître mon code PIN, mais un grand nombre d’entre elles [&#823",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-75",
+    title: "☕️ X met enfin en place des contrôles parentaux",
+    url: "https://next.ink/brief-article/x-met-enfin-en-place-des-controles-parentaux/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Big Tech",
+    desc: "Mieux vaut tard que jamais, X (anciennement Twitter) a mis en place des contrôles parentaux pour les utilisateurs mineurs de 13 à 17 ans. Le réseau social d&#8217;Elon Musk n&#8217;est vraiment pas destiné aux enfants ou aux ados, entre les discours de haine, la génération d&#8217;images à caractère sexuel non consenties, la désinformation ou encor",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-76",
+    title: "Ariane succède officiellement à la DINUM et pourra imposer ses outils aux ministères",
+    url: "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Hardware",
+    desc: "Le décret officialisant la transformation de la DINUM en une nouvelle autorité nommée Ariane a été publié au Journal officiel. Cette « autorité de référence de l&#8217;intelligence artificielle et du numérique de l&#8217;État&#160;» aura des pouvoirs élargis, dont celui d&#8217;imposer aux ministères une liste d&#8217;outils qu&#8217;elle mettra à ",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-77",
+    title: "Olala ! On a testé des IA génératives sur CPU, avec 5 machines et plus de 1 000 prompts",
+    url: "https://next.ink/268574/olala-on-a-teste-des-ia-generatives-sur-cpu-avec-5-machines-et-plus-de-1-000-prompts/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "IA & Modèles",
+    desc: "Combien de tokens par seconde est capable de générer Olala sur un processeur ? Nous l’avons mesuré sur cinq machines. Nous avons également comparé Olala à six autres modèles, toujours sur un CPU. Next vous propose enfin un petit outil dans le navigateur pour comparer visuellement la vitesse d’affichage des réponses des LLM. Olala est [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-78",
+    title: "#Nextquick : comment fonctionnent les IA génératives, en 5 minutes",
+    url: "https://next.ink/270502/nextquick-comment-fonctionnent-les-ia-generatives-en-5-minutes/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Numérique & Société",
+    desc: "Une IA générative, comment ça marche ? Sans trop entrer dans les détails techniques, Next vous explique le cheminement, d’un modèle vierge à qui il faut tout apprendre, à l’inférence et aux agents. Vous avez 5-10 minutes devant vous ? Les IA, et maintenant les IA génératives, on les connaît bien chez Next pour les [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-79",
+    title: "La faille NFS2ROOT permet de prendre le contrôle de NAS et nœuds Kubernetes",
+    url: "https://next.ink/270556/la-faille-nfs2root-permet-de-prendre-le-controle-de-nas-et-noeuds-kubernetes/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Open Source",
+    desc: "La vulnérabilité CVE-2026-99362, surnommée NFS2ROOT et corrigée le 19 novembre, permet à n&#8217;importe quel client qui atteint le port 2049 d&#8217;un serveur NFS Linux d&#8217;écrire dans la mémoire du noyau, sans s&#8217;authentifier. Présente depuis 12 ans dans le noyau, elle a été repérée la première fois par un chercheur de l’ANSSI, Jérémy J",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-80",
+    title: "Messages sexuels et chantage affectif : Apple retire le chatbot Talkie de l’App Store",
+    url: "https://next.ink/270438/messages-sexuels-et-chantage-affectif-apple-retire-le-chatbot-talkie-de-lapp-store/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Big Tech",
+    desc: "Apple a retiré Talkie de l’App Store après une enquête révélant des échanges à caractère sexuel ou abusif entre ses chatbots et des mineurs. Les documents de MiniMax, l’entreprise qui développe l’application, montrent comment elle a cherché à renforcer l’attachement des utilisateurs à leurs compagnons virtuels pour les faire parler plus longtemps. ",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-81",
+    title: "☕️ SAP envisage jusqu’à 10 000 suppressions de postes au nom de la transformation par l’IA",
+    url: "https://next.ink/brief-article/sap-envisage-jusqua-10-000-suppressions-de-postes-au-nom-de-la-transformation-par-lia/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Numérique & Société",
+    desc: "Le géant allemand du logiciel SAP envisage une restructuration qui pourrait conduire à la suppression de 10 000 postes, soit environ 9 % de son effectif global (plus de 110 000 salariés dans le monde). L&#8217;information, révélée jeudi 26 novembre par Bloomberg, n&#8217;a pas été confirmée par l&#8217;éditeur. «&#160;SAP revoit en permanence son o",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-82",
+    title: "Ubisoft mise sur l’IA pour tester plus vite ses idées de jeux",
+    url: "https://next.ink/270479/ubisoft-mise-sur-lia-pour-tester-plus-vite-ses-idees-de-jeux/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Numérique & Société",
+    desc: "Chez Ubisoft, les équipes qui présentent un nouveau jeu seraient invitées à expliquer comment l’IA générative pourrait accélérer le développement. Si elles veulent s’en passer, elles doivent aussi s’en expliquer. L’éditeur assure que chaque équipe reste libre de décider. À l&#8217;instar d&#8217;une bonne partie de l&#8217;industrie, Ubisoft explor",
+    auto: true
+  },
+  {
+    id: "tech-1795970368-83",
+    title: "☕️ WhatsApp va vendre des forfaits de données pour les voyages à l’étranger",
+    url: "https://next.ink/brief-article/whatsapp-va-vendre-des-forfaits-de-donnees-pour-les-voyages-a-letranger/",
+    source: "Next.ink",
+    date: "2026-11-27",
+    cat: "Big Tech",
+    desc: "Kunal Shah, responsable de WhatsApp depuis le mois de juin, a de la suite dans les idées. L&#8217;entrepreneur indien a fondé la société de services financiers CRED, pour laquelle Meta a procédé à une levée de fonds. Son profil fintech rejaillit sur la messagerie : le système de paiement actuellement disponible dans quelques pays (dont [&#8230;]",
+    auto: true
+  },
+  {
     id: "tech-1795883503-62",
     title: "Les Anneaux de pouvoir : pourquoi Sauron a-t-il pris cette décision surprise à la fin de la saison 3 ?",
     url: "https://www.numerama.com/pop-culture/2386767-les-anneaux-de-pouvoir-pourquoi-sauron-a-t-il-pris-cette-decision-surprise-a-la-fin-de-la-saison-3.html",
@@ -331,475 +801,5 @@ window.AUTO_TECH = [
     desc: "Black Friday is one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised the cost of some of its most popular gear. Some [&#8230;]",
     auto: true
   },
-  {
-    id: "tech-1795801563-1",
-    title: "You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24",
-    url: "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Big Tech",
-    desc: "If you’re picking up any gifts that require AA batteries, it’s not a bad idea to buy a set you can keep using long after the holidays. Thankfully, you can currently get a 12-pack of Zepath’s rechargeable 3,000mWh AAs on Amazon with a charger for $23.99 ($8 off) for Black Friday, which is a new [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-2",
-    title: "Apple’s AirPods Pro 3 are a whopping $100 off for Black Friday",
-    url: "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Big Tech",
-    desc: "The AirPods Pro 3 are cheaper than ever. Despite receiving an early discount last week, Apple’s latest flagship wireless earbuds are still on sale for just $149 at Amazon, Best Buy, and Walmart. They originally sold for $249, but are commonly available for $199 outside major deal events. The best price that we’ve previously seen [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-3",
-    title: "Buying a laptop right now is rough, but these Black Friday deals help",
-    url: "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last-gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. But thankfully, Black Friday can offer a tiny [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-4",
-    title: "The absolute best Black Friday deals we’ve found (so far)",
-    url: "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "This year’s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can’t guarantee a deal you’ve had [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-5",
-    title: "Android’s DIY widgets are a bit of vibe-coding fun",
-    url: "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-6",
-    title: "This gaming mouse should be a Logitech-killer, but it has one big flaw",
-    url: "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "When Keychron announced its $90 G6 HE gaming mouse, I immediately thought, \"Cool! A cheaper alternative to the pricey $180 Logitech G Pro X2 Superstrike.\" Logitech's innovation with the Superstrike is using magnetic Hall effect switches for a user-adjustable mouse click depth, with haptic vibrations mimicking the tactile click feel. The Keychron G6",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-7",
-    title: "Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending",
-    url: "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
-    source: "The Verge",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "In most Grand Theft Auto games, and most open-world games for that matter, the world is left open for you to explore once the credits roll. It could be Los Santos or a twisted take on Manhattan, but the idea is that the main story is just one part of the experience. After that's done, [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-19",
-    title: "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    url: "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    source: "MIT Tech Review",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 3",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-20",
-    title: "Our 2027 Innovators Under 35 competition is now open",
-    url: "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-    source: "MIT Tech Review",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engineering solutions to some of&#",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-21",
-    title: "How cutting-edge prosthetics can help probe the human mind",
-    url: "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    source: "MIT Tech Review",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking&#8230;",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-27",
-    title: "Redmi Pad 2 : à -62% pour le Black Friday cette tablette Xiaomi offre un rapport qualité-prix dingue",
-    url: "https://www.01net.com/bons-plans/redmi-pad-2-a-62-pour-le-black-friday-cette-tablette-xiaomi-offre-un-rapport-qualite-prix-dingue.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "À l'occasion du Black Friday, les bonnes affaires s'enchaînent sur AliExpress et cette tablette passe notamment à un tarif extra.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-28",
-    title: "DJI dégaine une offre choc sur l’Osmo Action 5 Pro : le stock part à mille à l’heure (-42%)",
-    url: "https://www.01net.com/bons-plans/dji-degaine-une-offre-choc-sur-losmo-action-5-pro-le-stock-part-a-mille-a-lheure-42.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "La DJI Osmo Action 5 Pro est une caméra d'action qui est solide et compact. Avec son petit format, elle vous accompagne partout et capte des images de qualité. Surtout, elle se paye une ristourne de -22% chez AliExpress pour Black Friday, c'est l'occasion rêvée pour la commander.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-29",
-    title: "Prix dérisoire sur ce Tineco qui aspire et lave vos sols en même temps (-64%) ✨",
-    url: "https://www.01net.com/bons-plans/prix-derisoire-sur-ce-tineco-qui-aspire-et-lave-vos-sols-en-meme-temps-64-%e2%9c%a8.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Le Tineco Floor One S6 Stretch Lite est un aspirateur laveur 3-en-1. Non seulement il aspire la poussière et lave le sol en même temps, mais il se dote aussi d'un mode d'auto-nettoyage. De plus, il peut s'incliner fortement pour passer sous les meubles. L'appareil revient à un prix dérisoire au Black Friday avec cette ristourne chez AliExpress.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-30",
-    title: "Plots de chantier, jets d’œufs : pas encore arrivés chez nous, les robotaxis ont la vie dure",
-    url: "https://www.01net.com/actualites/plots-de-chantier-jets-doeufs-pas-encore-arrives-chez-nous-les-robotaxis-ont-la-vie-dure.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "À Denver, un seul homme a visé les voitures sans conducteur de Waymo au moins 30 fois, œufs et plots de chantier à l'appui. La justice locale a tranché, et aucun robotaxi ne roule encore en France.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-31",
-    title: "Forerunner 255 : ce n’est pas une blague, la montre sport GPS Garmin s’écrase à -56%",
-    url: "https://www.01net.com/bons-plans/forerunner-255-ce-nest-pas-une-blague-la-montre-sport-gps-garmin-secrase-a-56.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Hardware",
-    desc: "La Forerunner 255 est une des montres les plus connues de la gamme de Garmin. Elle s'adresse à un public sportif de tous les niveaux avec le suivi des performances, mais aussi de la santé et du bien-être. Pour Black Friday, elle est ciblée par un deal en or sur AliExpress, ne le manquez pas.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-32",
-    title: "Le Tineco Floor One S9 Master tombe à -55% : le luxe devient accessible le temps du Black Friday",
-    url: "https://www.01net.com/bons-plans/le-tineco-floor-one-s9-master-tombe-a-55-le-luxe-devient-accessible-le-temps-du-black-friday.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Le Tineco Floor One S9 Master est l'un des tout derniers balais aspirateurs laveurs de la marque. Puissant, pliable et maniable, il va grandement vous faciliter la vie pendant le ménage. Et pour ce qui est de son prix, AliExpress s'en occupe !",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-33",
-    title: "GTA 6 sur PC : les 60 FPS sont atteints, mais il y a un gros problème",
-    url: "https://www.01net.com/actualites/gta-6-sur-pc-les-60-fps-sont-atteints-mais-il-y-a-un-gros-probleme.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Des développeurs seraient parvenus à faire tourner GTA 6 sur PC à 60 FPS. Cependant, la réalité est moins impressionnante. Lors des phases de gameplay, le jeu stagne toujours aux alentours des 20 FPS. Attention également aux fausses informations qui circulent actuellement sur les réseaux sociaux.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-34",
-    title: "Carburant à 2 € le litre : cette trottinette électrique à 95 € vous évite la pompe (pour les petits trajets) 👌",
-    url: "https://www.01net.com/bons-plans/carburant-a-2-e-le-litre-cette-trottinette-electrique-a-95-e-vous-evite-la-pompe-pour-les-petits-trajets.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "La Todimart T3 est idéale pour les petits trajets du quotidien en ville. Avec la remise dont elle fait l'objet en ce moment au Black Friday, il n'y a clairement pas de moyen de transport plus économique.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-35",
-    title: "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
-    url: "https://www.01net.com/actualites/anthropic-a-trouve-le-moyen-de-pieger-un-claude-desobeissant.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "IA & Modèles",
-    desc: "Anthropic a conçu Siren, un piège destiné à ses propres IA, en cas de problème. L'outil doit venir vérifier si un agent IA, comme Claude, est tenté d’enfreindre ses propres règles quand l'occasion se présente.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-36",
-    title: "Pour Black Friday, ce VPN est gratuit à vie et illimité en data",
-    url: "https://www.01net.com/bons-plans/pour-black-friday-ce-vpn-est-gratuit-a-vie-et-illimite-en-data.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Pendant que tout le monde affiche des comptes à rebours sur les offres VPN, celui d'Avast maintient sa promesse : 100% gratuit, sans carte bancaire et à vie. C'est une nouvelle solution que l'éditeur a sorti au courant du mois de novembre pour séduire de nouveaux clients. C'est 0 euro et c'est totalement transparent.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-37",
-    title: "Switch 2 Édition Zelda : le vrai deal ici n’est pas le prix, c’est le stock (galère à trouver)​",
-    url: "https://www.01net.com/bons-plans/switch-2-edition-zelda-le-vrai-deal-ici-nest-pas-le-prix-cest-le-stock-galere-a-trouver.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Quel parcours du combattant pour mettre la main sur la Switch 2 Edition 40e anniversaire de Zelda ! Quand on la trouve, le prix proposé par les revendeurs est franchement abusé. Par chance, AliExpress permet de s'en équiper pour un tarif bien plus raisonnable.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-38",
-    title: "Black Friday : Zendure casse les prix de ses kits solaires (jusqu’à -880€)",
-    url: "https://www.01net.com/bons-plans/black-friday-zendure-casse-les-prix-de-ses-kits-solaires-jusqua-880e.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Le Black Friday bat son plein et Zendure en profite pour proposer des réductions exceptionnelles sur ses solutions de stockage d’énergie. Le constructeur propose jusqu’à 880 euros de remise, alors, c’est sans aucun doute le moment idéal pour s’équiper à moindre frais.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-39",
-    title: "Passer à l’IA en mode pro sans savoir coder : ce VPS Hostinger coûte moins de 5 € par mois",
-    url: "https://www.01net.com/bons-plans/passer-a-lia-en-mode-pro-sans-savoir-coder-ce-vps-hostinger-coute-moins-de-5-e-par-mois.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Jusqu'au Cyber Monday, le VPS d'Hostinger descend à 4,94 € par mois et s'installe en un clic, de quoi profiter d'agents IA même sans savoir coder.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-40",
-    title: "Meta Quest 3S : si la VR vous tente, c’est le casque à avoir, surtout avec ce deal (-30%) 💥",
-    url: "https://www.01net.com/bons-plans/meta-quest-3s-si-la-vr-vous-tente-cest-le-casque-a-avoir-surtout-avec-ce-deal-30.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Big Tech",
-    desc: "Le Meta Quest 3S est un casque de réalité mixte, notamment de réalité virtuelle. C'est une alternative au Quest 3 qui se veut plus cher, il fait quelques compromis tout en misant un excellent rapport qualité-prix. C'est encore mieux avec ce deal flash sur AliExpress, car son prix tombe de -37% pour Black Friday.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-41",
-    title: "Rachat de SFR : des centaines de magasins franchisés portent plainte contre l’opérateur",
-    url: "https://www.01net.com/actualites/rachat-de-sfr-des-centaines-de-magasins-franchises-portent-plainte-contre-loperateur.html",
-    source: "01net",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "L’association représentant les franchisés de SFR attaque l’opérateur en justice, estimant que le projet de rachat a fragilisé son réseau de boutiques. Elle réclame un rééquilibrage des contrats et une indemnisation pour les préjudices subis par ses membres.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-42",
-    title: "SAP piraté : GitHub au cœur d’un incident de sécurité",
-    url: "https://www.silicon.fr/cybersecurite-1371/sap-pirate-github-au-coeur-dun-incident-de-securite-230722",
-    source: "Silicon.fr",
-    date: "2026-11-27",
-    cat: "Open Source",
-    desc: "SAP confirme un incident de sécurité touchant son environnement de développement GitHub, sans preuve à ce stade d’accès non autorisé aux données de ses clients. The post SAP piraté : GitHub au cœur d’un incident de sécurité appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-43",
-    title: "Cybersécurité : les petites communes sont plus lucides mais peu outillées",
-    url: "https://www.silicon.fr/cybersecurite-1371/cybersecurite-les-petites-communes-sont-plus-lucides-mais-peu-outillees-230719",
-    source: "Silicon.fr",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Dans son 4ème baromètre sur la maturité cyber des collectivités françaises, Cybermalveillance.gouv.fr constate que la prise de conscience progresse mais que l’impréparation reste la règle. The post Cybersécurité : les petites communes sont plus lucides mais peu outillées appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-44",
-    title: "L’IA générative récompense ceux qui osent se réorganiser",
-    url: "https://www.silicon.fr/data-ia-1372/lia-generative-recompense-ceux-qui-osent-se-reorganiser-230714",
-    source: "Silicon.fr",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "{ Tribune Expert } -Les transformations qui ont atteint l'échelle de toute l'organisation ont inscrit l'adoption de l'IA dans les objectifs annuels et dans l'intéressement. The post L&rsquo;IA générative récompense ceux qui osent se réorganiser appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-45",
-    title: "Numérique de l’État : la DITSP absorbe une partie de la DINUM",
-    url: "https://www.silicon.fr/business-1367/numerique-de-letat-la-ditsp-absorbe-une-partie-de-la-dinum-230712",
-    source: "Silicon.fr",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "La direction interministérielle de la transformation publique (DITP) devient au 1er janvier 2027 la direction interministérielle de la transformation et des services publics (DITSP), en intégrant 58 agents de la DINUM. The post Numérique de l&rsquo;État : la DITSP absorbe une partie de la DINUM appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-46",
-    title: "Entrepôts de données de santé : la Cour des comptes pointe un déploiement sans stratégie claire",
-    url: "https://www.silicon.fr/uncategorized/entrepots-de-donnees-de-sante-la-cour-des-comptes-pointe-un-deploiement-sans-strategie-claire-230710",
-    source: "Silicon.fr",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Malgré 75 millions € d'argent public investis via France 2030, le déploiement des entrepôts de données de santé hospitaliers (EDSH) s'est fait sans stratégie nationale suffisante, estime la Cour des comptes. The post Entrepôts de données de santé : la Cour des comptes pointe un déploiement sans stratégie claire appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-53",
-    title: "Black Friday : les 100 deals à ne pas rater chez Amazon, Fnac, Boulanger et Cdiscount (EN DIRECT)",
-    url: "https://www.numerama.com/tech/2385563-black-friday-on-a-trie-les-100-meilleures-offres-de-levenement-et-on-continue-den-ajouter-en-direct.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Big Tech",
-    desc: "La journée s'achève, mais pas le Black Friday. Amazon, la Fnac, Boulanger et Cdiscount prolongent la plupart de leurs promos tout le week-end. Nous avons déjà trié plus de 120 offres, et nous continuons d'en ajouter en direct jusqu'au Cyber Monday du 30 novembre.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-54",
-    title: "Un essaim de drones qui attaque Ariane 6 ? Le Centre spatial guyanais « n’est pas du tout paré », mais ne voit pas l’urgence de passer aux lasers",
-    url: "https://www.numerama.com/tech/2386469-un-essaim-de-drones-qui-attaque-ariane-6-le-centre-spatial-guyanais-nest-pas-du-tout-pare-mais-ne-voit-pas-lurgence-de-passer-aux-lasers.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Contrairement à Cap Canaveral, le Centre spatial guyanais ne prévoit pas d'abattre des drones au laser lors d'un vol de la fusée d'Ariane 6. Il compte sur un brouilleur militaire et sur une zone interdite de survol qui peut atteindre 4 fois la surface de la base. Face à un essaim, son responsable de la protection l'admet : « On n'est pas du tout pa",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-55",
-    title: "Un trou de la couche d’ozone record et pourtant la situation n’est pas si grave : comment est-ce possible ?",
-    url: "https://www.numerama.com/sciences/2386087-un-trou-de-la-couche-dozone-record-et-pourtant-la-situation-nest-pas-si-grave-comment-est-ce-possible.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Hardware",
-    desc: "En 2026, le trou de la couche d’ozone au-dessus de l’Antarctique a atteint sa plus grande taille depuis 2015, et compte parmi les plus étendus en 48 ans de mesures. Mais derrière ce constat qui peut sembler alarmant, il y a des phénomènes naturels à l’œuvre qui ne remettent pas en question les actions menées contre les gaz qui détruisent l’ozone.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-56",
-    title: "Le Mordor, là où siège le volcan Orodruin : d’où vient ce nom dans Les Anneaux de pouvoir",
-    url: "https://www.numerama.com/pop-culture/1137948-le-mordor-la-ou-siege-le-volcan-orodruin-dou-vient-ce-nom-dans-les-anneaux-de-pouvoir.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Le Mordor est la région dans laquelle Sauron prépare ses plans maléfiques. La série Les Anneaux de pouvoir donne une origine à ce nom, et sa saison 3, achevée le 25 novembre 2026 sur Prime Video, fait du volcan Orodruin le théâtre de la forge de l'Anneau unique.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-57",
-    title: "Black Friday : on a trouvé les meilleurs jeux vidéo récents en promotion à acheter",
-    url: "https://www.numerama.com/pop-culture/2386235-black-friday-on-a-trouve-les-meilleurs-jeux-video-recents-en-promotion-a-acheter.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Le Black Friday est aussi l'occasion de faire le plein de jeux vidéo à prix réduit. Que vous jouiez sur PS5, Xbox, Nintendo Switch ou PC, de nombreux titres profitent de belles promotions. Voici notre sélection des meilleures offres à ne pas manquer, dont certains titres récents qui ont marqué les derniers mois.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-58",
-    title: "Face aux barrières de l’UE, Geely va installer sa nouvelle plateforme électrique dans l’usine Ford de Valence",
-    url: "https://www.numerama.com/vroom/2386227-face-aux-barrieres-de-lue-geely-va-installer-sa-nouvelle-plateforme-electrique-dans-lusine-ford-de-valence.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Geely va installer une toute nouvelle plateforme pour voitures électrifiées dans l'usine Ford de Valence, en Espagne, à partir de 2028. Michael Yang, directeur général de Geely Auto UK, l'a confirmé. Jusqu'ici, le groupe chinois avait seulement annoncé qu'il y assemblerait deux SUV électriques.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-59",
-    title: "Série noire aux États-Unis : des pirates se sont infiltrés dans Cloud One, la plateforme cloud géante de l’US Air Force",
-    url: "https://www.numerama.com/cyberguerre/2386483-serie-noire-aux-etats-unis-des-pirates-se-sont-infiltres-dans-cloud-one-la-plateforme-cloud-geante-de-lus-air-force.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Hardware",
-    desc: "Les hackers seraient parvenus jusqu'à la couche d'administration de la plateforme, qui héberge des données tactiques, logistiques et de personnel de l'armée de l'air américaine.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-60",
-    title: "« Tant qu’on en tire encore quelque chose » : un économiste propose de vendre Volkswagen à la Chine",
-    url: "https://www.numerama.com/vroom/2386261-tant-quon-en-tire-encore-quelque-chose-un-economiste-propose-de-vendre-volkswagen-a-la-chine.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Un économiste allemand propose de vendre Volkswagen à des acheteurs chinois « tant qu'on peut encore en tirer quelque chose ». Personne n'a fait d'offre et aucune discussion de rachat n'a été rapportée, mais le propos interpelle dans le contexte actuel.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-61",
-    title: "Dune 3 : le nouveau seau à popcorn vibrant qui ressemble à un sextoy fait rire tout le monde",
-    url: "https://www.numerama.com/pop-culture/2386203-dune-3-le-nouveau-seau-a-popcorn-vibrant-qui-ressemble-a-un-sextoy-fait-rire-tout-le-monde.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "On pensait avoir tout vu en 2024 avec le premier seau en forme de ver des sables d’Arrakis, mais les cinémas ont décidé de repousser encore un peu plus loin les limites du malaise. À moins de trois semaines de la sortie de Dune 3, les nouveaux seaux à popcorn officiels du film déclenchent une vague de fou rire généralisée sur les réseaux sociaux.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-62",
-    title: "Les Anneaux de pouvoir inventent une prophétie sur Gandalf pour préparer sa future résurrection",
-    url: "https://www.numerama.com/pop-culture/2386053-les-anneaux-de-pouvoir-inventent-une-prophetie-sur-gandalf-pour-preparer-sa-future-resurrection.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Dans le dernier épisode de la saison 3 des Anneaux de pouvoir, mis en ligne ce mercredi 25 novembre 2026 sur Prime Video, un mage passé au service de Sauron prévient que tuer Gandalf ferait revenir son esprit « sous une forme plus puissante ». La réplique annonce, avec un âge d'avance, la résurrection de Gandalf le Blanc.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-63",
-    title: "La France se dote de ses premiers drones intercepteurs Gobi Zephyr qui filent à 350 km/h pour percuter d’autres drones",
-    url: "https://www.numerama.com/tech/2386319-la-france-se-dote-de-ses-premiers-drones-intercepteurs-qui-filent-a-350-km-h-pour-percuter-dautres-drones.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Hardware",
-    desc: "La Direction générale de l'armement a livré ce jeudi 26 novembre 2026 aux armées françaises leurs premiers drones intercepteurs de drones, des Gobi Zephyr conçus par la start-up Harmattan AI. Ils ont été commandés il y a deux mois seulement.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-64",
-    title: "Voici les conseils de Christopher Nolan pour regarder L’Odyssée à la maison",
-    url: "https://www.numerama.com/pop-culture/2385933-voici-les-conseils-de-christopher-nolan-pour-regarder-lodyssee-a-la-maison.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Un vidéoprojecteur et du pop-corn : voilà les recommandations de Christopher Nolan pour regarder L'Odyssée chez soi, maintenant que le film est sorti en DVD, Blu-ray et 4K.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-65",
-    title: "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
-    url: "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "IA & Modèles",
-    desc: "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-66",
-    title: "Un homme bloque des robotaxis Waymo avec des cônes, puis les bombarde d’œufs",
-    url: "https://www.numerama.com/vroom/2385971-un-mysterieux-conducteur-de-lyft-harcele-les-robotaxis-waymo-avec-leur-jettant-des-oeufs.html",
-    source: "Numerama",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "Waymo a recensé au moins 30 attaques aux œufs contre ses robotaxis à Denver depuis le lancement du service en septembre 2026, toutes attribuées au même individu. Sa voiture appartient à une flotte louée à des chauffeurs Lyft.",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-67",
-    title: "NVIDIA accepte de verser 290 millions de dollars pour solder le litige sur le minage",
-    url: "https://next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage/",
-    source: "Next.ink",
-    date: "2026-11-27",
-    cat: "Big Tech",
-    desc: "NVIDIA veut régler à l&#8217;amiable une plainte déposée par des investisseurs fin 2018. Ils reprochaient à l&#8217;entreprise d&#8217;avoir minimisé la part des ventes de cartes graphiques GeForce destinées au minage de cryptomonnaies, alors que ces ventes soutenaient la division gaming du groupe. NVIDIA ne reconnait aucune faute, mais s&#8217;eng",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-68",
-    title: "Oui, on peut faire tourner macOS sur une base Linux",
-    url: "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux/",
-    source: "Next.ink",
-    date: "2026-11-27",
-    cat: "Open Source",
-    desc: "Un projet libre parvient à faire démarrer le bureau de macOS 27 à l&#8217;intérieur de Linux, sans machine virtuelle entre les deux. La prouesse technique est réelle, mais le résultat reste une expérience de laboratoire, réservée à du matériel précis et au prix de protections de sécurité désactivées. Un vieux rêve sur le point de [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1795801563-69",
-    title: "☕️ Le New York Times interdit Photoshop 2027 à ses photographes à cause de l’IA",
-    url: "https://next.ink/brief-article/le-new-york-times-interdit-photoshop-2027-a-ses-photographes-a-cause-de-lia/",
-    source: "Next.ink",
-    date: "2026-11-27",
-    cat: "Numérique & Société",
-    desc: "L&#8217;IA générative infuse tellement dans Photoshop que le New York Times a demandé à ses photographes de ne pas utiliser la dernière version du logiciel d&#8217;Adobe. «&#160;Nous avons appris que certaines fonctions d’Adobe Photoshop 2027 (version 28.0.0) font appel à l’IA générative sans que les utilisateurs s’en rendent forcément compte », ex",
-    auto: true
-  },
 ];
-window.AUTO_TECH_UPDATED = "2026-11-28T16:31:46";
+window.AUTO_TECH_UPDATED = "2026-11-29T16:39:31";
