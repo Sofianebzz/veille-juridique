@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-11-29T16:39:27
+// Dernière collecte : 2026-11-30T20:42:02
 window.AUTO_VEILLE = [
   {
     id: "auto-1794935760-70",
@@ -19,6 +19,36 @@ window.AUTO_VEILLE = [
     date: "2026-12-08",
     cat: "RGPD",
     desc: "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    auto: true
+  },
+  {
+    id: "auto-1796071301-26",
+    title: "Prix de thèse 2027 en droit public : déposez votre candidature avant le 28 février !",
+    url: "http://www.conseil-etat.fr/actualites/prix-de-these-2027-en-droit-public-deposez-votre-candidature-avant-le-28-fevrier",
+    source: "Conseil d'État",
+    date: "2026-11-30",
+    cat: "Jurisprudence",
+    desc: "Tous les deux ans, le Conseil d&#039;État récompense l’excellence et l’originalité des travaux menés par un ou une jeune docteure en droit public. Vous avez soutenu une thèse en 2025 ou 2026 sur la justice administrative, les institutions administratives, le droit administratif ou le droit fiscal no",
+    auto: true
+  },
+  {
+    id: "auto-1796071301-27",
+    title: "Séminaire à la Cour européenne des droits de l’homme",
+    url: "http://www.conseil-etat.fr/actualites/seminaire-a-la-cour-europeenne-des-droits-de-l-homme2",
+    source: "Conseil d'État",
+    date: "2026-11-30",
+    cat: "Jurisprudence",
+    desc: "Le 27 novembre 2026, la Cour européenne des droits de l’homme (CEDH) a accueilli une délégation de dix membres du Conseil d’État, conduite par le vice-président Marc Guillaume, pour un séminaire de travail présidé par Mattias Guyomar, président de la Cour.",
+    auto: true
+  },
+  {
+    id: "auto-1796071301-48",
+    title: "Cloud and AI Development Act (CADA) : concrétiser nos ambitions pour une autonomie stratégique européenne",
+    url: "https://www.cigref.fr/cloud-and-ai-development-act-cada-concretiser-nos-ambitions-pour-une-autonomie-strategique-europeenne",
+    source: "CIGREF",
+    date: "2026-11-30",
+    cat: "Plateformes",
+    desc: "Le Cigref, aux côtés de ses homologues européens Beltug (Belgique), CIO Platform Nederland (Pays-Bas) et VOICE e.V. (Allemagne), publie sa contribution conjointe à la consultation de la Commission européenne sur le projet de règlement Cloud and AI Development Act (CADA), intitulée « Implementing our ambitions ». En tant qu’associations représentant",
     auto: true
   },
   {
@@ -129,6 +159,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-24",
     cat: "RGPD",
     desc: "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&amp;nbsp;?",
+    auto: true
+  },
+  {
+    id: "auto-1796071301-17",
+    title: "Introduire une plainte pour une infraction au Règlement sur les services numériques (RSN) commise par un service en ligne",
+    url: "https://www.arcom.fr/signaler-ou-alerter/formulaire-rsn",
+    source: "ARCOM",
+    date: "2026-11-23",
+    cat: "Plateformes",
+    desc: "Introduire une plainte pour une infraction au Règlement sur les services numériques (RSN) commise par un service en ligne c.renault lun 23/11/2026 - 12:12 Vous pensez qu’un service en ligne a commis une infraction au RSN ? Si vous estimez qu’un&nbsp; service en ligne &nbsp;n’a pas respecté ses&nbsp; obligations prévues &nbsp;par le Règlement europé",
     auto: true
   },
   {
@@ -761,45 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Association des représentants des employeurs des métiers de l’alimentation et autres [Gel temporaire du montant des cotisations d’assurance maladie complémentaire]",
     auto: true
   },
-  {
-    id: "auto-1792760366-31",
-    title: "Décision n° 2026-1228 QPC du 22 octobre 2026",
-    url: "https://www.conseil-constitutionnel.fr/decision/2026/20261228QPC.htm",
-    source: "Conseil constitutionnel",
-    date: "2026-10-22",
-    cat: "Jurisprudence",
-    desc: "M. Mohcine S. [Consultation de la commission du titre de séjour en cas de refus de renouvellement ou de retrait d’une carte de séjour pluriannuelle]",
-    auto: true
-  },
-  {
-    id: "auto-1792760366-32",
-    title: "La décision en bref : décision n° 2026-1228 QPC du 22 octobre 2026",
-    url: "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1228-qpc-du-22-octobre-2026",
-    source: "Conseil constitutionnel",
-    date: "2026-10-22",
-    cat: "Jurisprudence",
-    desc: "M. Mohcine S. [Consultation de la commission du titre de séjour en cas de refus de renouvellement ou de retrait d’une carte de séjour pluriannuelle]",
-    auto: true
-  },
-  {
-    id: "auto-1792675256-26",
-    title: "Le Conseil d'État participe à un séminaire avec le Conseil d'État belge",
-    url: "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-participe-a-un-seminaire-avec-le-conseil-d-etat-belge",
-    source: "Conseil d'État",
-    date: "2026-10-21",
-    cat: "Jurisprudence",
-    desc: "Les 19 et 20 octobre 2026, une délégation du Conseil d’État conduite par le vice-président Marc Guillaume, s’est rendue à Bruxelles, pour participer à un séminaire de travail bilatéral avec le Conseil d’État belge.",
-    auto: true
-  },
-  {
-    id: "auto-1792501868-0",
-    title: "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
-    url: "https://www.cnil.fr/fr/journee-rgpd-2026-poitiers",
-    source: "CNIL",
-    date: "2026-10-20",
-    cat: "RGPD",
-    desc: "La CNIL organise une nouvelle Journée RGPD à Poitiers le 1er décembre 2026. Cet évènement sera l’occasion d’échanger avec les acteurs du territoire sur les actualités en matière de protection des données personnelles et les enjeux concrets auxquels sont confrontés les professionnels.",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-11-29T16:39:27";
+window.AUTO_VEILLE_UPDATED = "2026-11-30T20:42:02";
