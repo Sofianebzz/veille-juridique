@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-11-30T20:42:02
+// Dernière collecte : 2026-12-02T05:16:50
 window.AUTO_VEILLE = [
   {
     id: "auto-1794935760-70",
@@ -19,6 +19,56 @@ window.AUTO_VEILLE = [
     date: "2026-12-08",
     cat: "RGPD",
     desc: "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-25",
+    title: "Fréquences",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/frequences-011226.html",
+    source: "ARCEP",
+    date: "2026-12-01",
+    cat: "Jurisprudence",
+    desc: "L'Arcep publie les décisions relatives à la cession des autorisations d’utilisation de fréquences de Free Mobile à Free, pour établir et exploiter un réseau radioélectrique mobile ouvert au public dans les bandes 700 MHz, 900 MHz, 1800 MHz, 2,1 GHz, 2,6 GHz et 3,5 GHz",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-26",
+    title: "ARCEP",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/arcep-30-ans-011226.html",
+    source: "ARCEP",
+    date: "2026-12-01",
+    cat: "Plateformes",
+    desc: "Pour ses 30 ans, l’Arcep célèbre « 30 ans de numérique dans nos vies » et pose la question des défis à venir",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-41",
+    title: "New EDPS Newsletter out now",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
+    source: "EDPS",
+    date: "2026-11-30",
+    cat: "RGPD",
+    desc: "New EDPS Newsletter out now ileanjoh Mon, 11/30/2026 - 06:24 26 NOV 2026 Check out our latest newsletter, with updates on protecting children online, data exchanges with Interpol and the US, and a new collaboration with the University of Oxford bringing philosophy to AI policy. 1 Read more",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-43",
+    title: "Blog post on our collaboration with Oxford’s Institute for Ethics in AI",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai",
+    source: "EDPS",
+    date: "2026-11-30",
+    cat: "RGPD",
+    desc: "Blog post on our collaboration with Oxford’s Institute for Ethics in AI ileanjoh Mon, 11/30/2026 - 06:34 23 NOV 2026 Read the latest blog post by Secretary-General Leonardo Cervera Navas. 1 Read more",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-44",
+    title: "New Opinion: EU-Interpol cooperation requires effective safeguards",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards",
+    source: "EDPS",
+    date: "2026-11-30",
+    cat: "RGPD",
+    desc: "New Opinion: EU-Interpol cooperation requires effective safeguards ileanjoh Mon, 11/30/2026 - 06:47 23 NOV 2026 The EDPS has issued an Opinion on the proposed cooperation agreement between the EU and the International Criminal Police Organisation (Interpol). Read the press release 1 Read the Opinion",
     auto: true
   },
   {
@@ -49,6 +99,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-30",
     cat: "Plateformes",
     desc: "Le Cigref, aux côtés de ses homologues européens Beltug (Belgique), CIO Platform Nederland (Pays-Bas) et VOICE e.V. (Allemagne), publie sa contribution conjointe à la consultation de la Commission européenne sur le projet de règlement Cloud and AI Development Act (CADA), intitulée « Implementing our ambitions ». En tant qu’associations représentant",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-48",
+    title: "Human Intervention Checklist Helper",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper",
+    source: "EDPS",
+    date: "2026-11-27",
+    cat: "RGPD",
+    desc: "Human Intervention Checklist Helper francesco Fri, 11/27/2026 - 14:40 30 OCT 2026 The EDPS has published the&nbsp; Human Intervention Checklist Helper , a tool that digitalises the checklist published the EDPS in May 2026. This is a fully local tool that lets you record and document how human intervention measures are implemented, or planned, for a",
     auto: true
   },
   {
@@ -129,6 +189,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-25",
     cat: "RGPD",
     desc: "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), 13 (Information to be provided where personal dat",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-42",
+    title: "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
+    source: "EDPS",
+    date: "2026-11-24",
+    cat: "RGPD",
+    desc: "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam francesco Tue, 11/24/2026 - 10:31 24 NOV 2026 The 59th meeting of the EDPS–DPO network was held on 24 November 2026 in Amsterdam. Kindly hosted by the European Medicines Agency (for which we are very grateful!), the meeting brought together data protection officers (D",
     auto: true
   },
   {
@@ -422,6 +492,16 @@ window.AUTO_VEILLE = [
     auto: true
   },
   {
+    id: "auto-1796188590-45",
+    title: "Data Protection Day 2027: Protecting the vulnerable",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable",
+    source: "EDPS",
+    date: "2026-11-16",
+    cat: "RGPD",
+    desc: "Data Protection Day 2027: Protecting the vulnerable miriam Mon, 11/16/2026 - 15:54 16 NOV 2026 Data Protection Day celebrates the signing of Convention 108, the first legally binding international treaty protecting privacy. To mark the occasion, we are co-organising a one-day conference with the Council of Europe.&nbsp; As AI and other digital tech",
+    auto: true
+  },
+  {
     id: "auto-1794935760-29",
     title: "Le Conseil d'Etat ouvre un nouveau cycle de conférences sur « Les politiques publiques face aux drogues »",
     url: "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-ouvre-un-nouveau-cycle-de-conferences-sur-les-politiques-publiques-face-aux-drogues",
@@ -439,6 +519,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-16",
     cat: "Plateformes",
     desc: "L'Arcep publie deux avis rendus à la demande de l’Autorité de la concurrence",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-47",
+    title: "EDPS publishes Opinion on EU KIDS Act",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
+    source: "EDPS",
+    date: "2026-11-13",
+    cat: "RGPD",
+    desc: "EDPS publishes Opinion on EU KIDS Act francesco Fri, 11/13/2026 - 11:03 13 NOV 2026 On 17 September 2026, the European Commission presented its&nbsp; proposal for the EU KIDS Act (‘EU Keeping Internet Digital Spaces Accountable and Trustworthy’) . In its Opinion published on 12 November, the European Data Protection Supervisor (EDPS)&nbsp;strongly ",
     auto: true
   },
   {
@@ -479,6 +569,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-12",
     cat: "International",
     desc: "Le 10 novembre 2026, le Comité européen de la protection des données (CEPD) a adopté une déclaration sur l’adéquation de la Corée du Sud en matière de protection des données, ses recommandations finales sur les règles d’entreprises contraignantes et le thème de la sixième action coordonnée (CEF).",
+    auto: true
+  },
+  {
+    id: "auto-1796188590-46",
+    title: "TechSonar 2026-2027",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/techsonar-2026-2027",
+    source: "EDPS",
+    date: "2026-11-11",
+    cat: "RGPD",
+    desc: "TechSonar 2026-2027 francesco Wed, 11/11/2026 - 13:23 13 NOV 2026 The new TechSonar is out! The new edition covers Internet of Bodies , AI integration protocols , AI-based employee monitoring , digital content provenance and authenticity , online age assurance technologies, and post-quantum cryptography .&nbsp; The EDPS TechSonar is a foresight ini",
     auto: true
   },
   {
@@ -701,105 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Le Conseil constitutionnel siègera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité.",
     auto: true
   },
-  {
-    id: "auto-1793720488-26",
-    title: "Retrouvez toute l’actualité du Conseil constitutionnel sur notre site internet",
-    url: "https://www.conseil-constitutionnel.fr/actualites/retrouvez-toute-l-actualite-du-conseil-constitutionnel-sur-notre-site-internet",
-    source: "Conseil constitutionnel",
-    date: "2026-11-03",
-    cat: "Jurisprudence",
-    desc: "L’application mobile du Conseil constitutionnel cessera de fonctionner à compter du lundi 16 novembre prochain&nbsp;; nous vous invitons à retrouver l’ensemble des actualités sur www.conseil-constitutionnel.fr",
-    auto: true
-  },
-  {
-    id: "auto-1793371442-26",
-    title: "Prévention des conflits d’intérêts : Le Conseil d’État précise les règles et l’office de la Haute autorité pour la transparence de la vie publique",
-    url: "http://www.conseil-etat.fr/actualites/prevention-des-conflits-d-interets-le-conseil-d-etat-precise-les-regles-et-l-office-de-la-haute-autorite-pour-la-transparence-de-la-vie-publique",
-    source: "Conseil d'État",
-    date: "2026-10-29",
-    cat: "Jurisprudence",
-    desc: "À l’occasion de deux recours distincts contre trois délibérations de la HATVP, l’assemblée du contentieux du Conseil d’État se prononce pour la première fois sur le contrôle d’une déclaration d’intérêts d’un ministre et précise les règles de contrôle des projets de mobilité des agents publics vers l",
-    auto: true
-  },
-  {
-    id: "auto-1793285512-0",
-    title: "Cookies et application mobile : sanctions de 7 millions d’euros à l’encontre des sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT",
-    url: "https://www.cnil.fr/fr/sanction-cookies-app-fnac",
-    source: "CNIL",
-    date: "2026-10-29",
-    cat: "Jurisprudence",
-    desc: "Le 22 octobre 2026, la CNIL a sanctionné les sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT d’une amende de 7&amp;nbsp;millions d’euros pour non-respect des règles applicables en matière de traceurs (cookies).",
-    auto: true
-  },
-  {
-    id: "auto-1793198720-26",
-    title: "Titre",
-    url: "http://www.conseil-etat.fr/actualites/titre",
-    source: "Conseil d'État",
-    date: "2026-10-27",
-    cat: "Jurisprudence",
-    desc: "",
-    auto: true
-  },
-  {
-    id: "auto-1793025826-26",
-    title: "La décision en bref : décision n° 2026-1230/1231 QPC du 23 octobre 2026",
-    url: "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-12301231-qpc-du-23-octobre-2026",
-    source: "Conseil constitutionnel",
-    date: "2026-10-23",
-    cat: "Jurisprudence",
-    desc: "Association des représentants des employeurs des métiers de l’alimentation et autres [Gel temporaire du montant des cotisations d’assurance maladie complémentaire]",
-    auto: true
-  },
-  {
-    id: "auto-1792760366-29",
-    title: "Décision n° 2026-1230/1231 QPC du 23 octobre 2026 - Communiqué de presse",
-    url: "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-12301231-qpc-du-23-octobre-2026-communique-de-presse",
-    source: "Conseil constitutionnel",
-    date: "2026-10-23",
-    cat: "Jurisprudence",
-    desc: "Association des représentants des employeurs des métiers de l’alimentation et autres [Gel temporaire du montant des cotisations d’assurance maladie complémentaire]",
-    auto: true
-  },
-  {
-    id: "auto-1792760366-0",
-    title: "Ordre du jour de la séance plénière du 22 octobre 2026",
-    url: "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-22-octobre-2026",
-    source: "CNIL",
-    date: "2026-10-22",
-    cat: "RGPD",
-    desc: "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 22 octobre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-    auto: true
-  },
-  {
-    id: "auto-1792760366-27",
-    title: "Qualité de service mobile",
-    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/qualite-de-service-mobile-antilles-guyane-2026-221026.html",
-    source: "ARCEP",
-    date: "2026-10-22",
-    cat: "Plateformes",
-    desc: "Qualité de service mobile aux Antilles et en Guyane : l’Arcep publie les résultats de son enquête 2026",
-    auto: true
-  },
-  {
-    id: "auto-1792760366-28",
-    title: "Distribution de la presse",
-    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/distribution-de-la-presse-221026.html",
-    source: "ARCEP",
-    date: "2026-10-22",
-    cat: "Plateformes",
-    desc: "L’Arcep fixe le montant de la péréquation entre entreprises de presse pour l’année 2025",
-    auto: true
-  },
-  {
-    id: "auto-1792760366-30",
-    title: "Décision n° 2026-1230/1231 QPC du 23 octobre 2026",
-    url: "https://www.conseil-constitutionnel.fr/decision/2026/20261230_1231QPC.htm",
-    source: "Conseil constitutionnel",
-    date: "2026-10-22",
-    cat: "Jurisprudence",
-    desc: "Association des représentants des employeurs des métiers de l’alimentation et autres [Gel temporaire du montant des cotisations d’assurance maladie complémentaire]",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-11-30T20:42:02";
+window.AUTO_VEILLE_UPDATED = "2026-12-02T05:16:50";
