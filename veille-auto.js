@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-02T05:16:50
+// Dernière collecte : 2026-12-03T09:41:11
 window.AUTO_VEILLE = [
   {
     id: "auto-1794935760-70",
@@ -19,6 +19,26 @@ window.AUTO_VEILLE = [
     date: "2026-12-08",
     cat: "RGPD",
     desc: "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    auto: true
+  },
+  {
+    id: "auto-1796290850-41",
+    title: "International Organisations Workshop 2026: Supervisor's blog post",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+    source: "EDPS",
+    date: "2026-12-02",
+    cat: "RGPD",
+    desc: "International Organisations Workshop 2026: Supervisor's blog post ileanjoh Wed, 12/02/2026 - 16:25 02 DEC 2026 The EDPS and the Council of Europe co-hosted the International Organisations Workshop in Strasbourg, 1–2 December, bringing together more than 60 international organisations. In a new blog post, Supervisor Wojciech Wiewiórowski reflects on",
+    auto: true
+  },
+  {
+    id: "auto-1796290850-50",
+    title: "IT for Green : où en sont les grandes entreprises françaises ? Restitution d’un benchmark de place",
+    url: "https://www.cigref.fr/it-for-green-ou-en-sont-les-grandes-entreprises-francaises-restitution-dun-benchmark-de-place",
+    source: "CIGREF",
+    date: "2026-12-02",
+    cat: "Contrats IT",
+    desc: "Comment les grandes entreprises françaises mobilisent-elles le numérique pour réduire l’impact environnemental de leurs activités ? Pour éclairer sa démarche « Horizon Numérique 2030 », la Caisse des Dépôts a confié au cabinet Digmo un benchmark IT for Green auprès d’une trentaine de grandes entreprises. Cette note du Cigref en restitue les princip",
     auto: true
   },
   {
@@ -781,25 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Der Beitrag CEDPO welcomes DPO pro as a new member erschien zuerst auf Confederation of European Data Protection Organisations .",
     auto: true
   },
-  {
-    id: "auto-1793807621-40",
-    title: "CEDPO responds to EDPB consultation on data breach notification",
-    url: "https://cedpo.eu/cedpo-responds-to-edpb-consultation-on-data-breach-notification/",
-    source: "CEDPO",
-    date: "2026-11-04",
-    cat: "RGPD",
-    desc: "Der Beitrag CEDPO responds to EDPB consultation on data breach notification erschien zuerst auf Confederation of European Data Protection Organisations .",
-    auto: true
-  },
-  {
-    id: "auto-1793807621-27",
-    title: "Le Conseil constitutionnel à Bobigny pour une nouvelle audience délocalisée de question prioritaire de constitutionnalité",
-    url: "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-bobigny-pour-une-nouvelle-audience-delocalisee-de-question-prioritaire",
-    source: "Conseil constitutionnel",
-    date: "2026-11-03",
-    cat: "Jurisprudence",
-    desc: "Le Conseil constitutionnel siègera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité.",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-02T05:16:50";
+window.AUTO_VEILLE_UPDATED = "2026-12-03T09:41:11";
