@@ -1,6 +1,16 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-03T09:41:11
+// Dernière collecte : 2026-12-04T16:34:33
 window.AUTO_VEILLE = [
+  {
+    id: "auto-1796402051-74",
+    title: "Le consentement préalable au dépôt et à la lecture de cookies sur un site (Conseil d'État) ou une application (CNIL)",
+    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/le-consentement-prealable-au-depot-et-a-la-lecture-de-cookies-sur-un-site-conseil-d-etat-ou-une-application-cnil-DNU100j5",
+    source: "Lextenso",
+    date: "2026-12-08",
+    cat: "RGPD",
+    desc: "Le d&eacute;p&ocirc;t ou la lecture de traceurs sur le terminal de l&#039;utilisateur sans son consentement m&eacute;conna&icirc;t l&#039;article&nbsp;82 de la loi Informatique et Libert&eacute;s, m&ecirc;me en l&#039;absence de traitement ult&eacute;rieur. L&#039;op&eacute;ration n&#039;est exempt&eacute;e que si elle vise exclusivement la communi",
+    auto: true
+  },
   {
     id: "auto-1794935760-70",
     title: "Téléphone saisi en flagrance : contrôle indépendant exigé, annulation subordonnée à un préjudice",
@@ -19,6 +29,106 @@ window.AUTO_VEILLE = [
     date: "2026-12-08",
     cat: "RGPD",
     desc: "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-0",
+    title: "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+    url: "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+    source: "CNIL",
+    date: "2026-12-04",
+    cat: "RGPD",
+    desc: "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-3",
+    title: "Avis de l’ANSSI sur les publications récentes concernant les avancées permises par l’IA et leur impact sur la cryptographie",
+    url: "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
+    source: "ANSSI",
+    date: "2026-12-04",
+    cat: "Cybersécurité",
+    desc: "Ces derniers jours, plusieurs publications ([5, 9, 10]) font état d’avancées sur la résolution de problèmes mathématiques qui [...]",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-29",
+    title: "Décision n° 2026-1235 QPC du 4 décembre 2026 - Communiqué de presse",
+    url: "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-1235-qpc-du-4-decembre-2026-communique-de-presse",
+    source: "Conseil constitutionnel",
+    date: "2026-12-04",
+    cat: "Cybersécurité",
+    desc: "Mme Elizabeth J. [Enquête sociale préalable au placement en détention provisoire de certaines personnes exerçant l’autorité parentale sur un mineur]",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-30",
+    title: "Décision n° 2026-1235 QPC du 4 décembre 2026",
+    url: "https://www.conseil-constitutionnel.fr/decision/2026/20261235QPC.htm",
+    source: "Conseil constitutionnel",
+    date: "2026-12-04",
+    cat: "Cybersécurité",
+    desc: "Mme Elizabeth J. [Enquête sociale préalable au placement en détention provisoire de certaines personnes exerçant l’autorité parentale sur un mineur]",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-1",
+    title: "Ordre du jour de la séance plénière du 3 décembre 2026",
+    url: "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+    source: "CNIL",
+    date: "2026-12-03",
+    cat: "RGPD",
+    desc: "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-2",
+    title: "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+    url: "https://www.cnil.fr/fr/air2026",
+    source: "CNIL",
+    date: "2026-12-03",
+    cat: "RGPD",
+    desc: "Protection des droits des électeurs, ingérences étrangères… Le lundi 16&amp;nbsp;novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-4",
+    title: "Résultats de l’enquête relative à la maturité des bénéficiaires de l’ANSSI en matière d’open source",
+    url: "https://cyber.gouv.fr/actualites/resultats-enquete-maturite-beneficiaires-open-source/",
+    source: "ANSSI",
+    date: "2026-12-03",
+    cat: "Cybersécurité",
+    desc: "L’ANSSI publie les résultats d'une enquête sur la maturité de ses bénéficiaires concernant l'utilisation et la sécurisation de logiciel open source.",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-28",
+    title: "Qualité de service mobile",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/qualite-de-service-mobile-ocean-indien-031226.html",
+    source: "ARCEP",
+    date: "2026-12-03",
+    cat: "Plateformes",
+    desc: "Qualité de service mobile à La Réunion et à Mayotte : l’Arcep publie les résultats de son enquête 2026",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-48",
+    title: "Latest episode of Newsletter Digest is out",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
+    source: "EDPS",
+    date: "2026-12-03",
+    cat: "RGPD",
+    desc: "Latest episode of Newsletter Digest is out miriam Thu, 12/03/2026 - 16:50 04 DEC 2026 Get your latest digest from the worlds of data protection, technology and AI at once.&nbsp; 1 Have a listen",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-57",
+    title: "IT for Green: where do major French companies stand? Findings of a cross-industry benchmark",
+    url: "https://www.cigref.fr/it-for-green-where-do-major-french-companies-stand-findings-of-a-cross-industry-benchmark",
+    source: "CIGREF",
+    date: "2026-12-03",
+    cat: "Contrats IT",
+    desc: "How are major French companies using digital technology to reduce the environmental impact of their activities? To inform its ‘Horizon Numérique 2030’ initiative, Caisse des Dépôts commissioned Digmo, a consultancy, to conduct an IT for Green benchmark study involving around thirty major companies. This Cigref paper presents its key findings for IT",
     auto: true
   },
   {
@@ -209,6 +319,16 @@ window.AUTO_VEILLE = [
     date: "2026-11-25",
     cat: "RGPD",
     desc: "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), 13 (Information to be provided where personal dat",
+    auto: true
+  },
+  {
+    id: "auto-1796402051-31",
+    title: "Le Conseil constitutionnel à Bobigny pour une nouvelle audience délocalisée de question prioritaire de constitutionnalité",
+    url: "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-bobigny-pour-une-nouvelle-audience-delocalisee-de-question-prioritaire",
+    source: "Conseil constitutionnel",
+    date: "2026-11-24",
+    cat: "Jurisprudence",
+    desc: "Le Conseil constitutionnel siègera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité.",
     auto: true
   },
   {
@@ -681,125 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Depuis les années 2020, le Centre de coordination des Crises Cyber (C4) [1] a observé des attaques à but de déstabilisation et [...]",
     auto: true
   },
-  {
-    id: "auto-1794247515-65",
-    title: "Facilité ne fait pas fair use !",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/facilite-ne-fait-pas-fair-use-DNU100i9",
-    source: "Lextenso",
-    date: "2026-11-08",
-    cat: "Jurisprudence",
-    desc: "Dans l&#039;affaire Thomson Reuters c. Ross Intelligence, la cour d&#039;appel des &Eacute;tats-Unis pour le troisi&egrave;me circuit confirme que l&#039;utilisation des headnotes de Westlaw pour entra&icirc;ner un moteur de recherche juridique fond&eacute; sur l&#039;IA ne rel&egrave;ve pas du fair use. Les headnotes sont jug&eacute;es originales ",
-    auto: true
-  },
-  {
-    id: "auto-1794247515-66",
-    title: "Crypto-actifs : le référé-suspension contre les obligations déclaratives rejeté faute d'urgence",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/crypto-actifs-le-refere-suspension-contre-les-obligations-declaratives-rejete-faute-d-urgence-DNU100i8",
-    source: "Lextenso",
-    date: "2026-11-08",
-    cat: "Jurisprudence",
-    desc: "Le juge des r&eacute;f&eacute;r&eacute;s du Conseil d&#039;&Eacute;tat refuse de suspendre le d&eacute;cret du 19&nbsp;d&eacute;cembre 2025 qui impose aux prestataires de services sur crypto-actifs de collecter, conserver et d&eacute;clarer les donn&eacute;es de leurs utilisateurs. Faute d&#039;urgence, il &eacute;carte les atteintes all&eacute;gu&",
-    auto: true
-  },
-  {
-    id: "auto-1793894314-63",
-    title: "La conciliation entre la publicité des sociétés et la protection des données personnelles des actionnaires",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/la-conciliation-entre-la-publicite-des-societes-et-la-protection-des-donnees-personnelles-des-actionnaires-DNU100i7",
-    source: "Lextenso",
-    date: "2026-11-08",
-    cat: "RGPD",
-    desc: "La mise &agrave; disposition en ligne des donn&eacute;es personnelles de tous les actionnaires de soci&eacute;t&eacute;s anonymes, sans aucune condition d&#039;acc&egrave;s, est contraire aux principes et aux conditions de lic&eacute;it&eacute; du r&egrave;glement 2016/679 (RGPD). D&#039;une part, la directive 2017/1132 impose la publication de don",
-    auto: true
-  },
-  {
-    id: "auto-1791825165-62",
-    title: "DMA : renversement de la présomption de contrôleur d'accès et recours d'un concurrent",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/dma-renversement-de-la-presomption-de-controleur-d-acces-et-recours-d-un-concurrent-DNU100i6",
-    source: "Lextenso",
-    date: "2026-11-08",
-    cat: "Plateformes",
-    desc: "Un &eacute;diteur de navigateur concurrent est directement et individuellement concern&eacute; par la d&eacute;cision refusant de d&eacute;signer Microsoft comme contr&ocirc;leur d&#039;acc&egrave;s pour Edge. Recevable, son recours est toutefois rejet&eacute;&nbsp;: le Tribunal valide le renversement de la pr&eacute;somption de point d&#039;acc&eg",
-    auto: true
-  },
-  {
-    id: "auto-1794326332-26",
-    title: "Réunion du bureau de l’Association des cours constitutionnelles francophones",
-    url: "https://www.conseil-constitutionnel.fr/actualites/reunion-du-bureau-de-l-association-des-cours-constitutionnelles-francophones",
-    source: "Conseil constitutionnel",
-    date: "2026-11-07",
-    cat: "Jurisprudence",
-    desc: "Madame Véronique Malbec, membre du Conseil constitutionnel, a participé à la réunion semestrielle du bureau de l’Association des cours constitutionnelles francophones (ACCF) organisée à Bucarest par la Cour constitutionnelle roumaine qui préside l’association.",
-    auto: true
-  },
-  {
-    id: "auto-1794247515-2",
-    title: "Participation de l’ANSSI à l’European Cyber Week (ECW) 2026",
-    url: "https://cyber.gouv.fr/actualites/anssi-ecw-2026/",
-    source: "ANSSI",
-    date: "2026-11-06",
-    cat: "Cybersécurité",
-    desc: "Du 16 au 19 novembre 2026, l’ANSSI participera à l’European Cyber Week (ECW), le grand rendez-vous européen des acteurs de la [...]",
-    auto: true
-  },
-  {
-    id: "auto-1793979057-0",
-    title: "Recherches internes : quelles sont les obligations pour les professionnels de santé ?",
-    url: "https://www.cnil.fr/fr/recherches-internes-sante-quelles-obligations",
-    source: "CNIL",
-    date: "2026-11-06",
-    cat: "RGPD",
-    desc: "Votre établissement emploie des professionnels de santé qui mènent des recherches internes&amp;nbsp;? La CNIL rappelle les règles.",
-    auto: true
-  },
-  {
-    id: "auto-1793979057-1",
-    title: "Ordre du jour de la séance plénière du 5 novembre 2026",
-    url: "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-5-novembre-2026",
-    source: "CNIL",
-    date: "2026-11-05",
-    cat: "RGPD",
-    desc: "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 5 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-    auto: true
-  },
-  {
-    id: "auto-1793894314-0",
-    title: "Rejeu de session : ces outils qui enregistrent votre activité en ligne",
-    url: "https://www.cnil.fr/fr/rejeu-de-session-vos-droits",
-    source: "CNIL",
-    date: "2026-11-05",
-    cat: "RGPD",
-    desc: "Lorsque vous naviguez sur Internet ou que vous utilisez une application sur votre téléphone, vos actions peuvent être enregistrées par ce que l’on appelle des outils de rejeu de session. À quoi servent-ils et quels sont vos droits&amp;nbsp;?",
-    auto: true
-  },
-  {
-    id: "auto-1793894314-1",
-    title: "Outils de rejeu de session : la CNIL publie sa recommandation pour guider les acteurs",
-    url: "https://www.cnil.fr/fr/rejeu-de-session-recommandation",
-    source: "CNIL",
-    date: "2026-11-05",
-    cat: "RGPD",
-    desc: "La CNIL publie une recommandation relative aux outils de rejeu de session permettant le suivi et l'analyse du comportement en ligne des utilisateurs. L’objectif est d’aider les acteurs qui conçoivent ces outils et ceux qui les utilisent dans leur mise en conformité.",
-    auto: true
-  },
-  {
-    id: "auto-1793807621-0",
-    title: "Privacy for Kids : le CEPD lance une plateforme dédiée à la vie privée des enfants",
-    url: "https://www.cnil.fr/fr/cepd-privacy-for-kids",
-    source: "CNIL",
-    date: "2026-11-04",
-    cat: "RGPD",
-    desc: "Le Comité européen de la protection des données (CEPD), en lien avec différentes autorités de protection de données, dont la CNIL, lance sa plateforme Privacy for kids dédiée à l’éducation au numérique.",
-    auto: true
-  },
-  {
-    id: "auto-1793807621-39",
-    title: "CEDPO welcomes DPO pro as a new member",
-    url: "https://cedpo.eu/cedpo-welcomes-dpo-pro-as-a-new-member/",
-    source: "CEDPO",
-    date: "2026-11-04",
-    cat: "RGPD",
-    desc: "Der Beitrag CEDPO welcomes DPO pro as a new member erschien zuerst auf Confederation of European Data Protection Organisations .",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-03T09:41:11";
+window.AUTO_VEILLE_UPDATED = "2026-12-04T16:34:33";
