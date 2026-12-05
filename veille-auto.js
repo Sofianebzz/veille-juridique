@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-04T16:34:33
+// Dernière collecte : 2026-12-05T16:44:07
 window.AUTO_VEILLE = [
   {
     id: "auto-1796402051-74",
@@ -29,6 +29,26 @@ window.AUTO_VEILLE = [
     date: "2026-12-08",
     cat: "RGPD",
     desc: "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    auto: true
+  },
+  {
+    id: "auto-1796489019-24",
+    title: "La décision en bref : décision n° 2026-1235 QPC du 4 décembre 2026",
+    url: "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1235-qpc-du-4-decembre-2026",
+    source: "Conseil constitutionnel",
+    date: "2026-12-04",
+    cat: "Cybersécurité",
+    desc: "Mme Elizabeth J. [Enquête sociale préalable au placement en détention provisoire de certaines personnes exerçant l’autorité parentale sur un mineur]",
+    auto: true
+  },
+  {
+    id: "auto-1796489019-25",
+    title: "Décision n° 2026-1237 QPC du 4 décembre 2026 - Communiqué de presse",
+    url: "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-1237-qpc-du-4-decembre-2026-communique-de-presse",
+    source: "Conseil constitutionnel",
+    date: "2026-12-04",
+    cat: "Jurisprudence",
+    desc: "Le mardi 24 novembre, le Conseil constitutionnel a tenu sa 14e audience publique « hors-les murs » au tribunal judiciaire de Bobigny. Dans l’affaire 2026-1237 QPC, il a déclaré conformes à la Constitution les dispositions du code de procédure pénale qui mettent, en principe, à la charge de son propriétaire les frais de garde d’un animal placé.",
     auto: true
   },
   {
@@ -752,54 +772,34 @@ window.AUTO_VEILLE = [
     auto: true
   },
   {
-    id: "auto-1794326332-64",
-    title: "Le devoir de signalement des vulnérabilités et incidents graves imposé par le règlement Cyber-résilience",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/le-devoir-de-signalement-des-vulnerabilites-et-incidents-graves-impose-par-le-reglement-cyber-resilience-DNU100j2",
-    source: "Lextenso",
-    date: "2026-11-09",
-    cat: "Cybersécurité",
-    desc: "Depuis le 11&nbsp;septembre 2026, les fabricants de produits comportant des &eacute;l&eacute;ments num&eacute;riques doivent, en vertu du r&egrave;glement (UE) 2024/2847, signaler les vuln&eacute;rabilit&eacute;s activement exploit&eacute;es et les incidents graves affectant ces produits. Le d&eacute;cret n&deg;&nbsp;2026-944 d&eacute;signe l&#039;",
-    auto: true
-  },
-  {
-    id: "auto-1794326332-65",
-    title: "Blocage de services IPTV : l'intermédiaire technique est soumis à une obligation de moyens",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/blocage-de-services-iptv-l-intermediaire-technique-est-soumis-a-une-obligation-de-moyens-DNU100j1",
-    source: "Lextenso",
-    date: "2026-11-09",
-    cat: "Jurisprudence",
-    desc: "L&#039;interm&eacute;diaire technique, auquel un jugement a ordonn&eacute; la mise en place de mesures visant &agrave; bloquer l&#039;acc&egrave;s &agrave; des services diffusant des contenus soumis &agrave; des droits d&#039;exclusivit&eacute;, est assujetti &agrave; une obligation de moyens et non de r&eacute;sultat, de sorte que sa responsabilit",
-    auto: true
-  },
-  {
-    id: "auto-1794326332-66",
-    title: "Partage des données de Google Search : l'effectivité du DMA face à la protection des données",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/partage-des-donnees-de-google-search-l-effectivite-du-dma-face-a-la-protection-des-donnees-DNU100j0",
-    source: "Lextenso",
-    date: "2026-11-09",
-    cat: "Plateformes",
-    desc: "Par d&eacute;cision du 16&nbsp;juillet 2026, la Commission pr&eacute;cise l&#039;obligation de partage des donn&eacute;es de Google Search. Elle int&egrave;gre les agents conversationnels d&#039;IA dot&eacute;s de fonction de recherche dans les b&eacute;n&eacute;ficiaires, impose un partage des donn&eacute;es de recherche, &agrave; parit&eacute; av",
-    auto: true
-  },
-  {
-    id: "auto-1794247515-0",
-    title: "Cybersécurité des collectivités territoriales : la CNIL prononce dix sanctions",
-    url: "https://www.cnil.fr/fr/sanctions-cybersecurite-collectivites-territoriales",
-    source: "CNIL",
-    date: "2026-11-09",
-    cat: "Cybersécurité",
-    desc: "En novembre 2026, la CNIL a prononcé dix sanctions simplifiées à l’encontre de collectivités territoriales et d’un établissement public, pour des manquements relatifs à la cybersécurité.",
-    auto: true
-  },
-  {
-    id: "auto-1794247515-1",
-    title: "Campagnes de déstabilisation et sabotage menées à l’encontre des intérêts français par la République islamique d’Iran",
-    url: "https://cyber.gouv.fr/actualites/campagnes-de-d%C3%A9stabilisation-et-sabotage-men%C3%A9es-%C3%A0-lencontre-des-int%C3%A9r%C3%AAts-fran%C3%A7ais-par-la-r%C3%A9publique-islamique-diran/",
+    id: "auto-1796489019-0",
+    title: "Participation de l’ANSSI à l’European Cyber Week (ECW) 2026",
+    url: "https://cyber.gouv.fr/actualites/anssi-ecw-2026/",
     source: "ANSSI",
     date: "2026-11-09",
     cat: "Cybersécurité",
-    desc: "Depuis les années 2020, le Centre de coordination des Crises Cyber (C4) [1] a observé des attaques à but de déstabilisation et [...]",
+    desc: "Du 16 au 19 novembre 2026, l’ANSSI participera à l’European Cyber Week (ECW), le grand rendez-vous européen des acteurs de la [...]",
+    auto: true
+  },
+  {
+    id: "auto-1796489019-67",
+    title: "Facilité ne fait pas fair use !",
+    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/facilite-ne-fait-pas-fair-use-DNU100i9",
+    source: "Lextenso",
+    date: "2026-11-09",
+    cat: "Jurisprudence",
+    desc: "Dans l&#039;affaire Thomson Reuters c. Ross Intelligence, la cour d&#039;appel des &Eacute;tats-Unis pour le troisi&egrave;me circuit confirme que l&#039;utilisation des headnotes de Westlaw pour entra&icirc;ner un moteur de recherche juridique fond&eacute; sur l&#039;IA ne rel&egrave;ve pas du fair use. Les headnotes sont jug&eacute;es originales ",
+    auto: true
+  },
+  {
+    id: "auto-1796489019-68",
+    title: "Crypto-actifs : le référé-suspension contre les obligations déclaratives rejeté faute d'urgence",
+    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/crypto-actifs-le-refere-suspension-contre-les-obligations-declaratives-rejete-faute-d-urgence-DNU100i8",
+    source: "Lextenso",
+    date: "2026-11-09",
+    cat: "Jurisprudence",
+    desc: "Le juge des r&eacute;f&eacute;r&eacute;s du Conseil d&#039;&Eacute;tat refuse de suspendre le d&eacute;cret du 19&nbsp;d&eacute;cembre 2025 qui impose aux prestataires de services sur crypto-actifs de collecter, conserver et d&eacute;clarer les donn&eacute;es de leurs utilisateurs. Faute d&#039;urgence, il &eacute;carte les atteintes all&eacute;gu&",
     auto: true
   },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-04T16:34:33";
+window.AUTO_VEILLE_UPDATED = "2026-12-05T16:44:07";

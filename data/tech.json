@@ -1,5 +1,525 @@
 [
   {
+    "id": "tech-1796489047-0",
+    "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+    "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+    "source": "The Verge",
+    "date": "2026-12-05",
+    "cat": "IA & Modèles",
+    "desc": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-1",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge",
+    "date": "2026-12-05",
+    "cat": "Cloud & Infra",
+    "desc": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-2",
+    "title": "Solitaire is having a moment",
+    "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+    "source": "The Verge",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there [&#8230;]",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-7",
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-8",
+    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+    "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-9",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-10",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "source": "TechCrunch",
+    "date": "2026-12-05",
+    "cat": "IA & Modèles",
+    "desc": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-33",
+    "title": "Android revient sur Windows 11 par la petite porte, avec un atout que Microsoft n’a jamais offert",
+    "url": "https://www.01net.com/actualites/android-revient-sur-windows-11-par-la-petite-porte-avec-un-atout-que-microsoft-na-jamais-offert.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "Microsoft a enterré son sous-système Android début 2025. Un développeur polonais le ressuscite aujourd’hui, seul, armé d’Android 15 et du Play Store, grand absent de la version officielle.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-34",
+    "title": "Piraté par un logiciel espion ? Changer de mot de passe ne suffit pas, voici le geste qui compte",
+    "url": "https://www.01net.com/actualites/pirate-par-un-logiciel-espion-changer-de-mot-de-passe-ne-suffit-pas-voici-le-geste-qui-compte.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Hardware",
+    "desc": "Les infostealers, ces logiciels malveillants qui vident un ordinateur de ses identifiants, ont dérobé quelque 844 000 identifiants en un an selon Outpost24, avec la France parmi les pays les plus touchés en Europe. Et lorsqu'ils frappent, une simple réinitialisation ne règle rien.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-35",
+    "title": "Les IA chinoises ne sont déjà plus qu’à quelques mois des Américains, et DeepSeek lève le pied",
+    "url": "https://www.01net.com/actualites/les-ia-chinoises-ne-sont-deja-plus-qua-quelques-mois-des-americains-et-deepseek-leve-le-pied.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "IA & Modèles",
+    "desc": "Trois mois ont suffi à un modèle chinois pour égaler une IA d'Anthropic. Et au moment où l'écart se compte en mois, DeepSeek publie les conditions sous lesquelles il gardera ses prochaines IA sous clé.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-36",
+    "title": "Amazon Leo : tout savoir sur le concurrent de Starlink en France",
+    "url": "https://www.01net.com/dossiers/amazon-leo-france-prix-date-de-sortie-abonnement.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "Amazon Leo, le réseau de satellites en orbite basse du géant américain, entend bien venir concurrencer Starlink sur le terrain. Voici tout ce que vous devez savoir sur le service d'accès à Internet par satellite qui arrive en France.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-37",
+    "title": "« Toutes les forteresses deviendront des châteaux de paille » : failles, pannes, piratages… pourquoi Internet vacille",
+    "url": "https://www.01net.com/actualites/toutes-forteresses-deviendront-chateaux-paille-failles-pannes-piratages-pourquoi-internet-vacille.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Messageries mondiales coupées, avions cloués au sol, gouvernements visés par des pirates, failles critiques débusquées… Depuis la mi-octobre, les crises numériques s’enchaînent à un rythme effréné. Interrogés par 01net, des chercheurs en cybersécurité pointent du doigt l'essor de l'IA.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-38",
+    "title": "Face à Nvidia, la France et les Pays-Bas dégainent leur serveur d’IA souverain",
+    "url": "https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "Un processeur français, quatre accélérateurs néerlandais et une promesse : libérer l'Europe des puces américaines pour ses données sensibles. Sous le capot, la machine joue pourtant dans la catégorie d'une carte Nvidia sortie il y a six ans.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-39",
+    "title": "Cette Hyundai électrique fait le plein en 100 secondes, mais il y a un hic",
+    "url": "https://www.01net.com/actualites/hyundai-electrique-plein-100-secondes-mais-hic.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Hyundai compte rebattre les cartes avec le concept Mercury. Ce prototype préfigurant un modèle de série peut se recharger en 100 secondes via une astuce encore peu répandue. Une possible révolution qui pourrait malheureusement bouder l’Europe…",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-40",
+    "title": "3 services en ligne gratuits pour créer une vidéo du Père Noël",
+    "url": "https://www.01net.com/dossiers/3-services-en-ligne-gratuits-pour-creer-une-video-du-pere-noel.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Le réveillon approche à grands pas, et il faudra sans doute ruser le soir du réveillon pour que les plus petits aillent au lit avant de pouvoir ouvrir leurs cadeaux. Vous pouvez pour cela demander un peu d’aide au Père Noël en créant une vidéo personnalisée destinée à votre progéniture.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-41",
+    "title": "20 secondes au lieu d’une heure de four : des chercheurs fabriquent du ciment au micro-ondes",
+    "url": "https://www.01net.com/actualites/20-secondes-au-lieu-dune-heure-de-four-des-chercheurs-fabriquent-du-ciment-au-micro-ondes.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Hardware",
+    "desc": "Tout le monde a déjà vu des étincelles jaillir d'un objet métallique oublié au micro-ondes. Des chercheurs américains les ont domptées pour cuire du ciment en vingt secondes. En France, la promesse bute pourtant sur une réalité chimique.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-42",
+    "title": "« Techniquement impossible » à supprimer : plus de 220 000 smartphones Android vendus avec un malware déjà installé",
+    "url": "https://www.01net.com/actualites/techniquement-impossible-a-supprimer-plus-de-220-000-smartphones-android-vendus-avec-un-malware-deja-installe.html",
+    "source": "01net",
+    "date": "2026-12-05",
+    "cat": "Sécurité",
+    "desc": "Kaspersky alerte sur la hausse spectaculaire des smartphones et tablettes Android livrés avec un malware à la sortie de l'usine. Le plus répandu des maliciels de ce genre s'intitule Keenadu. Ce redoutable virus a infecté plus de 220 000 appareils en dix mois. Selon les chercheurs, il est quasiment impossible à déloger d'un smartphone…",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-51",
+    "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
+    "url": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie banque en migrant ses 9 millions de clients français sur sa nouvelle entité bancaire. Enfin, sur un note plus négative, tous les acteurs de la tech ont fait peur à tout le monde en appelant le",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-52",
+    "title": "Le jour où la Nasa a fourni une centaine de tampons à Sally Ride pour une semaine dans l’espace",
+    "url": "https://www.numerama.com/sciences/2389853-le-jour-ou-la-nasa-a-fourni-une-centaine-de-tampons-a-sally-ride-pour-une-semaine-dans-lespace.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "En 1983, Sally Ride devient la première astronaute des États-Unis à entreprendre un voyage spatial. Une épreuve pour la Nasa, qui ne savait pas comment adapter un tel périple aux besoins d’une femme, ce qui l’a poussée à prendre des précautions peut-être un peu abusives.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-53",
+    "title": "Prime Video : grosse livraison de films de Noël pour passer de très bonnes fêtes",
+    "url": "https://www.numerama.com/pop-culture/2392535-prime-video-grosse-livraison-de-films-de-noel-pour-passer-de-tres-bonnes-fetes.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Entre les comédies romantiques cultes qu’on ressort chaque mois de décembre, les gros blockbusters d’action hivernaux qui changent des téléfilms sucrés et les grands classiques d’animation parfaits pour retomber en enfance, Prime Video a largement de quoi sauver vos soirées de fin d’année.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-54",
+    "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+    "url": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "[TRIBUNE] Les assistants d’IA lisent désormais nos comptes et commencent à payer pour nous. Reste à savoir jusqu’où se fier à leurs réponses, et qui portera la responsabilité de leurs actes, estime Tony Phe, CTPO de Panoply.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-55",
+    "title": "Les Anneaux de pouvoir saison 4 : à quoi s’attendre pour l’histoire de Sauron, Galadriel et toute la Terre du Milieu ?",
+    "url": "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Le 24 novembre 2026, Prime Video a commandé une saison 4 des Anneaux de pouvoir, quelques heures avant la mise en ligne du final de la saison 3. Ce final se termine sur la reddition de Sauron, qui se livre lui-même au roi de Númenor.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-56",
+    "title": "En attendant Avengers: Doomsday, on vous résume Avengers: Infinity War",
+    "url": "https://www.numerama.com/pop-culture/2392865-en-attendant-avengers-doomsday-on-vous-resume-avengers-infinity-war.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Le 16 décembre 2026, les Avengers retrouveront le chemin des salles obscures dans Avengers: Doomsday. Pour ce cinquième jour de notre calendrier de l’Avent consacré aux films à revoir avant le prochain Marvel, retour sur Avengers: Infinity War, l’épisode qui a fait basculer le MCU.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-57",
+    "title": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
+    "url": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent absolument afficher la carte de Leonida sur leur mur.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-58",
+    "title": "iPhone Duo : Apple revendique 400 000 applications optimisées, mais il reste du travail",
+    "url": "https://www.numerama.com/tech/2392819-iphone-duo-apple-revendique-400-000-applications-optimisees-mais-il-reste-du-travail.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "En quelques semaines, le catalogue d'applications adaptées au smartphone pliant d'Apple a doublé. Une progression rapide qui ne doit toutefois pas masquer les lacunes encore présentes, notamment du côté des applications populaires et des jeux.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-59",
+    "title": "GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?",
+    "url": "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Street Trash III, un mini-jeu mettant en scène des zombies. Avec ses cafés aux vitrines brisées et son terrain de basket, le quartier évoque Liberty City, la ville de GTA 4.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-60",
+    "title": "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
+    "url": "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
+    "source": "Numerama",
+    "date": "2026-12-05",
+    "cat": "Big Tech",
+    "desc": "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-62",
+    "title": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
+    "url": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
+    "source": "Next.ink",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé des petits jeux basés sur des idées et des réalisations graphiques de Flock, puis développés en partie avec l&#8217;aide d&#8217;IA génératives. Vous aviez jusqu’à fin septembre pour répondre",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-63",
+    "title": "Flock : Buzz cut !",
+    "url": "https://next.ink/272422/flock-buzz-cut/",
+    "source": "Next.ink",
+    "date": "2026-12-05",
+    "cat": "Numérique & Société",
+    "desc": "Ce récit sera court comme la nuque de Huang. Ce «&#160;pauvre&#160;» Jensen se fait tailler un short proprement, il a les oreilles qui chauffent et la coupe est franche. Allez, ce n’est qu’un mauvais moment à passer. Un conseil : investis dans les sociétés de popcorn ! Les traders sont formels : ce sera très [&#8230;]",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-3",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "source": "The Verge",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-4",
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "source": "The Verge",
+    "date": "2026-12-04",
+    "cat": "Hardware",
+    "desc": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in ",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-5",
+    "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+    "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+    "source": "The Verge",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search f",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-6",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "source": "The Verge",
+    "date": "2026-12-04",
+    "cat": "Big Tech",
+    "desc": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans s",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-11",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "source": "TechCrunch",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-12",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "source": "TechCrunch",
+    "date": "2026-12-04",
+    "cat": "Hardware",
+    "desc": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-13",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "source": "TechCrunch",
+    "date": "2026-12-04",
+    "cat": "IA & Modèles",
+    "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-14",
+    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "source": "TechCrunch",
+    "date": "2026-12-04",
+    "cat": "Startups & VC",
+    "desc": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-15",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "source": "TechCrunch",
+    "date": "2026-12-04",
+    "cat": "Big Tech",
+    "desc": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-16",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Large companies must offer a real person within 15 minutes or schedule a call.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-17",
+    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "LA used 100+ people and 2 helicopters in search for man.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-18",
+    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Big Tech",
+    "desc": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-19",
+    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Startups & VC",
+    "desc": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-20",
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Big Tech",
+    "desc": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-21",
+    "title": "Ars Live: How to make sure AI benefits society",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-22",
+    "title": "The European Space Agency is seeking its own human spaceflight program",
+    "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-23",
+    "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+    "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+    "source": "Ars Technica",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "How a university team mixed people and tech to decide who needs treatment fast.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-43",
+    "title": "« Plus important que jamais » : face à l’IA, l’ANSSI appelle la France à blinder son chiffrement",
+    "url": "https://www.01net.com/actualites/plus-important-que-jamais-face-a-lia-lanssi-appelle-la-france-a-blinder-son-chiffrement.html",
+    "source": "01net",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "L’ANSSI a réagi ce vendredi 4 décembre à l’alerte américaine sur le chiffrement. Selon l’agence française de cybersécurité, les récentes avancées réalisées grâce à l’IA n’ont « pas d’implication pratique immédiate ». Elle appelle tout de même les organisations à accélérer leur passage à la cryptographie post-quantique, avec un objectif fixé à fin 2",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-44",
+    "title": "Free veut exploiter vos données pour son IA, voici comment l’en empêcher",
+    "url": "https://www.01net.com/actualites/free-exploiter-donnees-abonnes-ia-comment-empecher.html",
+    "source": "01net",
+    "date": "2026-12-04",
+    "cat": "Sécurité",
+    "desc": "Free entend mettre les données personnelles de ses abonnés à contribution pour développer ses propres IA. Cette nouvelle politique de confidentialité soulève des questions sur les informations collectées et les moyens de s'opposer à leur utilisation.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-61",
+    "title": "En attendant Avengers: Doomsday, on vous résume le tout premier film Avengers",
+    "url": "https://www.numerama.com/pop-culture/2392317-en-attendant-avengers-doomsday-on-vous-resume-le-tout-premier-film-avengers.html",
+    "source": "Numerama",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Le 16 décembre 2026, les Avengers feront leur grand retour au cinéma dans Avengers: Doomsday. Pour ce quatrième jour de notre calendrier de l'Avent consacré aux films à voir avant la sortie du prochain Marvel, place au tout premier film Avengers.",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-64",
+    "title": "☕️ [MàJ] 4 millions de patients concernés par une fuite de données au CHU de Bordeaux",
+    "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
+    "source": "Next.ink",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Mise à jour, 4 décembre : le CHU de Bordeaux a donné de plus amples détails sur la fuite de données dont il a été victime le 23 novembre. Le volume des données concernées par la cyberattaque a été revu à la hausse, a indiqué le prestataire de réponse aux incidents de sécurité (PRIS) du [&#8230;]",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-65",
+    "title": "Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA",
+    "url": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
+    "source": "Next.ink",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Free a annoncé par mail à ses abonnés une mise à jour de la politique de confidentialité qui encadre l&#8217;utilisation de leurs données personnelles. L&#8217;opérateur invoque l&#8217;intérêt légitime pour justifier l&#8217;entraînement de ses IA, et mentionne le fait que ces données puissent être accédées par des partenaires ou prestataires de s",
+    "auto": true
+  },
+  {
+    "id": "tech-1796489047-66",
+    "title": "Wikipédia lance son opération « Noël sans IA »",
+    "url": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
+    "source": "Next.ink",
+    "date": "2026-12-04",
+    "cat": "Numérique & Société",
+    "desc": "Suite au récent partenariat entre Next et Wikimédia, l&#8217;encyclopédie se retrouve à devoir nettoyer, corriger ou remplacer plus de 30 000 références et notes de bas de page émanant de 2 187 sites d’infos identifiés par Next comme étant générés par IA. Elle propose aux internautes d&#8217;y contribuer, à raison d&#8217;un site par jour, façon [&",
+    "auto": true
+  },
+  {
     "id": "tech-1796402073-0",
     "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
     "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
@@ -277,526 +797,6 @@
     "date": "2026-12-04",
     "cat": "Hardware",
     "desc": "Les fêtes de fin d'année approchent. Il sera bientôt l'heure de rejoindre votre famille pour passer les fêtes. Si vous ne souhaitez pas partir avec la boule au ventre en laissant votre maison à la merci des cambrioleurs, Sector Alarm, l'un des leaders de la télésurveillance, a la solution.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-51",
-    "title": "Protégez votre maison avec les systèmes d’alarmes Sector Alarm (frais d’installation offerts)",
-    "url": "https://www.01net.com/bons-plans/protegez-votre-maison-avec-les-systemes-dalarmes-sector-alarm-frais-dinstallation-offerts.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Hardware",
-    "desc": "Soyez tranquille toute l’année grâce à Sector Alarm.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-52",
-    "title": "Sector Alarm : quel est le système de télésurveillance le moins cher ?",
-    "url": "https://www.01net.com/actualites/sector-alarm-quel-est-le-systeme-de-telesurveillance-le-moins-cher.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Hardware",
-    "desc": "Sector Alarm est la solution pour que vous puissiez vous absenter sans craindre le pire.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-53",
-    "title": "Sector Alarm : quel est le meilleur système de télésurveillance ?",
-    "url": "https://www.01net.com/bons-plans/sector-alarm-quel-est-le-meilleur-systeme-de-telesurveillance.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Hardware",
-    "desc": "Les vacances d’été arrivent. Profitez-en dès maintenant pour sécuriser votre domicile.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-54",
-    "title": "Sector Alarm : la solution idéale pour sécuriser votre maison en 2026",
-    "url": "https://www.01net.com/bons-plans/sector-alarm-la-solution-ideale-pour-securiser-votre-maison-en-2026.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Hardware",
-    "desc": "Votre sécurité n’a pas de prix. Investissez dans un système complet comme celui proposé par Sector Alarm et absentez-vous en toute sérénité.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-55",
-    "title": "Sector Alarm : 5 bonnes raisons de choisir ce système d’alarme pour dormir sur vos 2 oreilles",
-    "url": "https://www.01net.com/bons-plans/sector-alarm-5-bonnes-raisons-de-choisir-ce-systeme-dalarme-pour-dormir-sur-vos-2-oreilles.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Hardware",
-    "desc": "Si vous voulez protéger au mieux votre domicile, Sector Alarm est votre meilleur allié. On vous explique.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-56",
-    "title": "Après le populaire Muse Charm, Meta envisagerait déjà d’autres produits IA",
-    "url": "https://www.01net.com/actualites/apres-le-populaire-muse-charm-meta-reflechit-deja-autres-produits-ia-smartphone-montre-connectee.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "Face à l'apparent succès du Muse Charm, ce petit boîtier IA, Meta réfléchirait à lancer d'autres produits prochainement. Aucune annonce pour le moment, mais Meta lance une perche et semble prendre la température.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-57",
-    "title": "Le Bitcoin plonge : l’alerte américaine sur le chiffrement sème la panique sur le marché crypto",
-    "url": "https://www.01net.com/actualites/le-bitcoin-plonge-lalerte-americaine-sur-le-chiffrement-seme-la-panique-sur-le-marche-crypto.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Le Bitcoin traverse une phase baissière particulièrement violente. La cryptomonnaie s'est effondrée autour des 50 000 dollars, loin de son record absolu. La chute s'est déclenchée juste après l’alerte de la NSA et des géants de la tech, qui appellent toute l'industrie à adopter en urgence un chiffrement plus robuste pour résister aux ordinateurs qu",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-58",
-    "title": "Un hacker pirate la PS5 et lance un ultimatum à Sony",
-    "url": "https://www.01net.com/actualites/ps5-hacker-annonce-jailbreak-console-lance-ultimatum-sony.html",
-    "source": "01net",
-    "date": "2026-12-04",
-    "cat": "Sécurité",
-    "desc": "Un hacker menace de dévoiler un jailbreak de la PS5 le 1er janvier 2027 si Sony ne corrige pas une faille de sécurité d'ici là. Cette opération pourrait permettre de contourner les protections de la console, mais priver les joueurs de l'accès au PSN et aux jeux en ligne.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-59",
-    "title": "Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme",
-    "url": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Nutanix prévoit pour début 2027 une offre fonctionnellement plus riche que NCI Starter, mais plafonnée à 200 cœurs et 4 nœuds physiques. The post Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-60",
-    "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-    "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "L'État précise l'usage de 200 millions € supplémentaires issus de France 2030. L'IA appliquée à la cyberdéfense en capte 130 millions, avec en ligne de mire une offre souveraine déployée dans les administrations. The post Cybersécurité : l&rsquo;État répartit 200 millions € sur l&rsquo;IA et le post-quantique appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-61",
-    "title": "L’École polytechnique et Bank of America lancent une chaire d’IA en finance",
-    "url": "https://www.silicon.fr/emploi-formation-1373/l-ecole-polytechnique-et-bank-of-america-lancent-une-chaire-230890",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "La chaire AIDA-F doit générer, par l'IA générative, des scénarios de marché jamais observés pour mieux tester la résistance des portefeuilles. Bank of America partagera des données de marché. The post L&rsquo;École polytechnique et Bank of America lancent une chaire d&rsquo;IA en finance appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-62",
-    "title": "RSSI 2030 : après les remparts, l’arbitrage",
-    "url": "https://www.silicon.fr/cybersecurite-1371/rssi-2030-apres-les-remparts-larbitrage-230884",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Que seront les RSSI en 2030 ? Quinze responsables de la cybersécurité de grands groupes français se sont projetés dans le rapport « Prospective – RSSI 2030 » du Campus Cyber. The post RSSI 2030 : après les remparts, l&rsquo;arbitrage appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-63",
-    "title": "Open source : les secteurs critiques en quête de plus de cohérence",
-    "url": "https://www.silicon.fr/open-source-1375/open-source-secteurs-critiques-230864",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Open Source",
-    "desc": "Les entités des secteurs critiques constatent le manque de cohérence des logiciels de sécurité open source. The post Open source : les secteurs critiques en quête de plus de cohérence appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-64",
-    "title": "Le coût caché des langues dans les déploiements internationaux d’IA",
-    "url": "https://www.silicon.fr/data-ia-1372/le-cout-cache-des-langues-dans-les-deploiements-internationaux-dia-230876",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "{ Tribune Expert } - Dans un déploiement international, les écarts de coûts et de précision d'une langue à l'autre déterminent directement la rentabilité du projet. The post Le coût caché des langues dans les déploiements internationaux d&rsquo;IA appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-65",
-    "title": "F5 va racheter Zenity 700 millions $ pour sécuriser les agents IA",
-    "url": "https://www.silicon.fr/business-1367/f5-va-racheter-zenity-700-millions-pour-securiser-les-agents-230872",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "En rachetant Zenity, F5 étend aux agents IA sa protection, jusqu'ici centrée sur les utilisateurs et les modèles. L'enjeu : vérifier qu'un agent, même autorisé, agit conformément à sa mission. The post F5 va racheter Zenity 700 millions $ pour sécuriser les agents IA appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-66",
-    "title": "L’IA en tête des budgets IT, mais 6 % en mesurent la valeur",
-    "url": "https://www.silicon.fr/data-ia-1372/pwc-l-ia-en-tete-des-budgets-it-mais-6-en-mesurent-la-valeur-230866",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Les dirigeants technologiques sondés par PwC veulent faire de l'IA agentique leur priorité d'investissement IT. Très peu savent pourtant relier ces dépenses à la valeur qu'elles créent. The post L&rsquo;IA en tête des budgets IT, mais 6 % en mesurent la valeur appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-67",
-    "title": "Salesforce relève son objectif annuel après un trimestre à +13 %",
-    "url": "https://www.silicon.fr/business-1367/salesforce-releve-son-objectif-annuel-apres-un-trimestre-230856",
-    "source": "Silicon.fr",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Salesforce relève sa prévision de chiffre d'affaires annuel et met en avant l'adoption de ses produits d'IA. Le rachat d'Informatica apporte toutefois un peu plus de 3 points de croissance sur l'exercice. The post Salesforce relève son objectif annuel après un trimestre à +13 % appeared first on Silicon.fr .",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-74",
-    "title": "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
-    "url": "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Intermarché prépare le retour de son loup « mal-aimé ». Une nouvelle publicité est attendue. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce défectueuse, la peluche ne sera pas livrée avant Noël 2026. Il sera néanmoins possible de la précommander bientôt : voici où et quan",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-75",
-    "title": "La Lenovo Legion Go S revient à un super prix grâce à une promotion, à temps pour Noël",
-    "url": "https://www.numerama.com/tech/2392389-la-lenovo-legion-go-s-revient-a-un-super-prix-grace-a-une-promotion-a-temps-pour-noel.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "[Deal du jour] Juste après le Black Friday, PC Componentes fait passer la Lenovo Legion Go S à 552,21 €. Cette console portable tourne sous SteamOS, le système du Steam Deck, et vous permet d'emporter votre bibliothèque Steam partout.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-76",
-    "title": "Ne vous laissez pas avoir par les réseaux sociaux : vous pourrez faire des virements à Noël",
-    "url": "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Comme tous les ans, des titres alarmistes annoncent des virements bancaires « impossibles » pendant les fêtes. La fermeture du système européen ne dure pourtant que trois jours à Noël, soit un simple week-end prolongé, et ne concerne pas les virements instantanés ou Wero.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-77",
-    "title": "Pourquoi BYD s’intéresse à un second terrain en France ?",
-    "url": "https://www.numerama.com/vroom/2392473-pourquoi-byd-sinteresse-a-un-second-terrain-en-france.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Quelques jours après avoir confirmé ses discussions pour reprendre l’usine d’Hambach en Moselle, le patron de BYD a été aperçu arpentant un terrain de 150 hectares à Rivesaltes, près de Perpignan. BYD y envisage une usine de batteries.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-78",
-    "title": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
-    "url": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "IA & Modèles",
-    "desc": "D'après le New York Times de ce jeudi 3 décembre 2026, la NSA a demandé ces dernières semaines à OpenAI et Anthropic de suspendre leurs recherches en cryptographie. Elle voudrait aussi que la suite de ces travaux revienne à une petite équipe en lien étroit avec elle.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-79",
-    "title": "« Made in Europe » ou « Made with Europe » : les Vingt-Sept n’arrivent pas toujours à trancher pour l’automobile",
-    "url": "https://www.numerama.com/vroom/2392173-made-in-europe-ou-made-with-europe-les-vingt-sept-narrivent-pas-toujours-a-trancher-pour-lautomobile.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Ce jeudi 3 décembre à Bruxelles, les Vingt-Sept ne se sont pas mis d'accord sur la liste des pays hors UE dont les pièces compteront comme européennes pour les voitures électriques aidées. L'Irlande, qui préside le Conseil de l'UE, veut un accord d'ici le 9 décembre.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-80",
-    "title": "Retour du loup d’Intermarché : à quelle heure et sur quelle chaîne sera dévoilée la nouvelle publicité de Noël ?",
-    "url": "https://www.numerama.com/politique/2391845-retour-du-loup-dintermarche-a-quelle-heure-et-sur-quelle-chaine-sera-devoilee-la-nouvelle-publicite-de-noel.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Intermarché va enfin diffuser Le Mal-Aimé 2, la suite de sa précédente publicité de Noël qui avait ému Internet fin 2025. La nouvelle publicité sera révélée ce samedi 5 décembre 2026. Mais à quel heure exacte, et où pourra-t-on la découvrir ? Intermarché a donné les détails à Numerama.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-81",
-    "title": "1 004 secondes de feu : le moteur de New Glenn bat son record, pendant que la fusée reste clouée au sol",
-    "url": "https://www.numerama.com/sciences/2392297-1-004-secondes-de-feu-le-moteur-de-new-glenn-bat-son-record-pendant-que-la-fusee-reste-clouee-au-sol.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Le BE-3U, le moteur de l'étage supérieur de la fusée New Glenn, a tourné 1&nbsp;004 secondes d'affilée lors d'un essai au sol. Pour Dave Limp, CEO de Blue Origin, c'est un record pour ce programme, alors que la fusée elle-même n'a plus volé depuis avril 2026 et reste clouée au sol depuis une explosion fin mai.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-82",
-    "title": "Tesla FSD : la France change d’avis et soutiendra son déploiement au vote européen",
-    "url": "https://www.numerama.com/vroom/2392281-tesla-fsd-la-france-change-davis-et-soutiendra-son-deploiement-au-vote-europeen.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "La France votera en faveur du FSD, la conduite assistée de Tesla, lors du vote européen du 15 décembre 2026. Le ministre des Transports, Philippe Tabarot, l’a annoncé ce vendredi 4 décembre, après des essais sur route menés par ses services et des modifications apportées par Tesla à la demande de Paris.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-83",
-    "title": "Warner : jeux vidéo, cinéma, l’entreprise pourrait licencier 50% de son effectif",
-    "url": "https://www.numerama.com/pop-culture/2392175-warner-jeux-video-cinema-lentreprise-pourrait-licencier-50-de-son-effectif.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Deux mois seulement après le rachat pharaonique de Warner Bros. Discovery par Paramount Skydance pour 111 milliards de dollars (environ 99 milliards d'euros), Hollywood découvre l'ampleur des suppressions d'emplois qui se préparent. Selon le Los Angeles Times, ça risque de faire mal.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-84",
-    "title": "Avengers Endgame : on sait enfin qui a harcelé « Fat Thor » dans Fortnite",
-    "url": "https://www.numerama.com/pop-culture/2392125-avengers-endgame-on-sait-enfin-qui-a-harcele-fat-thor-dans-fortnite.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "L'un des plus gros mystères du film Avengers: Endgame a enfin été résolu. Noobmaster69, le joueur de Fortnite qui insultait Korg et s'attirait les menaces de Thor, est en réalité… Shang-Chi ! Ou plutôt Simu Liu, son interprète.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-85",
-    "title": "Les 5 vélos électriques reconditionnés du jour (un joli Velo de Ville à courroie à 1 899 € au lieu de 5 592 € dans le lot)",
-    "url": "https://www.numerama.com/vroom/2392129-les-5-velos-electriques-reconditionnes-du-jour-un-joli-velo-de-ville-a-courroie-a-1-899-e-au-lieu-de-5-592-e-dans-le-lot.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "[Les vélos du jour] Upway et Rebike ont mis en ligne de nouveaux vélos électriques haut de gamme. Comme d'hab, on a retenu 5 modèles 2025 et 2026 à moteur Bosch Performance Line CX, entre 1 899 et 2 449 €, dont un VTT tout-suspendu et deux vélos à courroie qui ne demandent presque aucun entretien.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-86",
-    "title": "Elon Musk promet un « hybride Airbnb-Uber » avec le Cybercab, mais son propre contrat dit le contraire",
-    "url": "https://www.numerama.com/vroom/2391833-elon-musk-promet-un-hybride-airbnb-uber-avec-le-cybercab-mais-son-propre-contrat-dit-le-contraire.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "Elon Musk a confirmé que Tesla vendra ses premiers Cybercab à des particuliers d'ici à la fin du mois de décembre 2026, à 29 990 dollars (environ 27 600 euros hors taxes) plus un abonnement obligatoire. En revanche, il n'a donné aucune date pour qu'ils puissent les louer comme taxis.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-87",
-    "title": "Amazon fait perdre plus de 300 € au grand téléviseur Samsung Mini LED de 75 pouces sorti cette année",
-    "url": "https://www.numerama.com/tech/2391975-amazon-fait-perdre-plus-de-300-e-au-grand-televiseur-samsung-mini-led-de-75-pouces-sorti-cette-annee.html",
-    "source": "Numerama",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "[Deal du jour] À trois semaines de Noël, Amazon baisse le prix d'un des téléviseurs Mini LED de la gamme 2026 de Samsung. Le M70H en 75 pouces passe à 679,98 € au lieu de 999 €.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-88",
-    "title": "Le PDG du CNRS impose sa réorganisation malgré les réticences de certaines communautés",
-    "url": "https://next.ink/271511/le-pdg-du-cnrs-impose-sa-reorganisation-malgre-les-reticences-de-certaines-communautes/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Le nouveau PDG du CNRS, Thierry Dauxois, veut imposer son projet de réorganisation de l&#8217;organisme de manière intégrale. Le conseil scientifique s&#8217;est pourtant prononcé contre la fusion des instituts de maths et informatique et estime le calendrier « irréaliste ». Alors que le gouvernement remet en cause l&#8217;indépendance du CNRS conc",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-89",
-    "title": "Kubii et DoorDash victimes de fuites de données",
-    "url": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Les fuites de données se suivent sans nécessairement se ressembler. Au tour de Kubii et DoorDash d&#8217;être touchés par des incidents de sécurité qui vont alimenter des campagnes de hameçonnage. Kubii, revendeur de produits électroniques (dont Raspberry Pi en France), a prévenu ses clients d&#8217;un incident de sécurité informatique : « Des pers",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-90",
-    "title": "La France votera en faveur de la conduite assistée de Tesla",
-    "url": "https://next.ink/272345/la-france-votera-en-faveur-de-la-conduite-assistee-de-tesla/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "La France votera en faveur du déploiement du système de conduite assistée de Tesla dans l&#8217;Union européenne. Il manque encore quelques voix des États membres pour que le vote, prévu le 15 décembre, aboutisse à une autorisation du FSD. En juillet, Philippe Tabarot, le ministre des Transports, avait dit non au FSD de Tesla. La [&#8230;]",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-91",
-    "title": "Bluesky & co : le protocole AT a maintenant ses Spaces privés",
-    "url": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "Le protocole sur lequel repose Bluesky permet désormais de publier des contenus réservés à un cercle choisi. Disponibles en bêta, ces « Spaces » filtrent l&#8217;accès, mais les données ne sont pas chiffrées. Sur le protocole AT – souvent appelé atproto –, chaque compte stocke ses publications dans un dépôt personnel entièrement public. Le projet [",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-92",
-    "title": "Pourquoi Next se dote d’une charte sur l’IA générative",
-    "url": "https://next.ink/271836/pourquoi-next-se-dote-dune-charte-sur-lia-generative/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Hardware",
-    "desc": "Next publie la charte qui encadre les usages de l&#8217;IA générative au sein de sa rédaction. Ce document formalise l&#8217;engagement, jusqu&#8217;ici tacite, selon lequel la rédaction s&#8217;interdit de recourir à des outils d&#8217;IA générative dans la rédaction ou l&#8217;illustration de ses articles. La vague de l&#8217;intelligence artific",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-93",
-    "title": "Datacenters dans l’espace : le plan de NVIDIA et SpaceX, Google tempère, l’Europe avance",
-    "url": "https://next.ink/272141/datacenters-dans-lespace-le-plan-de-nvidia-et-spacex-google-tempere-leurope-avance/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "Sur beaucoup de projets, l’acceptation est un sujet sensible. Centrale nucléaire, déchetterie, centre de traitement des eaux, usines chimiques et datacenters sont des exemples que l’on peut résumer à une expression : « Pas dans mon arrière-cour ». Pour les datacenters, pour l’intelligence artificielle générative notamment, une idée fait son chemin ",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-94",
-    "title": "☕️ Cybersécurité : sept mois après l’annonce, l’État précise la répartition des 200 millions",
-    "url": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Numérique & Société",
-    "desc": "L’annonce était attendue depuis… le mois d’avril, après l’annonce de Sébastien Lecornu d’un plan pour renforcer la cybersécurité de l’État et essayer de stopper l’hémorragie des «&#160;fuites » de données. Face à l’urgence, le détail devait arriver dans la semaine… mais ce n’est finalement que sept mois plus tard que le gouvernement précise la répa",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-95",
-    "title": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
-    "url": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "IA & Modèles",
-    "desc": "Après avoir inauguré sa nouvelle famille Qwen4 avec un énorme modèle Max mi-novembre, Alibaba vient de mettre à disposition un LLM beaucoup plus réduit, Qwen4-35B-A3B, avec ses poids. Il repose sur une architecture hybride, comme un nombre croissant d’autres modèles. Le 4 décembre, Alibaba a mis en ligne sur Hugging Face les poids de Qwen4-35B-A3B,",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-96",
-    "title": "Bruxelles reproche à Meta de laisser passer trop de pubs frauduleuses",
-    "url": "https://next.ink/272134/bruxelles-reproche-a-meta-de-laisser-passer-trop-de-pubs-frauduleuses/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "Des millions de publicités frauduleuses ont cumulé des milliards d’affichages sur Facebook et Instagram dans l’Union européenne. Dans ses conclusions préliminaires, la Commission estime que Meta a mal évalué les risques pour ses utilisateurs et n’en a pas fait assez pour les protéger. Le groupe conteste ces conclusions. Meta est de nouveau sous le ",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-97",
-    "title": "NVIDIA : jeu de massacre au Sénat pour Jensen Huang",
-    "url": "https://next.ink/272131/nvidia-jeu-de-massacre-au-senat-pour-jensen-huang/",
-    "source": "Next.ink",
-    "date": "2026-12-04",
-    "cat": "Big Tech",
-    "desc": "Rude semaine pour Jensen Huang. Le patron de NVIDIA a été auditionné par deux fois à Washington, d&#8217;abord mardi 1er décembre à huis clos par la commission des affaires étrangères et la commission de la Chine de la Chambre des représentants. Puis ce jeudi 3 décembre, cette fois en public et devant les caméras, par [&#8230;]",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-16",
-    "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Startups & VC",
-    "desc": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-17",
-    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-    "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Big Tech",
-    "desc": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-18",
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Big Tech",
-    "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-19",
-    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Sécurité",
-    "desc": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-20",
-    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Big Tech",
-    "desc": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-21",
-    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Startups & VC",
-    "desc": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-22",
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Hardware",
-    "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-23",
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "source": "TechCrunch",
-    "date": "2026-12-03",
-    "cat": "Big Tech",
-    "desc": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-26",
-    "title": "The NSA's six steps to prepare for post-quantum cryptography",
-    "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-    "source": "Ars Technica",
-    "date": "2026-12-03",
-    "cat": "Hardware",
-    "desc": "Preparing for quantum-safe encryption means securing today's systems.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-27",
-    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-    "source": "Ars Technica",
-    "date": "2026-12-03",
-    "cat": "Big Tech",
-    "desc": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-    "auto": true
-  },
-  {
-    "id": "tech-1796402073-28",
-    "title": "Two intact royal tombs discovered in Guatemalan jungle",
-    "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-    "source": "Ars Technica",
-    "date": "2026-12-03",
-    "cat": "Numérique & Société",
-    "desc": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
     "auto": true
   }
 ]
