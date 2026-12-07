@@ -1,6 +1,16 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-06T16:44:42
+// Dernière collecte : 2026-12-07T21:16:10
 window.AUTO_VEILLE = [
+  {
+    id: "auto-1796678141-65",
+    title: "Contrôle des concentrations numériques : le préjudice d'écosystème fondé sur un effet de levier inversé",
+    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/controle-des-concentrations-numeriques-le-prejudice-d-ecosysteme-fonde-sur-un-effet-de-levier-inverse-DNU100j9",
+    source: "Lextenso",
+    date: "2026-12-08",
+    cat: "Jurisprudence",
+    desc: "Le Tribunal de l&#039;Union europ&eacute;enne a valid&eacute;, dans son arr&ecirc;t du 9 septembre 2026, l&#039;analyse de la Commission quant &agrave; l&#039;interdiction du rachat d&#039;eTraveli par Booking consacrant pour la premi&egrave;re fois la th&eacute;orie du pr&eacute;judice d&#039;&eacute;cosyst&egrave;me fond&eacute;e sur un effet de ",
+    auto: true
+  },
   {
     id: "auto-1796402051-74",
     title: "Le consentement préalable au dépôt et à la lecture de cookies sur un site (Conseil d'État) ou une application (CNIL)",
@@ -29,6 +39,16 @@ window.AUTO_VEILLE = [
     date: "2026-12-08",
     cat: "RGPD",
     desc: "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    auto: true
+  },
+  {
+    id: "auto-1796678141-0",
+    title: "Retour sur la journée scientifique de l’INESIA",
+    url: "https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia/",
+    source: "ANSSI",
+    date: "2026-12-07",
+    cat: "Cybersécurité",
+    desc: "Retour sur la journée scientifique de l'INESIA au cours de laquelle l'institut a présenté ses travaux sur l'impact de l'IA sur la sécurité des systèmes d'information critiques.",
     auto: true
   },
   {
@@ -772,34 +792,14 @@ window.AUTO_VEILLE = [
     auto: true
   },
   {
-    id: "auto-1796575458-0",
-    title: "Campagnes de déstabilisation et sabotage menées à l’encontre des intérêts français par la République islamique d’Iran",
-    url: "https://cyber.gouv.fr/actualites/campagnes-de-d%C3%A9stabilisation-et-sabotage-men%C3%A9es-%C3%A0-lencontre-des-int%C3%A9r%C3%AAts-fran%C3%A7ais-par-la-r%C3%A9publique-islamique-diran/",
+    id: "auto-1796678141-1",
+    title: "Participation de l’ANSSI à l’European Cyber Week (ECW) 2026",
+    url: "https://cyber.gouv.fr/actualites/anssi-ecw-2026/",
     source: "ANSSI",
     date: "2026-11-09",
     cat: "Cybersécurité",
-    desc: "Depuis les années 2020, le Centre de coordination des Crises Cyber (C4) [1] a observé des attaques à but de déstabilisation et [...]",
-    auto: true
-  },
-  {
-    id: "auto-1796575458-65",
-    title: "Le devoir de signalement des vulnérabilités et incidents graves imposé par le règlement Cyber-résilience",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/le-devoir-de-signalement-des-vulnerabilites-et-incidents-graves-impose-par-le-reglement-cyber-resilience-DNU100j2",
-    source: "Lextenso",
-    date: "2026-11-09",
-    cat: "Cybersécurité",
-    desc: "Depuis le 11&nbsp;septembre 2026, les fabricants de produits comportant des &eacute;l&eacute;ments num&eacute;riques doivent, en vertu du r&egrave;glement (UE) 2024/2847, signaler les vuln&eacute;rabilit&eacute;s activement exploit&eacute;es et les incidents graves affectant ces produits. Le d&eacute;cret n&deg;&nbsp;2026-944 d&eacute;signe l&#039;",
-    auto: true
-  },
-  {
-    id: "auto-1796575458-66",
-    title: "Blocage de services IPTV : l'intermédiaire technique est soumis à une obligation de moyens",
-    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n10/blocage-de-services-iptv-l-intermediaire-technique-est-soumis-a-une-obligation-de-moyens-DNU100j1",
-    source: "Lextenso",
-    date: "2026-11-09",
-    cat: "Jurisprudence",
-    desc: "L&#039;interm&eacute;diaire technique, auquel un jugement a ordonn&eacute; la mise en place de mesures visant &agrave; bloquer l&#039;acc&egrave;s &agrave; des services diffusant des contenus soumis &agrave; des droits d&#039;exclusivit&eacute;, est assujetti &agrave; une obligation de moyens et non de r&eacute;sultat, de sorte que sa responsabilit",
+    desc: "Du 16 au 19 novembre 2026, l’ANSSI participera à l’European Cyber Week (ECW), le grand rendez-vous européen des acteurs de la [...]",
     auto: true
   },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-06T16:44:42";
+window.AUTO_VEILLE_UPDATED = "2026-12-07T21:16:10";
