@@ -1,5 +1,85 @@
 [
   {
+    "id": "auto-1796759797-0",
+    "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+    "url": "https://www.cnil.fr/fr/paname",
+    "source": "CNIL",
+    "date": "2026-12-08",
+    "cat": "RGPD",
+    "desc": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&amp;nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-1",
+    "title": "PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer la confidentialité des IA",
+    "url": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
+    "source": "ANSSI",
+    "date": "2026-12-08",
+    "cat": "RGPD",
+    "desc": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-50",
+    "title": "Déploiement des IA agentiques à l’échelle : gouvernance, architectures et modèles opérationnels",
+    "url": "https://www.cigref.fr/deploiement-des-ia-agentiques-a-lechelle-gouvernance-architectures-et-modeles-operationnels",
+    "source": "CIGREF",
+    "date": "2026-12-08",
+    "cat": "Contrats IT",
+    "desc": "Comment déployer l’IA agentique à l’échelle sans perdre la maîtrise des actions confiées aux agents ? Dans « Déploiement des IA agentiques à l’échelle : gouvernance, architectures et modèles opérationnels », le Cigref réunit les pratiques observées chez ses membres, grandes entreprises et administrations publiques, pour passer de l’expérimentation ",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-51",
+    "title": "Deploying agentic AI at scale: governance, architectures and operational models",
+    "url": "https://www.cigref.fr/deploying-agentic-ai-at-scale-governance-architectures-and-operational-models",
+    "source": "CIGREF",
+    "date": "2026-12-08",
+    "cat": "Contrats IT",
+    "desc": "How can organisations deploy agentic AI at scale without losing control over the actions entrusted to agents? In ‘Deploying agentic AI at scale: governance, architectures and operational models’, Cigref brings together the practices observed amongst its members, both major companies and public administrations, to help them move from experimentation",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-52",
+    "title": "European organizations join forces to advance a resilient open-source alternative",
+    "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative",
+    "source": "CIGREF",
+    "date": "2026-12-08",
+    "cat": "Plateformes",
+    "desc": "Led by TOSIT with the support of Cigref, major European organizations are joining forces with software publishers OpenProject and XWiki to advance a resilient, open-source alternative to proprietary project and knowledge management platforms. Ce communiqué de presse est disponible en français (French version) Paris, 8 December 2026 Within TOSIT (Th",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-53",
+    "title": "Des organisations européennes s’allient pour développer une alternative open source résiliente",
+    "url": "https://www.cigref.fr/des-organisations-europeennes-sallient-pour-developper-une-alternative-open-source-resiliente",
+    "source": "CIGREF",
+    "date": "2026-12-08",
+    "cat": "Plateformes",
+    "desc": "Sous l&#8217;impulsion de TOSIT, avec le soutien du Cigref, de grandes organisations européennes s&#8217;associent aux éditeurs de logiciels OpenProject et XWiki pour développer une alternative open source résiliente aux plateformes propriétaires de gestion de projets et de connaissances. This press release is available in English (version anglaise",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-66",
+    "title": "IAG et droits des éditeurs de presse",
+    "url": "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/iag-et-droits-des-editeurs-de-presse-DNU100j7",
+    "source": "Lextenso",
+    "date": "2026-12-08",
+    "cat": "Jurisprudence",
+    "desc": "Selon l&#039;avocat g&eacute;n&eacute;ral Szpunar, l&#039;extraction et l&#039;exploitation en temps r&eacute;el d&#039;articles de presse par des chatbots fond&eacute;s sur l&#039;IA peuvent porter atteinte aux droits des &eacute;diteurs de presse. Conclusions de l&#039;avocat g&eacute;n&eacute;ral Szpunar, aff. n&deg; C-250/25, Like Company, 3 no",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-67",
+    "title": "Portée de la présomption de désignation de Bytedance Ltd comme contrôleur d'accès au sens du DMA",
+    "url": "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/portee-de-la-presomption-de-designation-de-bytedance-ltd-comme-controleur-d-acces-au-sens-du-dma-DNU100j6",
+    "source": "Lextenso",
+    "date": "2026-12-08",
+    "cat": "Plateformes",
+    "desc": "L&#039;article 3 du DMA pr&eacute;voit pour d&eacute;signer les contr&ocirc;leurs d&#039;acc&egrave;s une pr&eacute;somption quantitative et les conditions qui permettent &agrave; l&#039;entreprise d&eacute;sign&eacute;e de la renverser. La d&eacute;signation de la soci&eacute;t&eacute; Bytedance Ltd (TikTok) comme contr&ocirc;leur d&#039;acc&egrav",
+    "auto": true
+  },
+  {
     "id": "auto-1796678141-65",
     "title": "Contrôle des concentrations numériques : le préjudice d'écosystème fondé sur un effet de levier inversé",
     "url": "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-nweb/controle-des-concentrations-numeriques-le-prejudice-d-ecosysteme-fonde-sur-un-effet-de-levier-inverse-DNU100j9",
@@ -37,6 +117,16 @@
     "date": "2026-12-08",
     "cat": "RGPD",
     "desc": "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    "auto": true
+  },
+  {
+    "id": "auto-1796759797-2",
+    "title": "Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par l’INESIA",
+    "url": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/",
+    "source": "ANSSI",
+    "date": "2026-12-07",
+    "cat": "Cybersécurité",
+    "desc": "Retour sur la journée scientifique de l'INESIA au cours de laquelle l'institut a présenté ses travaux sur l'impact de l'IA sur la sécurité des systèmes d'information critiques.",
     "auto": true
   },
   {
@@ -707,96 +797,6 @@
     "date": "2026-11-13",
     "cat": "RGPD",
     "desc": "EDPS publishes Opinion on EU KIDS Act francesco Fri, 11/13/2026 - 11:03 13 NOV 2026 On 17 September 2026, the European Commission presented its&nbsp; proposal for the EU KIDS Act (‘EU Keeping Internet Digital Spaces Accountable and Trustworthy’) . In its Opinion published on 12 November, the European Data Protection Supervisor (EDPS)&nbsp;strongly ",
-    "auto": true
-  },
-  {
-    "id": "auto-1795462971-51",
-    "title": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
-    "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en",
-    "source": "EDPB",
-    "date": "2026-11-13",
-    "cat": "Contrats IT",
-    "desc": "Brussels 13 November – At its latest plenary, the EDPB adopted a statement on the use of other models of contractual clauses for onward transfers of personal data * . The statement welcomes recent updates made by the European Commission on its FAQs on the EU Standard Contractual Clauses (SCCs) **, recognising that the Model Contractual Clauses (MCC",
-    "auto": true
-  },
-  {
-    "id": "auto-1794851111-0",
-    "title": "Ordre du jour de la séance plénière du 12 novembre 2026",
-    "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-12-novembre-2026",
-    "source": "CNIL",
-    "date": "2026-11-12",
-    "cat": "RGPD",
-    "desc": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 12 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-    "auto": true
-  },
-  {
-    "id": "auto-1794584999-27",
-    "title": "Notification à la Commission européenne – Taux de rémunération du capital",
-    "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/notification-a-la-commission-europeenne-taux-de-remuneration-du-capital-121126.html",
-    "source": "ARCEP",
-    "date": "2026-11-12",
-    "cat": "Jurisprudence",
-    "desc": "L'Arcep transmet son projet de décision fixant le taux réglementaire de rémunération du capital pour les activités fixes régulées à compter de l’année 2027 à la Commission européenne",
-    "auto": true
-  },
-  {
-    "id": "auto-1794500922-0",
-    "title": "Actualité du CEPD : adéquation de la Corée du Sud, versions finales des BCR-ST, et action coordonnée sur le recrutement via IA",
-    "url": "https://www.cnil.fr/fr/actualite-du-cepd-adequation-de-la-coree-du-sud-versions-finales-des-bcr-st-et-action-coordonnee-sur",
-    "source": "CNIL",
-    "date": "2026-11-12",
-    "cat": "International",
-    "desc": "Le 10 novembre 2026, le Comité européen de la protection des données (CEPD) a adopté une déclaration sur l’adéquation de la Corée du Sud en matière de protection des données, ses recommandations finales sur les règles d’entreprises contraignantes et le thème de la sixième action coordonnée (CEF).",
-    "auto": true
-  },
-  {
-    "id": "auto-1796188590-46",
-    "title": "TechSonar 2026-2027",
-    "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/techsonar-2026-2027",
-    "source": "EDPS",
-    "date": "2026-11-11",
-    "cat": "RGPD",
-    "desc": "TechSonar 2026-2027 francesco Wed, 11/11/2026 - 13:23 13 NOV 2026 The new TechSonar is out! The new edition covers Internet of Bodies , AI integration protocols , AI-based employee monitoring , digital content provenance and authenticity , online age assurance technologies, and post-quantum cryptography .&nbsp; The EDPS TechSonar is a foresight ini",
-    "auto": true
-  },
-  {
-    "id": "auto-1795462971-52",
-    "title": "EDPB adopts statement on review of the Republic of Korea adequacy, processor BCR recommendations, and selects topic for 2027 coordinated enforcement action",
-    "url": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en",
-    "source": "EDPB",
-    "date": "2026-11-11",
-    "cat": "International",
-    "desc": "Brussels, 11 November – During its latest plenary, the EDPB has adopted a statement on the first review of the functioning of the adequacy decision of the Republic of Korea and the final version of the recommendations on the application for approval and on the elements and principles to be found in Processor Binding Corporate Rules (BCR-P) . In add",
-    "auto": true
-  },
-  {
-    "id": "auto-1794411912-25",
-    "title": "Environnement",
-    "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/environnement-101126.html",
-    "source": "ARCEP",
-    "date": "2026-11-10",
-    "cat": "Plateformes",
-    "desc": "« Pas de soutenabilité, pas d’avenir (numérique). L’Europe peut tout avoir : pourquoi rendre le numérique soutenable, souverain et compétitif », événement organisé le 9 novembre à Bruxelles, en Belgique",
-    "auto": true
-  },
-  {
-    "id": "auto-1794326332-0",
-    "title": "La CNIL sera présente au Salon des maires et des collectivités locales 2026",
-    "url": "https://www.cnil.fr/fr/salon-maires-collectivites-2026",
-    "source": "CNIL",
-    "date": "2026-11-10",
-    "cat": "RGPD",
-    "desc": "Du 24 au 26 novembre 2026, la CNIL sera présente au Salon des maires et des collectivités locales pour échanger avec les élus et agents territoriaux et répondre à leurs questions.",
-    "auto": true
-  },
-  {
-    "id": "auto-1796678141-1",
-    "title": "Participation de l’ANSSI à l’European Cyber Week (ECW) 2026",
-    "url": "https://cyber.gouv.fr/actualites/anssi-ecw-2026/",
-    "source": "ANSSI",
-    "date": "2026-11-09",
-    "cat": "Cybersécurité",
-    "desc": "Du 16 au 19 novembre 2026, l’ANSSI participera à l’European Cyber Week (ECW), le grand rendez-vous européen des acteurs de la [...]",
     "auto": true
   }
 ]
