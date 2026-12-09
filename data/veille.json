@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-1796857130-63",
+    "title": "L'étendue du contrôle du juge administratif en matière d'accès direct et indirect aux données à caractère personnel",
+    "url": "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2026-n11/l-etendue-du-controle-du-juge-administratif-en-matiere-d-acces-direct-et-indirect-aux-donnees-a-caractere-personnel-DNU100j8",
+    "source": "Lextenso",
+    "date": "2026-12-08",
+    "cat": "Jurisprudence",
+    "desc": "Dans une s&eacute;rie de d&eacute;cisions rendues les 19 et 20&nbsp;octobre 2026, le juge administratif statue sur l&#039;exercice du droit d&#039;acc&egrave;s aux donn&eacute;es personnelles. Les d&eacute;cisions rendues le 19&nbsp;octobre 2026 &eacute;clairent sur l&#039;office de la formation sp&eacute;cialis&eacute;e du Conseil d&#039;&Eacute;t",
+    "auto": true
+  },
+  {
     "id": "auto-1796759797-0",
     "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
     "url": "https://www.cnil.fr/fr/paname",
@@ -117,6 +127,16 @@
     "date": "2026-12-08",
     "cat": "RGPD",
     "desc": "Au terme d&#039;une consultation publique, le Comit&eacute; europ&eacute;en de la protection des donn&eacute;es (CEPD) a adopt&eacute; la version d&eacute;finitive de ses lignes directrices sur l&#039;articulation du DSA et du RGPD. Mod&eacute;ration des contenus, interfaces, publicit&eacute;, recommandation, protection des mineurs&nbsp;: les oblig",
+    "auto": true
+  },
+  {
+    "id": "auto-1796857130-40",
+    "title": "Data Protection Day 2027 - Protecting the vulnerable",
+    "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+    "source": "EDPS",
+    "date": "2026-12-07",
+    "cat": "RGPD",
+    "desc": "Data Protection Day 2027 - Protecting the vulnerable miriam Mon, 12/07/2026 - 14:47 08 DEC 2026 Data Protection Day celebrates the signing of Convention 108, the first legally binding international treaty protecting privacy. To mark the occasion, we are co-organising a one-day conference with the Council of Europe.&nbsp; As AI and other digital tec",
     "auto": true
   },
   {
@@ -777,26 +797,6 @@
     "date": "2026-11-16",
     "cat": "Jurisprudence",
     "desc": "Le Conseil d’État a choisi de consacrer son étude annuelle et son cycle de conférences 2027 aux politiques publiques face aux drogues. Dans le prolongement de ses travaux sur la mer, qui ont notamment souligné l’importance des flux de stupéfiants transitant par les ports, cette nouvelle étude aborde",
-    "auto": true
-  },
-  {
-    "id": "auto-1794851111-28",
-    "title": "Déploiement de la fibre optique à Mayotte",
-    "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/deploiement-de-la-fibre-optique-a-mayotte-161126.html",
-    "source": "ARCEP",
-    "date": "2026-11-16",
-    "cat": "Plateformes",
-    "desc": "L'Arcep publie deux avis rendus à la demande de l’Autorité de la concurrence",
-    "auto": true
-  },
-  {
-    "id": "auto-1796188590-47",
-    "title": "EDPS publishes Opinion on EU KIDS Act",
-    "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
-    "source": "EDPS",
-    "date": "2026-11-13",
-    "cat": "RGPD",
-    "desc": "EDPS publishes Opinion on EU KIDS Act francesco Fri, 11/13/2026 - 11:03 13 NOV 2026 On 17 September 2026, the European Commission presented its&nbsp; proposal for the EU KIDS Act (‘EU Keeping Internet Digital Spaces Accountable and Trustworthy’) . In its Opinion published on 12 November, the European Data Protection Supervisor (EDPS)&nbsp;strongly ",
     "auto": true
   }
 ]
