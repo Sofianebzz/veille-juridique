@@ -1,6 +1,56 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-09T22:59:17
+// Dernière collecte : 2026-12-11T00:56:36
 window.AUTO_VEILLE = [
+  {
+    id: "auto-1796950575-0",
+    title: "Ordre du jour de la séance plénière du 10 décembre 2026",
+    url: "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+    source: "CNIL",
+    date: "2026-12-10",
+    cat: "RGPD",
+    desc: "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+    auto: true
+  },
+  {
+    id: "auto-1796950575-1",
+    title: "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+    url: "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+    source: "CNIL",
+    date: "2026-12-10",
+    cat: "Cybersécurité",
+    desc: "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+    auto: true
+  },
+  {
+    id: "auto-1796950575-25",
+    title: "Marché du haut et du très haut débit fixe",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-101226.html",
+    source: "ARCEP",
+    date: "2026-12-10",
+    cat: "Plateformes",
+    desc: "Près de 96 % des locaux sont raccordables à la fibre optique, qui représente 86 % des abonnements internet",
+    auto: true
+  },
+  {
+    id: "auto-1796950575-26",
+    title: "Nomination",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/nomination-101226.html",
+    source: "ARCEP",
+    date: "2026-12-10",
+    cat: "Plateformes",
+    desc: "Valérie Nouvel est nommée membre du collège de l’Arcep",
+    auto: true
+  },
+  {
+    id: "auto-1796950575-2",
+    title: "G7 : Bilan du groupe de travail sur la cybersécurité sous la présidence de l’ANSSI",
+    url: "https://cyber.gouv.fr/actualites/g7-bilan-du-groupe-de-travail/",
+    source: "ANSSI",
+    date: "2026-12-09",
+    cat: "Cybersécurité",
+    desc: "Le 3 décembre 2026 s'est tenue une séance plénière qui a permis de faire le bilan de la présidence française du groupe de cybersécurité du G7.",
+    auto: true
+  },
   {
     id: "auto-1796857130-63",
     title: "L'étendue du contrôle du juge administratif en matière d'accès direct et indirect aux données à caractère personnel",
@@ -751,55 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Background information Date of final decision: 13/11/2026 National case Controller: MTCH Technology Services Limited (“MTCH”) Legal References: Article 15 (Right to access by the data subject) Decision: Administrative fine, Compliance order Key words: GDPR enforcement, Technology, Accountability, Data subjects rights, Fines Summary of the Decision ",
     auto: true
   },
-  {
-    id: "auto-1794935760-0",
-    title: "La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026",
-    url: "https://www.cnil.fr/fr/38-sanctions-simplifiees",
-    source: "CNIL",
-    date: "2026-11-17",
-    cat: "RGPD",
-    desc: "Cookies, sécurité des données, prospection commerciale, non-coopération&amp;nbsp;: entre juin et octobre 2026, la CNIL a prononcé 38&amp;nbsp;nouvelles sanctions dans le cadre de la procédure simplifiée, dont 23 ont pour origine des plaintes.",
-    auto: true
-  },
-  {
-    id: "auto-1794935760-28",
-    title: "Qualité des services mobiles en France hexagonale",
-    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/qualite-des-services-mobiles-en-france-hexagonale-171126.html",
-    source: "ARCEP",
-    date: "2026-11-17",
-    cat: "Plateformes",
-    desc: "L’Arcep publie les résultats de sa campagne de mesures 2026 : des performances élevées dans les zones denses et intermédiaires, en retrait dans les zones rurales et dans les TER et les trains grandes lignes",
-    auto: true
-  },
-  {
-    id: "auto-1794935760-52",
-    title: "Stratégie vers une gouvernance dynamique des compétences",
-    url: "https://www.cigref.fr/strategie-vers-une-gouvernance-dynamique-des-competences",
-    source: "CIGREF",
-    date: "2026-11-17",
-    cat: "Jurisprudence",
-    desc: "L&#8217;écosystème numérique actuel ne vit pas une banale transformation : il subit l&#8217;accélération de l&#8217;accélération. Alors que les ruptures technologiques s&#8217;enchaînent, les cycles de décision des ressources humaines ne peuvent plus rester linéaires. Face à l&#8217;obsolescence rapide des savoir-faire techniques, la gestion des ca",
-    auto: true
-  },
-  {
-    id: "auto-1796188590-45",
-    title: "Data Protection Day 2027: Protecting the vulnerable",
-    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable",
-    source: "EDPS",
-    date: "2026-11-16",
-    cat: "RGPD",
-    desc: "Data Protection Day 2027: Protecting the vulnerable miriam Mon, 11/16/2026 - 15:54 16 NOV 2026 Data Protection Day celebrates the signing of Convention 108, the first legally binding international treaty protecting privacy. To mark the occasion, we are co-organising a one-day conference with the Council of Europe.&nbsp; As AI and other digital tech",
-    auto: true
-  },
-  {
-    id: "auto-1794935760-29",
-    title: "Le Conseil d'Etat ouvre un nouveau cycle de conférences sur « Les politiques publiques face aux drogues »",
-    url: "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-ouvre-un-nouveau-cycle-de-conferences-sur-les-politiques-publiques-face-aux-drogues",
-    source: "Conseil d'État",
-    date: "2026-11-16",
-    cat: "Jurisprudence",
-    desc: "Le Conseil d’État a choisi de consacrer son étude annuelle et son cycle de conférences 2027 aux politiques publiques face aux drogues. Dans le prolongement de ses travaux sur la mer, qui ont notamment souligné l’importance des flux de stupéfiants transitant par les ports, cette nouvelle étude aborde",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-09T22:59:17";
+window.AUTO_VEILLE_UPDATED = "2026-12-11T00:56:36";
