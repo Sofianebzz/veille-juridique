@@ -1,6 +1,26 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-13T23:23:09
+// Dernière collecte : 2026-12-15T04:19:07
 window.AUTO_VEILLE = [
+  {
+    id: "auto-1797308321-0",
+    title: "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+    url: "https://www.cnil.fr/fr/conseils-risques-manipulation",
+    source: "CNIL",
+    date: "2026-12-14",
+    cat: "RGPD",
+    desc: "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour faire face à cet enjeu de société.",
+    auto: true
+  },
+  {
+    id: "auto-1797308321-1",
+    title: "Cybersécurité des PME : le groupe de travail sur la cybersécurité du G7 renforce son engagement",
+    url: "https://cyber.gouv.fr/actualites/g7-renforce-son-engagement-en-faveur-de-la-cybersecurite-tpe-pme/",
+    source: "ANSSI",
+    date: "2026-12-14",
+    cat: "Cybersécurité",
+    desc: "La cybersécurité des PME est un enjeu essentiel, l'ANSSI et le groupe de travail sur la cybersécurité du G7 publie une déclaration pour accompagner leur renforcement.",
+    auto: true
+  },
   {
     id: "auto-1797037280-0",
     title: "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
@@ -781,25 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Alors que près d’un jeune sur deux se confie à une IA sur des sujets intimes, avec le livret «&amp;nbsp;La Voix des jeunesses&amp;nbsp;», le Groupe VYV, premier acteur mutualiste de santé et de protection sociale en France, et la CNIL croisent enquête européenne, témoignages, et expertises pour éclairer les enjeux de santé mentale et de vie privée ",
     auto: true
   },
-  {
-    id: "auto-1795107508-1",
-    title: "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
-    url: "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
-    source: "CNIL",
-    date: "2026-11-18",
-    cat: "Jurisprudence",
-    desc: "En novembre 2026, la CNIL a infligé une sanction de 5&amp;nbsp;millions d’euros à une société en raison de l’insuffisance des mesures prises pour assurer la sécurité des données de ses clients et d’une durée excessive de conservation des données.",
-    auto: true
-  },
-  {
-    id: "auto-1795020690-0",
-    title: "Appel à projets national du NCC-FR « Soutien au développement de solutions de cybersécurité »",
-    url: "https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/",
-    source: "ANSSI",
-    date: "2026-11-18",
-    cat: "Cybersécurité",
-    desc: "Incarné par l'ANSSI, le Centre de coordination cyber français (NCC-FR) lance son nouvel appel à projets « Soutien au [...]",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-13T23:23:09";
+window.AUTO_VEILLE_UPDATED = "2026-12-15T04:19:07";
