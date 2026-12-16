@@ -1,5 +1,45 @@
 [
   {
+    "id": "auto-1797391347-0",
+    "title": "Rapport social unique",
+    "url": "https://www.cnil.fr/fr/rapport-social-unique",
+    "source": "CNIL",
+    "date": "2026-12-15",
+    "cat": "RGPD",
+    "desc": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
+    "auto": true
+  },
+  {
+    "id": "auto-1797391347-1",
+    "title": "France 2030 : ouverture de l’appel à projets sur les technologies cyber critiques",
+    "url": "https://cyber.gouv.fr/actualites/appel-a-projets-technologies-cyber-critiques/",
+    "source": "ANSSI",
+    "date": "2026-12-15",
+    "cat": "Cybersécurité",
+    "desc": "L'ANSSI lance le 5ᵉ volet de l’appel à projets dédié aux technologies cyber critiques est ouvert",
+    "auto": true
+  },
+  {
+    "id": "auto-1797391347-23",
+    "title": "Zonage fibre dédiée",
+    "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/zonage-fibre-dediee-151226.html",
+    "source": "ARCEP",
+    "date": "2026-12-15",
+    "cat": "Plateformes",
+    "desc": "L’Arcep publie les zones de régulation tarifaire de la fibre optique dédiée pour l’année 2027.",
+    "auto": true
+  },
+  {
+    "id": "auto-1797391347-41",
+    "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+    "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+    "source": "EDPB",
+    "date": "2026-12-15",
+    "cat": "RGPD",
+    "desc": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), ",
+    "auto": true
+  },
+  {
     "id": "auto-1797308321-0",
     "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
     "url": "https://www.cnil.fr/fr/conseils-risques-manipulation",
@@ -750,53 +790,13 @@
     "auto": true
   },
   {
-    "id": "auto-1795462971-46",
-    "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
-    "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
-    "source": "EDPB",
+    "id": "auto-1797391347-2",
+    "title": "Appel à projets national du NCC-FR « Soutien au développement de solutions de cybersécurité »",
+    "url": "https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/",
+    "source": "ANSSI",
     "date": "2026-11-18",
-    "cat": "RGPD",
-    "desc": "Background information Date of final decision: 20/10/2026 National case Controller: Techpartner S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subjec",
-    "auto": true
-  },
-  {
-    "id": "auto-1795462971-47",
-    "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-    "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en",
-    "source": "EDPB",
-    "date": "2026-11-18",
-    "cat": "Plateformes",
-    "desc": "Background information Date of final decision: 13/11/2026 National case Controller: Meta Platforms Ireland Limited Decision: Administrative fine, Compliance order Key words: Fines, Online platforms Summary of the Decision Origin of the case The Italian Data Protection Authority (DPA) launched an investigation following a complaint submitted in July",
-    "auto": true
-  },
-  {
-    "id": "auto-1795462971-48",
-    "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
-    "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en",
-    "source": "EDPB",
-    "date": "2026-11-18",
-    "cat": "RGPD",
-    "desc": "Background information Date of final decision: 07/10/2026 National case Controller: Centro Radiologico Madonna della Bruna S.r.l. Processor: MedStore Saronno S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 25 (Data protection by design and by default), Article 32 (Security of processing) Decision: Ad",
-    "auto": true
-  },
-  {
-    "id": "auto-1795462971-49",
-    "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-    "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en",
-    "source": "EDPB",
-    "date": "2026-11-18",
-    "cat": "RGPD",
-    "desc": "Background information Date of final decision: 23/09/2026 Controller: Business School S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Articl",
-    "auto": true
-  },
-  {
-    "id": "auto-1795107508-0",
-    "title": "Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle",
-    "url": "https://www.cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses",
-    "source": "CNIL",
-    "date": "2026-11-18",
-    "cat": "RGPD",
-    "desc": "Alors que près d’un jeune sur deux se confie à une IA sur des sujets intimes, avec le livret «&amp;nbsp;La Voix des jeunesses&amp;nbsp;», le Groupe VYV, premier acteur mutualiste de santé et de protection sociale en France, et la CNIL croisent enquête européenne, témoignages, et expertises pour éclairer les enjeux de santé mentale et de vie privée ",
+    "cat": "Cybersécurité",
+    "desc": "Incarné par l'ANSSI, le Centre de coordination cyber français (NCC-FR) lance son nouvel appel à projets « Soutien au [...]",
     "auto": true
   }
 ]
