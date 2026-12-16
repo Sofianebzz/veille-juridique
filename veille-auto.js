@@ -1,6 +1,46 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-16T03:22:53
+// Dernière collecte : 2026-12-16T18:35:17
 window.AUTO_VEILLE = [
+  {
+    id: "auto-1797446088-0",
+    title: "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+    url: "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+    source: "CNIL",
+    date: "2026-12-16",
+    cat: "RGPD",
+    desc: "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un déploiement qui se poursuit en Europe, le premier bilan est encourageant.",
+    auto: true
+  },
+  {
+    id: "auto-1797446088-1",
+    title: "Déclaration d'entente : L'ANSSI et l'ACN renforce leur coopération",
+    url: "https://cyber.gouv.fr/actualites/declaration-anssi-acn/",
+    source: "ANSSI",
+    date: "2026-12-16",
+    cat: "Cybersécurité",
+    desc: "L’Agence nationale pour la cybersécurité de la République d’Italie (ACN) et l’Agence nationale de la sécurité des systèmes [...]",
+    auto: true
+  },
+  {
+    id: "auto-1797446088-38",
+    title: "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+    url: "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+    source: "EDPB",
+    date: "2026-12-16",
+    cat: "RGPD",
+    desc: "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member",
+    auto: true
+  },
+  {
+    id: "auto-1797446088-2",
+    title: "Mise à jour du référentiel d’exigences PRIS en version 3.3",
+    url: "https://cyber.gouv.fr/actualites/mise-a-jour-referentiel-pris/",
+    source: "ANSSI",
+    date: "2026-12-15",
+    cat: "Cybersécurité",
+    desc: "Le référentiel d'exigences applicables aux prestataires de réponse aux incidents de sécurité cyber (PRIS) est mis à jour et intégrera le pilotage et la coordination de la remédiation.",
+    auto: true
+  },
   {
     id: "auto-1797391347-0",
     title: "Rapport social unique",
@@ -761,45 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Background information Date of final decision: 16/10/2026 National case Controller: Private individual Legal References: Article 6(1) (Lawfulness of processing) Decision: Administrative fine Key words: Legal basis, Fines, GDPR enforcement, Basic principles Summary of the Decision Origin of the case The Data Protection Authority received a complaint",
     auto: true
   },
-  {
-    id: "auto-1795462971-44",
-    title: "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
-    url: "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en",
-    source: "EDPB",
-    date: "2026-11-19",
-    cat: "RGPD",
-    desc: "Brussels, 19 November - The EDPB met on 17 November with Commissioners and representatives of the Data Protection Authorities (DPAs) from the countries and the international organisation with an EU adequacy decision. This gathering marked the third of its kind, following the first one in October 2024 and the second one in December 2025 . The meetin",
-    auto: true
-  },
-  {
-    id: "auto-1795462971-45",
-    title: "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-    url: "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-    source: "EDPB",
-    date: "2026-11-19",
-    cat: "RGPD",
-    desc: "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: Norway and CSAs: Sweden, Denmark Controller: Social Garden AS Legal References: Article 6 (Lawfulness of process",
-    auto: true
-  },
-  {
-    id: "auto-1795192417-31",
-    title: "Décision n° 2026-1234 QPC du 20 novembre 2026",
-    url: "https://www.conseil-constitutionnel.fr/decision/2026/20261234QPC.htm",
-    source: "Conseil constitutionnel",
-    date: "2026-11-19",
-    cat: "Jurisprudence",
-    desc: "Société Alexion Pharma France [Validation législative des montants de la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques]",
-    auto: true
-  },
-  {
-    id: "auto-1797391347-2",
-    title: "Appel à projets national du NCC-FR « Soutien au développement de solutions de cybersécurité »",
-    url: "https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/",
-    source: "ANSSI",
-    date: "2026-11-18",
-    cat: "Cybersécurité",
-    desc: "Incarné par l'ANSSI, le Centre de coordination cyber français (NCC-FR) lance son nouvel appel à projets « Soutien au [...]",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-16T03:22:53";
+window.AUTO_VEILLE_UPDATED = "2026-12-16T18:35:17";
