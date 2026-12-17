@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797518829-68",
+    "title": "Blocage de DNS : la contestation des mesures de blocage ne fait pas obstacle à leur exécution sous astreinte",
+    "url": "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2027-nweb/blocage-de-dns-la-contestation-des-mesures-de-blocage-ne-fait-pas-obstacle-a-leur-execution-sous-astreinte-DNU100k1",
+    "source": "Lextenso",
+    "date": "2027-01-07",
+    "cat": "Jurisprudence",
+    "desc": "Faisant face &agrave; la diffusion illicite de matchs du circuit WTA, dont elle d&eacute;tient les droits audiovisuels en France, beIN Sports France a demand&eacute; le blocage de sites pirates par plusieurs r&eacute;solveurs DNS, dont la fondation suisse&nbsp;Quad9. Rappelons qu&#039;un r&eacute;solveur DNS traduit les noms de domaine en adresses ",
+    "auto": true
+  },
+  {
+    "id": "auto-1797518829-0",
+    "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
+    "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+    "source": "CNIL",
+    "date": "2026-12-17",
+    "cat": "RGPD",
+    "desc": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+    "auto": true
+  },
+  {
+    "id": "auto-1797518829-43",
+    "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
+    "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
+    "source": "EDPS",
+    "date": "2026-12-17",
+    "cat": "RGPD",
+    "desc": "EDPS releases guidance on derogations to transfer personal data outside the EU ileanjoh Thu, 12/17/2026 - 13:50 17 DEC 2026 The EDPS has published supervisory guidance clarifying when EU institutions may rely on derogations to transfer personal data outside the EU. 1 Read the press release",
+    "auto": true
+  },
+  {
     "id": "auto-1797446088-0",
     "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
     "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
@@ -767,36 +797,6 @@
     "date": "2026-11-20",
     "cat": "RGPD",
     "desc": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 2026.",
-    "auto": true
-  },
-  {
-    "id": "auto-1795192417-2",
-    "title": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
-    "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-    "source": "CNIL",
-    "date": "2026-11-20",
-    "cat": "RGPD",
-    "desc": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour d’expérience jusqu’au 3 décembre 2026.",
-    "auto": true
-  },
-  {
-    "id": "auto-1795192417-30",
-    "title": "Décision n° 2026-1234 QPC du 20 novembre 2026 - Communiqué de presse",
-    "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-1234-qpc-du-20-novembre-2026-communique-de-presse",
-    "source": "Conseil constitutionnel",
-    "date": "2026-11-20",
-    "cat": "Jurisprudence",
-    "desc": "Société Alexion Pharma France [Validation législative des montants de la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques]",
-    "auto": true
-  },
-  {
-    "id": "auto-1795462971-43",
-    "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
-    "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
-    "source": "EDPB",
-    "date": "2026-11-19",
-    "cat": "RGPD",
-    "desc": "Background information Date of final decision: 16/10/2026 National case Controller: Private individual Legal References: Article 6(1) (Lawfulness of processing) Decision: Administrative fine Key words: Legal basis, Fines, GDPR enforcement, Basic principles Summary of the Decision Origin of the case The Data Protection Authority received a complaint",
     "auto": true
   }
 ]
