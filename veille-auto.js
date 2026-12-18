@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-17T14:47:35
+// Dernière collecte : 2026-12-18T14:35:37
 window.AUTO_VEILLE = [
   {
     id: "auto-1797518829-68",
@@ -9,6 +9,136 @@ window.AUTO_VEILLE = [
     date: "2027-01-07",
     cat: "Jurisprudence",
     desc: "Faisant face &agrave; la diffusion illicite de matchs du circuit WTA, dont elle d&eacute;tient les droits audiovisuels en France, beIN Sports France a demand&eacute; le blocage de sites pirates par plusieurs r&eacute;solveurs DNS, dont la fondation suisse&nbsp;Quad9. Rappelons qu&#039;un r&eacute;solveur DNS traduit les noms de domaine en adresses ",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-0",
+    title: "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+    url: "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+    source: "CNIL",
+    date: "2026-12-18",
+    cat: "RGPD",
+    desc: "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&amp;nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&amp;nbsp;sous-traitant&amp;nbsp;» élaborés par la CNIL en tant que label européen de protection des donn",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-1",
+    title: "Courbes elliptiques et transition post-quantique",
+    url: "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+    source: "ANSSI",
+    date: "2026-12-18",
+    cat: "Cybersécurité",
+    desc: "Depuis la publication du précédent avis de l’ANSSI au début du mois de décembre 2026 [1], les annonces de la NSA [2], de grands [...]",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-20",
+    title: "Distribution de la presse",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/distribution-de-la-presse-181226.html",
+    source: "ARCEP",
+    date: "2026-12-18",
+    cat: "Plateformes",
+    desc: "L’Arcep consulte les acteurs de la filière de la distribution de la presse sur la revalorisation des conditions de rémunération des kiosques de presse",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-22",
+    title: "Ouverture de la 17e édition du Concours Georges Vedel de la meilleure plaidoirie de QPC",
+    url: "https://www.conseil-constitutionnel.fr/actualites/ouverture-de-la-17e-edition-du-concours-georges-vedel-de-la-meilleure-plaidoirie-de-qpc",
+    source: "Conseil constitutionnel",
+    date: "2026-12-18",
+    cat: "Jurisprudence",
+    desc: "Organisé sous le haut patronage du Conseil constitutionnel par le Professeur Dominique Rousseau, en partenariat avec l’Association française de droit constitutionnel, le Concours Vedel vise à récompenser les deux meilleures plaidoiries, l'une en défense, l'autre en demande, sur une question priorita",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-40",
+    title: "End of year message from EDPB Chair Anu Talus",
+    url: "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+    source: "EDPB",
+    date: "2026-12-18",
+    cat: "RGPD",
+    desc: "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need to uphold data protection as a pillar of trust in our interconnected wo",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-58",
+    title: "Artificial intelligence and encryption: asking the right questions",
+    url: "https://www.cigref.fr/artificial-intelligence-and-encryption-asking-the-right-questions",
+    source: "CIGREF",
+    date: "2026-12-18",
+    cat: "IA",
+    desc: "In late 2026, artificial intelligence laboratories reported weaknesses in some of the cryptography in use to the US authorities. Cigref is publishing a memo that takes stock of what is established, highlights an operational deadline in the first quarter of 2027 and proposes a list of questions for organisations to examine. Cette publication est dis",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-21",
+    title: "Couverture mobile",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/couverture-mobile-171226.html",
+    source: "ARCEP",
+    date: "2026-12-17",
+    cat: "Plateformes",
+    desc: "L’Arcep publie les données trimestrielles de couverture mobile du troisième trimestre 2026 (données au 30 septembre 2026).",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-41",
+    title: "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+    url: "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+    source: "EDPB",
+    date: "2026-12-17",
+    cat: "RGPD",
+    desc: "Background information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the authority of the controller and processor), Article 32 (Security of processing) Decision: Administrative fine k",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-42",
+    title: "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+    url: "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+    source: "EDPB",
+    date: "2026-12-17",
+    cat: "RGPD",
+    desc: "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case concerned a personal data brea",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-43",
+    title: "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+    url: "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+    source: "EDPB",
+    date: "2026-12-17",
+    cat: "RGPD",
+    desc: "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decision: Administrative fine, Compliance order Keywords: Controller/processor, Fines, Basic principles, Legal basis",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-44",
+    title: "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+    url: "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
+    source: "EDPB",
+    date: "2026-12-17",
+    cat: "RGPD",
+    desc: "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject), Article 37 (Designation of the data protection officer), Article 38 (Positi",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-47",
+    title: "New TechDispatch Talks on secured multi-party computation is out!",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
+    source: "EDPS",
+    date: "2026-12-17",
+    cat: "RGPD",
+    desc: "New TechDispatch Talks on secured multi-party computation is out! miriam Thu, 12/17/2026 - 11:30 18 DEC 2026 How do three millionaires find out who is the richest without ever showing each other their bank statements? Curious how it works?&nbsp;Tune in to the latest episode of TechDispatch Talks for the full conversation with Vitor Bernardo who bre",
+    auto: true
+  },
+  {
+    id: "auto-1797604508-59",
+    title: "Intelligence artificielle et chiffrement : se poser les bonnes questions",
+    url: "https://www.cigref.fr/intelligence-artificielle-et-chiffrement-se-poser-les-bonnes-questions",
+    source: "CIGREF",
+    date: "2026-12-17",
+    cat: "IA",
+    desc: "Fin 2026, des laboratoires d’intelligence artificielle ont signalé aux autorités américaines des faiblesses dans une partie de la cryptographie en usage. Le Cigref publie une note d’information et d’actualité qui fait le point sur ce qui est établi, signale une échéance opérationnelle au premier trimestre 2027 et propose aux organisations une liste",
     auto: true
   },
   {
@@ -671,135 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Le Conseil constitutionnel siègera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité.",
     auto: true
   },
-  {
-    id: "auto-1796188590-42",
-    title: "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
-    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-    source: "EDPS",
-    date: "2026-11-24",
-    cat: "RGPD",
-    desc: "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam francesco Tue, 11/24/2026 - 10:31 24 NOV 2026 The 59th meeting of the EDPS–DPO network was held on 24 November 2026 in Amsterdam. Kindly hosted by the European Medicines Agency (for which we are very grateful!), the meeting brought together data protection officers (D",
-    auto: true
-  },
-  {
-    id: "auto-1795630768-26",
-    title: "Audience délocalisée du Conseil constitutionnel au tribunal judiciaire de Bobigny le 24 novembre 2026 : discours d'ouverture de Richard Ferrand, Président du Conseil constitutionnel",
-    url: "https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-du-conseil-constitutionnel-au-tribunal-judiciaire-de-bobigny-le-24-novembre",
-    source: "Conseil constitutionnel",
-    date: "2026-11-24",
-    cat: "Jurisprudence",
-    desc: "Le 24 novembre 2026, le Conseil constitutionnel a siégé au tribunal judiciare de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité. Retrouvez le discours d'ouverture de Richard Ferrand, Président du Conseil constitutionnel&nbsp;:",
-    auto: true
-  },
-  {
-    id: "auto-1795630768-28",
-    title: "Un mois, une juridiction : le tribunal administratif de Montreuil",
-    url: "http://www.conseil-etat.fr/actualites/un-mois-une-juridiction-le-tribunal-administratif-de-montreuil2",
-    source: "Conseil d'État",
-    date: "2026-11-24",
-    cat: "Jurisprudence",
-    desc: "Le 16 novembre 2026, Marc Guillaume, vice-président du Conseil d’État, a rencontré les magistrates, magistrats et personnels de greffe du tribunal administratif de Montreuil dans le cadre de ses déplacements mensuels dans les juridictions administratives. L’occasion de revenir sur l’activité de la j",
-    auto: true
-  },
-  {
-    id: "auto-1795547713-0",
-    title: "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-    url: "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-    source: "CNIL",
-    date: "2026-11-24",
-    cat: "RGPD",
-    desc: "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&amp;nbsp;?",
-    auto: true
-  },
-  {
-    id: "auto-1796071301-17",
-    title: "Introduire une plainte pour une infraction au Règlement sur les services numériques (RSN) commise par un service en ligne",
-    url: "https://www.arcom.fr/signaler-ou-alerter/formulaire-rsn",
-    source: "ARCOM",
-    date: "2026-11-23",
-    cat: "Plateformes",
-    desc: "Introduire une plainte pour une infraction au Règlement sur les services numériques (RSN) commise par un service en ligne c.renault lun 23/11/2026 - 12:12 Vous pensez qu’un service en ligne a commis une infraction au RSN ? Si vous estimez qu’un&nbsp; service en ligne &nbsp;n’a pas respecté ses&nbsp; obligations prévues &nbsp;par le Règlement europé",
-    auto: true
-  },
-  {
-    id: "auto-1795547713-1",
-    title: "Contrôles de la CNIL : une charte pour tout comprendre",
-    url: "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-    source: "CNIL",
-    date: "2026-11-23",
-    cat: "RGPD",
-    desc: "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL présente une charte des contrôles.",
-    auto: true
-  },
-  {
-    id: "auto-1795462971-0",
-    title: "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-    url: "https://www.cnil.fr/fr/trophees-des-classes-2027",
-    source: "CNIL",
-    date: "2026-11-23",
-    cat: "RGPD",
-    desc: "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&amp;nbsp;: «&amp;nbsp;Comment je sécurise mes données personnelles en ligne&amp;nbsp;?&amp;nbsp;».",
-    auto: true
-  },
-  {
-    id: "auto-1795462971-1",
-    title: "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-    url: "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-    source: "CNIL",
-    date: "2026-11-23",
-    cat: "RGPD",
-    desc: "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&amp;nbsp;Trophées des classes&amp;nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-    auto: true
-  },
-  {
-    id: "auto-1795462971-2",
-    title: "L’ANSSI accompagne les organisations dans leur sécurisation",
-    url: "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
-    source: "ANSSI",
-    date: "2026-11-23",
-    cat: "Cybersécurité",
-    desc: "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
-    auto: true
-  },
-  {
-    id: "auto-1795192417-29",
-    title: "Audience délocalisée au tribunal judiciaire de Bobigny",
-    url: "https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-au-tribunal-judiciaire-de-bobigny",
-    source: "Conseil constitutionnel",
-    date: "2026-11-23",
-    cat: "Plateformes",
-    desc: "Actualité 23 novembre 2026 Audience délocalisée au tribunal judiciaire de Bobigny Share more Partager sur Twitter Partager sur Facebook Partager sur LinkedIn Copier l'URL https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-au-tribunal-judiciaire-de-bobigny Imprimer Télécharger Nou",
-    auto: true
-  },
-  {
-    id: "auto-1795630768-27",
-    title: "La décision en bref : décision n° 2026-1234 QPC du 20 novembre 2026",
-    url: "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1234-qpc-du-20-novembre-2026",
-    source: "Conseil constitutionnel",
-    date: "2026-11-20",
-    cat: "Jurisprudence",
-    desc: "Société Alexion Pharma France [Validation législative des montants de la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques]",
-    auto: true
-  },
-  {
-    id: "auto-1795192417-0",
-    title: "IA et éducation : une résolution mondiale pour la protection des données",
-    url: "https://www.cnil.fr/fr/gpa-ia-education",
-    source: "CNIL",
-    date: "2026-11-20",
-    cat: "RGPD",
-    desc: "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
-    auto: true
-  },
-  {
-    id: "auto-1795192417-1",
-    title: "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-    url: "https://www.cnil.fr/fr/48e-gpa",
-    source: "CNIL",
-    date: "2026-11-20",
-    cat: "RGPD",
-    desc: "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 2026.",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-17T14:47:35";
+window.AUTO_VEILLE_UPDATED = "2026-12-18T14:35:37";
