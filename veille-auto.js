@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-18T14:35:37
+// Dernière collecte : 2026-12-19T13:45:28
 window.AUTO_VEILLE = [
   {
     id: "auto-1797518829-68",
@@ -9,6 +9,26 @@ window.AUTO_VEILLE = [
     date: "2027-01-07",
     cat: "Jurisprudence",
     desc: "Faisant face &agrave; la diffusion illicite de matchs du circuit WTA, dont elle d&eacute;tient les droits audiovisuels en France, beIN Sports France a demand&eacute; le blocage de sites pirates par plusieurs r&eacute;solveurs DNS, dont la fondation suisse&nbsp;Quad9. Rappelons qu&#039;un r&eacute;solveur DNS traduit les noms de domaine en adresses ",
+    auto: true
+  },
+  {
+    id: "auto-1797687905-0",
+    title: "Revoir le webinaire - La procédure de sanction simplifiée",
+    url: "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+    source: "CNIL",
+    date: "2026-12-18",
+    cat: "RGPD",
+    desc: "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&amp;nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+    auto: true
+  },
+  {
+    id: "auto-1797687905-21",
+    title: "Fibre optique",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/fibre-optique-181226.html",
+    source: "ARCEP",
+    date: "2026-12-18",
+    cat: "Plateformes",
+    desc: "Financement des réseaux en fibre optique d’initiative publique : l’Arcep publie ses lignes directrices sur le maintien en conditions opérationnelles",
     auto: true
   },
   {
@@ -781,25 +801,5 @@ window.AUTO_VEILLE = [
     desc: "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
     auto: true
   },
-  {
-    id: "auto-1795716036-41",
-    title: "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
-    url: "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
-    source: "EDPB",
-    date: "2026-11-25",
-    cat: "RGPD",
-    desc: "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), 13 (Information to be provided where personal dat",
-    auto: true
-  },
-  {
-    id: "auto-1796402051-31",
-    title: "Le Conseil constitutionnel à Bobigny pour une nouvelle audience délocalisée de question prioritaire de constitutionnalité",
-    url: "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-bobigny-pour-une-nouvelle-audience-delocalisee-de-question-prioritaire",
-    source: "Conseil constitutionnel",
-    date: "2026-11-24",
-    cat: "Jurisprudence",
-    desc: "Le Conseil constitutionnel siègera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité.",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-18T14:35:37";
+window.AUTO_VEILLE_UPDATED = "2026-12-19T13:45:28";
