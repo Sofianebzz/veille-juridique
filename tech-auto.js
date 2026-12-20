@@ -1,6 +1,266 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-19T13:45:32
+// Dernière collecte : 2026-12-20T13:59:23
 window.AUTO_TECH = [
+  {
+    id: "tech-1797775159-0",
+    title: "The US is supercharging car dependency",
+    url: "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    source: "The Verge",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-1",
+    title: "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    url: "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    source: "The Verge",
+    date: "2026-12-20",
+    cat: "IA & Modèles",
+    desc: "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-11",
+    title: "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+    url: "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+    source: "Ars Technica",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "Average global surface air temperature for an entire month was more than 2° Celsius.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-19",
+    title: "Impôts, hôpitaux, supermarchés : retour sur les 10 cyberattaques qui ont marqué la France en 2026",
+    url: "https://www.01net.com/actualites/impots-hopitaux-supermarches-retour-sur-les-10-cyberattaques-qui-ont-marque-la-france-en-2026.html",
+    source: "01net",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "Données d'élèves, dossiers médicaux, fichiers des impôts et même des frigos des supermarchés… En 2026, les pirates n'ont rien épargné à la France. Des administrations, des hôpitaux et des entreprises privées ont été frappées tout au long de l'année écoulée. Alors que 2026 touche à sa fin, on vous propose de faire le point sur les dix cyberattaques ",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-20",
+    title: "Pour piéger les IA pirates, des chercheurs se servent de Tetris",
+    url: "https://www.01net.com/actualites/pour-pieger-les-ia-pirates-des-chercheurs-se-servent-de-tetris.html",
+    source: "01net",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "Sept IA de pointe lâchées sur un réseau piégé, six jeux vidéo posés en travers de leur route : l'expérience a fait chuter leur efficacité d'un cinquième. Et les pirates bien réels, eux, frappent déjà en Europe.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-21",
+    title: "Des smartphones de plus en plus chers : la RAM recyclée peut-elle endiguer l’explosion des prix ?",
+    url: "https://www.01net.com/actualites/des-smartphones-de-plus-en-plus-chers-la-ram-recyclee-peut-elle-endiguer-lexplosion-des-prix.html",
+    source: "01net",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "Dessoudées de vieux téléphones, testées puis remises en service, des puces mémoire d'occasion gagnent les smartphones neufs. Plus de 50 millions d'appareils en embarqueraient en 2027. Face à des prix qui s'envolent, la rustine prend des airs de stratégie.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-22",
+    title: "Toyota aurait résolu l’un des plus gros problèmes de la voiture à hydrogène avec une astuce toute simple",
+    url: "https://www.01net.com/actualites/toyota-aurait-resolu-plus-gros-problemes-voiture-hydrogene-avec-astuce-toute-simple.html",
+    source: "01net",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "Même si l’électrique domine désormais les ventes, Toyota semble bien décidé à développer l’hydrogène en affûtant activement cette technologie. Le dernier brevet déposé par la marque japonaise le prouve une nouvelle fois.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-36",
+    title: "« Je suis venu mettre un terme à ONE PIECE !! » : Eiichiro Oda annonce les derniers développements du manga et confirme que la fin approche",
+    url: "https://www.numerama.com/pop-culture/2405053-je-suis-venu-mettre-un-terme-a-one-piece-eiichiro-oda-annonce-les-derniers-developpements-du-manga-et-confirme-que-la-fin-approche.html",
+    source: "Numerama",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "One Piece s'apprête à entrer dans une nouvelle phase de son histoire. Dans un message adressé aux fans à l'occasion du Jump Festa 2027, Eiichiro Oda a confirmé que l'arc Elbaf approchait de sa conclusion.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-37",
+    title: "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
+    url: "https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html",
+    source: "Numerama",
+    date: "2026-12-20",
+    cat: "IA & Modèles",
+    desc: "Cette semaine, Mistral a lancé sa nouvelle génération Mistral 5 avec deux modèles, Nano et Flash, distribués via des fichiers torrent. Anthropic, de son côté, permet de créer ses propres widgets pour iPhone et Android en les décrivant simplement à Claude. Enfin, un doctorant affirme avoir « entièrement résolu » JEPA, l'architecture sur laquelle Yan",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-38",
+    title: "Les 7 meilleurs romans de science-fiction et de fantasy à offrir à Noël 2026",
+    url: "https://www.numerama.com/pop-culture/2402215-les-meilleurs-romans-de-science-fiction-et-de-fantasy-a-offrir-a-noel-2026.html",
+    source: "Numerama",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "Envie de glisser un peu d'évasion sous le sapin ? De la science-fiction qui fait voyager aux confins de l'univers, aux mondes fantastiques peuplés de créatures extraordinaires, voici une sélection de romans à offrir aux amateurs d'imaginaire pour Noël 2026.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-39",
+    title: "La pépite d’exploration Hell is Us passe à prix mini sur PS5",
+    url: "https://www.numerama.com/pop-culture/2404657-la-pepite-dexploration-hell-is-us-passe-a-prix-mini-sur-ps5.html",
+    source: "Numerama",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "[Deal du jour] Ni carte, ni marqueur de quête, ni boussole. Hell is Us a fait le pari de laisser le joueur se débrouiller seul, et ce pari a largement séduit. L'aventure de Rogue Factor profite d'une belle baisse de prix sur PS5.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-40",
+    title: "Voiture autonome : « ça ne marchera jamais », le même refrain que pour l’électrique (et le même déni)",
+    url: "https://www.numerama.com/vroom/2403443-voiture-autonome-ca-ne-marchera-jamais-le-meme-refrain-que-pour-lelectrique-et-le-meme-deni.html",
+    source: "Numerama",
+    date: "2026-12-20",
+    cat: "Numérique & Société",
+    desc: "La voiture autonome, enfin, la conduite assistée pour le moment, franchit un cap décisif en Europe. Ceux qui la traitaient encore de gadget risquent un réveil difficile. Découvrez l'édito de la newsletter Watt Else du 17 décembre 2026.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-2",
+    title: "The year AI got better, and the backlash got worse",
+    url: "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    source: "The Verge",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-3",
+    title: "Of course AI can’t make GTA VI",
+    url: "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    source: "The Verge",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-4",
+    title: "Our favorite Installer things of 2026",
+    url: "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    source: "The Verge",
+    date: "2026-12-19",
+    cat: "Hardware",
+    desc: "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-5",
+    title: "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    url: "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    source: "TechCrunch",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-6",
+    title: "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    url: "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    source: "TechCrunch",
+    date: "2026-12-19",
+    cat: "IA & Modèles",
+    desc: "Anthropic said, \"We expect this approach to be unpopular.\"",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-7",
+    title: "The best gadgets to make traveling easier this holiday season",
+    url: "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    source: "TechCrunch",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-23",
+    title: "Voitures chinoises pas chères : ce piège financier qui menace les acheteurs à la revente",
+    url: "https://www.01net.com/actualites/voitures-chinoises-pas-cheres-piege-financier-menace-acheteurs-revente.html",
+    source: "01net",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "Herbert Diess, l’ancien PDG de Volkswagen, met en garde contre l’achat de voitures chinoises pas chères. Selon lui, ces autos bon marché pourraient ne plus rien valoir en seconde main à cause de la guerre des prix et du renouvellement forcé des gammes.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-24",
+    title: "Laisseriez-vous Google gérer vos feux de signalisation ? Cette ville l’a fait et publie les résultats",
+    url: "https://www.01net.com/actualites/laisseriez-vous-google-gerer-vos-feux-de-signalisation-cette-ville-la-fait-et-publie-les-resultats.html",
+    source: "01net",
+    date: "2026-12-19",
+    cat: "Big Tech",
+    desc: "Feux rouges écourtés, vagues vertes, des dizaines de milliers d'heures rendues aux automobilistes : Seattle chiffre ce que l'intelligence artificielle de Google change à ses carrefours. L'écart avec les promesses du programme, lui, saute aux yeux.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-41",
+    title: "Après sa descente aux enfers, Marathon est devenu ce qu’il aurait dû être",
+    url: "https://www.numerama.com/pop-culture/2403559-marathon-est-devenu-ce-quil-aurait-du-etre.html",
+    source: "Numerama",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "J’avais quitté Marathon sur ma faim au printemps. Avec Symbiosis, sa grosse mise à jour gratuite déployée le 8 décembre 2026, Bungie ajoute un mode PvE roguelite permanent et un Team Deathmatch. Pour la première fois, l’extraction shooter me donne envie de revenir chaque soir, quitte à s’éloigner un peu de ce qui faisait son identité.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-42",
+    title: "Appel au boycott du mathématicien d’Anthropic, 2,3 millions d’hypothèses en biologie à vérifier, course au « Soleil artificiel » – le récap’ sciences de la semaine",
+    url: "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
+    source: "Numerama",
+    date: "2026-12-19",
+    cat: "IA & Modèles",
+    desc: "Plus de 300 signataires appellent au boycott des travaux du mathématicien Levent Alpöge, membre d'Anthropic. Anthropic, justement, propose jusqu’à 100 millions de dollars pour vérifier des millions de pistes de recherche en biologie identifiées par Claude. La course au « Soleil artificiel » s'accélère en France et en Chine. C'est le récap' sciences",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-43",
+    title: "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa fermeture : on vous raconte la semaine Cyberguerre",
+    url: "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html",
+    source: "Numerama",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "Trois actualités à retenir cette semaine dans le cyberespace, des agents IA offensifs détournés de leur attaque par un jeu de donjon piégé, un chercheur qui a retrouvé grâce à l'IA les clés secrètes de la protection anticopie HDCP dans des centaines de mises à jour d'écrans, et l'une des plus grandes bibliothèques clandestines du web qui a annoncé ",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-44",
+    title: "Crise pour la Fiat 500, faillite d’une marque fumeuse et et la production du Tesla Model Y atteint son maximum : le récap Vroom de la semaine",
+    url: "https://www.numerama.com/vroom/2404817-crise-pour-la-fiat-500-faillite-dune-marque-fumeuse-et-et-la-production-du-tesla-model-y-atteint-son-maximum-le-recap-vroom-de-la-semaine.html",
+    source: "Numerama",
+    date: "2026-12-19",
+    cat: "Big Tech",
+    desc: "À la une sur Vroom cette semaine : Stellantis fait face à une demande insuffisante pour la Fiat 500, Faraday Future met la clé sous la porte après des milliards engloutis et Tesla atteint le plafond de son usine de Berlin pour le Model Y.",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-45",
+    title: "Les meilleurs films de Noël à voir sur Netflix pendant les fêtes",
+    url: "https://www.numerama.com/pop-culture/2402383-les-meilleurs-films-de-noel-a-voir-sur-netflix-pendant-les-fetes.html",
+    source: "Numerama",
+    date: "2026-12-19",
+    cat: "Numérique & Société",
+    desc: "Entre deux tranches de bûche et un chocolat chaud trop sucré, il est temps d’ouvrir la saison des films de fin d’année sur Netflix. Certes, le catalogue déborde de productions enneigées toutes assemblées sur le même moule, mais quelques vrais morceaux de cinéma tirent leur épingle du jeu. Voici notre sélection des 5 incontournables à lancer sans hé",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-46",
+    title: "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
+    url: "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
+    source: "Numerama",
+    date: "2026-12-19",
+    cat: "Hardware",
+    desc: "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre Obsidian et Hindsight.",
+    auto: true
+  },
   {
     id: "tech-1797687928-5",
     title: "Cybersecurity leaders are not alright",
@@ -169,6 +429,116 @@ window.AUTO_TECH = [
     date: "2026-12-19",
     cat: "Numérique & Société",
     desc: "Une nouvelle étape importante est franchie dans la vente de SFR (2e opérateur français) avec la signature de deux accords. Le premier engageant avec Bouygues Telecom, Free et Orange pour les activités télécoms, le second avec les syndicats sur le volet social. Les rumeurs allaient bons train ces derniers temps sur la signature d’un accord [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-25",
+    title: "Claude : le marché noir des comptes prospère en Asie du Sud-Est",
+    url: "https://www.silicon.fr/business-1367/claude-le-marche-noir-des-comptes-prospere-en-asie-du-sud-est-231257",
+    source: "Silicon.fr",
+    date: "2026-12-18",
+    cat: "IA & Modèles",
+    desc: "Des intermédiaires chinois installés en Indonésie, en Thaïlande ou au Laos organisent l'accès à Claude pour des utilisateurs chinois, alors qu'Anthropic interdit l'utilisation de son service depuis la Chine. The post Claude : le marché noir des comptes prospère en Asie du Sud-Est appeared first on Silicon.fr .",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-26",
+    title: "Cloudflare va installer sa plateforme chez des clients « souverains »",
+    url: "https://www.silicon.fr/cloud-1370/cloudflare-everywhere-etend-workers-aux-datacenters-des-231251",
+    source: "Silicon.fr",
+    date: "2026-12-18",
+    cat: "Cloud & Infra",
+    desc: "Cloudflare va permettre d'exécuter sa plateforme sur l'infrastructure de ses clients, qui pourront ainsi garder leurs données en local. L'offre reste réservée à une sélection d'entreprises et d'entités souveraines. The post Cloudflare va installer sa plateforme chez des clients « souverains » appeared first on Silicon.fr .",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-27",
+    title: "RGAA 5 : l’État publie une bêta qui durcit la conformité",
+    url: "https://www.silicon.fr/business-1367/rgaa-5-l-etat-publie-une-beta-qui-durcit-la-conformite-231252",
+    source: "Silicon.fr",
+    date: "2026-12-18",
+    cat: "Numérique & Société",
+    desc: "La version bêta du RGAA 5 étend le référentiel aux applications mobiles et aux documents bureautiques. Un seul point bloquant suffira à classer un service « non conforme ». The post RGAA 5 : l&rsquo;État publie une bêta qui durcit la conformité appeared first on Silicon.fr .",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-28",
+    title: "Claude étend la dictée vocale à presque toutes les applications",
+    url: "https://www.silicon.fr/workspace-1376/claude-etend-la-dictee-vocale-a-presque-toutes-les-applications-231242",
+    source: "Silicon.fr",
+    date: "2026-12-18",
+    cat: "IA & Modèles",
+    desc: "Anthropic étend les capacités vocales de Claude avec Quick write, une dictée intégrée aux applications de bureau, la traduction en direct et de nouvelles commandes à la voix. The post Claude étend la dictée vocale à presque toutes les applications appeared first on Silicon.fr .",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-47",
+    title: "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
+    url: "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "IA & Modèles",
+    desc: "L&#8217;entreprise de Dario et Daniela Amodei vient de mettre en ligne une liste d&#8217;hypothèses de recherche biologique créées avec l&#8217;aide de Claude, une manière d&#8217;influencer la recherche en biologie. Elle espère attirer les biologistes autour de cette liste en mettant « à disposition jusqu&#8217;à 100 millions de dollars pour perme",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-48",
+    title: "[MàJ] Linux Mint 27 disponible : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+    url: "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "Open Source",
+    desc: "La version finale de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée «&#160;Adrien&#160;», embarque bon nombre de nouveautés, dont Cinnamon 6.8, une prise en charge complète de Wayland et plusieurs nouvelles",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-49",
+    title: "☕️ Justice, logement, Dila… : des dizaines de domaines officiels sont « en maintenance »",
+    url: "https://next.ink/brief-article/justice-logement-dila-des-dizaines-de-domaines-officiels-sont-en-maintenance/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "Numérique & Société",
+    desc: "Sans que l’on sache pourquoi, plus de soixante domaines en .gouv.fr sont actuellement en maintenance. Nous les avons testés individuellement, la liste est longue. C’est le cas de justice.gouv.fr/, logement.gouv.fr/, territoires.gouv.fr/, ville.gouv.fr/, dila.gouv.fr/, strategie-plan.gouv.fr/, alphatango.aviation-civile.gouv.fr/, etc. Suivant les ca",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-50",
+    title: "NVIDIA envisage de louer ses puces IA pour mieux en contrôler les usages",
+    url: "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "Numérique & Société",
+    desc: "NVIDIA évalue la possibilité de faire évoluer son modèle économique pour passer de la vente de puces à la location, avec une rémunération sous forme de partage de revenus. Initialement présentée comme une façon de limiter le risque de contrebande vers la Chine, la mesure pourrait s&#8217;appliquer plus largement aux principaux fournisseurs de cloud",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-51",
+    title: "Exploration spatiale : l’Europe veut renforcer son indépendance, sans lâcher ses alliés",
+    url: "https://next.ink/274516/exploration-spatiale-leurope-veut-renforcer-son-independance-sans-lacher-ses-allies/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "Numérique & Société",
+    desc: "Dans ces temps budgétaires difficiles pour la recherche, le budget de l&#8217;Agence spatiale européenne pour 2027 a été conforté par ses pays membres. L&#8217;agence en a profité pour faire valider par les États une réallocation de 260 millions d&#8217;euros pour des programmes totalement européens de vols habités et d’exploration spatiale. L&#821",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-52",
+    title: "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
+    url: "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "Big Tech",
+    desc: "Le dernier Patch Tuesday, apparu le 8 décembre dans Windows Update, ne passe pas chez tout le monde. Chez un petit nombre de personnes, l’installation échoue sur Windows 11. Microsoft a reconnu le problème le 11 décembre. Dans une note de service publiée le 17 décembre, consultée par Bleeping Computer, on apprend cependant que le [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1797775159-53",
+    title: "Nintendo ne veut plus de n’importe quoi dans son eShop",
+    url: "https://next.ink/274688/nintendo-ne-veut-plus-de-nimporte-quoi-dans-son-eshop/",
+    source: "Next.ink",
+    date: "2026-12-18",
+    cat: "Numérique & Société",
+    desc: "Quiconque s&#8217;étant déjà rendu sur l&#8217;eShop ces derniers temps a pu se rendre compte à quel point la boutique de Nintendo est infestée de jeux d&#8217;une qualité très médiocre et de clones de titres existants, souvent générés par IA sur un coin de table par des éditeurs pas très regardants, voire des escrocs. Ce n&#8217;est [&#8230;]",
     auto: true
   },
   {
@@ -431,375 +801,5 @@ window.AUTO_TECH = [
     desc: "Les témoignages se multiplient en ligne : des utilisateurs de Facebook se sont retrouvés avec un compte banni pour des faits impliquant des mineurs. Les personnes concernées ne parviennent pas à contacter Meta pour contester ces accusations particulièrement graves. L’intelligence artificielle est quant à elle pointée du doigt dans cette affaire.",
     auto: true
   },
-  {
-    id: "tech-1797687928-39",
-    title: "5 questions pratiques que l’IA a posées en 2026",
-    url: "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
-    source: "Silicon.fr",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "À partir de son traitement du sujet en 2026, Slicon.fr recontextualise 5 axes de questionnement sur l'IA. The post 5 questions pratiques que l&rsquo;IA a posées en 2026 appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-40",
-    title: "10 articles à lire pour préparer 2027",
-    url: "https://www.silicon.fr/business-1367/10-articles-a-lire-pour-preparer-2027-231248",
-    source: "Silicon.fr",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Silicon fait une pause hivernale et vous souhaite de joyeuses fêtes. Pour passer une fin d’année studieuse, la rédaction vous propose une sélection de 10 articles sur quelques faits marquants de l'année écoulée qui permettent de se projeter en 2027. The post 10 articles à lire pour préparer 2027 appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-41",
-    title: "Red Hat offre un diagnostic de préparation post-quantique à ses clients",
-    url: "https://www.silicon.fr/business-1367/red-hat-offre-un-diagnostic-gratuit-de-preparation-post-231270",
-    source: "Silicon.fr",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Red Hat propose gratuitement à ses clients d'évaluer leur préparation à la cryptographie post-quantique. Le diagnostic se limite toutefois à ses propres produits. The post Red Hat offre un diagnostic de préparation post-quantique à ses clients appeared first on Silicon.fr .",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-52",
-    title: "40 ans après sa sortie, la NES fait tourner un jeu en 3D avec l’aide de GPT-6.3 Astra",
-    url: "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html",
-    source: "Numerama",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "On pensait la première console de salon de Nintendo releguée au rang d'artefact du passé. Mais la NES n'a visiblement pas révélé tous ses secrets. Un développeur vient de présenter BX3D, un moteur graphique expérimental capable d'afficher des environnements en 3D sur une véritable NES. Une prouesse rendue possible avec l'aide de l'intelligence arti",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-55",
-    title: "Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B",
-    url: "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
-    source: "Next.ink",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la « triche ». Dans cette première partie, nous attaquons avec une première série d’une quinzaine de modèles de 5 milliards [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-56",
-    title: "☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux",
-    url: "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/",
-    source: "Next.ink",
-    date: "2026-12-18",
-    cat: "Open Source",
-    desc: "Firefox est l’une des applications à avoir le plus rapidement mis en place un équivalent Snap sur Ubuntu. Au dam d’une partie des utilisateurs, qui reprochent à ce format de conteneur une lenteur au démarrage, une consommation supérieure d’espace disque et un contrôle trop présent de Canonical. Mozilla propose donc depuis le 15 décembre une [&#8230",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-57",
-    title: "☕️ Google lance un modèle à poids ouverts en biomédecine",
-    url: "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
-    source: "Next.ink",
-    date: "2026-12-18",
-    cat: "Hardware",
-    desc: "On a beaucoup parlé des avancées de détection en imagerie médicale grâce à l&#8217;IA générative, même si on a pu observer que le revers de la médaille pouvait être une baisse des capacités de détection par le personnel médical. Les fabricants de matériel vont pouvoir maintenant intégrer un modèle à poids ouvert mis en ligne [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-58",
-    title: "Télécoms : le grand démantèlement de l’empire de Patrick Drahi",
-    url: "https://next.ink/274857/telecoms-le-grand-demantelement-de-lempire-de-patrick-drahi/",
-    source: "Next.ink",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "L&#8217;empire de Patrick Drahi se réduit comme peau de chagrin, aussi bien aux États-Unis qu&#8217;en France. Le milliardaire s&#8217;apprête à perdre le contrôle d&#8217;Optimum, son câblo-opérateur américain croulant sous les dettes, tandis que la vente de SFR à ses trois concurrents vient de franchir une nouvelle étape. Altice USA, qui a changé",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-59",
-    title: "☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright",
-    url: "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
-    source: "Next.ink",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre diverses entreprises d&#8217;IA générative. Newsweek amène sa pierre à l&#8217;édifice en attaquant OpenAI [PDF]. Cette fois, et le magazine le souligne dans son communiqué, c&#8217;est une pla",
-    auto: true
-  },
-  {
-    id: "tech-1797687928-60",
-    title: "Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat",
-    url: "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/",
-    source: "Next.ink",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "Après les auditions intenses du CEO de NVIDIA Jensen Huang, c’était au tour du ministre du Commerce, Howard Lutnick, de répondre aux questions des sénateurs américains. Pendant trois heures, il a nié avoir failli à sa mission sur le contrôle des exportations de puces vers la Chine. Howard Lutnick, secrétaire au Commerce du gouvernement américain, [",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-0",
-    title: "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-    url: "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-    source: "The Verge",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-1",
-    title: "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    url: "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    source: "The Verge",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-2",
-    title: "In 2026, we asked what TVs were really doing with our data",
-    url: "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-    source: "The Verge",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-3",
-    title: "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-    url: "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-    source: "The Verge",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the space while [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-4",
-    title: "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    url: "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    source: "The Verge",
-    date: "2026-12-18",
-    cat: "Cloud & Infra",
-    desc: "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (L",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-7",
-    title: "Thinking Machines launches its real-time AI model in limited preview",
-    url: "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    source: "TechCrunch",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-8",
-    title: "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    url: "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    source: "TechCrunch",
-    date: "2026-12-18",
-    cat: "Startups & VC",
-    desc: "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-22",
-    title: "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-    url: "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-    source: "Ars Technica",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "\"Could there be a spot that could do that without putting the population at risk?\"",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-31",
-    title: "The Download: Changing Hollywood’s longevity narrative",
-    url: "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-    source: "MIT Tech Review",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-32",
-    title: "Why people aren’t always onboard with longevity research",
-    url: "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    source: "MIT Tech Review",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-33",
-    title: "The shocking methane math of the data center boom",
-    url: "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    source: "MIT Tech Review",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-37",
-    title: "Citroën 2CV électrique : on ne change rien et surtout pas le prix",
-    url: "https://www.01net.com/actualites/citroen-2cv-electrique-version-finale-fidele-concept-90-et-prix-canon.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Citroën confirme que la version de série de la 2CV électrique sera particulièrement fidèle au concept présenté au Mondial. Les ingénieurs seront néanmoins confrontés à de nombreux défis pour contenir le prix aux alentours des 15 000 € d’ici 2028.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-38",
-    title: "Cette police municipale française roule en SUV chinois, et la mairie nous explique pourquoi",
-    url: "https://www.01net.com/actualites/cette-police-municipale-francaise-roule-en-suv-chinois-et-la-mairie-nous-explique-pourquoi.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "La commune varoise de Cavalaire-sur-Mer a équipé sa police municipale d’un Jaecoo 5 hybride, un SUV de la marque chinoise du groupe Chery. Contactée par 01net, la mairie justifie ce choix par un prix bien inférieur à celui des autres offres reçues et parle d’un test.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-39",
-    title: "TikTok écope d’une amende : qu’est-ce qui pourrait changer sur le réseau social ?",
-    url: "https://www.01net.com/actualites/tiktok-ecope-dune-amende-quest-ce-qui-pourrait-changer-sur-le-reseau-social.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Le 17 décembre 2026, la Commission européenne a condamné TikTok à une amende de 1,91 milliard d'euros. Elle lui reproche d'avoir négligé l'impact de sa conception addictive sur le bien-être physique et mental de ses utilisateurs, en particulier des mineurs et des adultes vulnérables.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-40",
-    title: "Le Dyson V8 Origin est à -40%, il arrive après Noël, mais le deal vaut vraiment le détour",
-    url: "https://www.01net.com/bons-plans/le-dyson-v8-origin-est-a-40-il-arrive-apres-noel-mais-le-deal-vaut-vraiment-le-detour.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "Affiché à moins de 230 euros sur Amazon, le Dyson V8 Origin vaut carrément le coup si vous cherchez un balai aspirateur sans fil efficace pour des sols d'une propreté impeccable.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-41",
-    title: "Mac mini M6 : Amazon le vend à prix EXTRA, son plus bas depuis 90 jours 🔥",
-    url: "https://www.01net.com/bons-plans/mac-mini-m6-amazon-le-vend-a-prix-extra-son-plus-bas-depuis-90-jours.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "Le Mac mini M6 est le dernier modèle d'Apple en date. S'il vous tente, il profite justement d'une très belle réduction sur Amazon. Attention, le stock risque de partir très vite.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-42",
-    title: "Piratage des frigos : l’ANSSI alerte sur des installations encore vulnérables en France",
-    url: "https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Deux mois après les cyberattaques contre les systèmes de réfrigération de supermarchés français, l'ANSSI a repéré des installations qui pourraient encore être vulnérables. Les opérateurs Internet relaient l'alerte auprès de leurs abonnés concernés.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-43",
-    title: "F1 : le casque LEGO Ferrari de Charles Leclerc est à prix cassé, -37% sur Amazon 🏎️",
-    url: "https://www.01net.com/bons-plans/f1-le-casque-lego-ferrari-de-charles-leclerc-est-a-prix-casse-37-sur-amazon.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "La saison 2026 de Formule 1 vient de se terminer, mais les fans de Charles Leclerc ont déjà une bonne raison de mettre un peu de rouge Ferrari dans leur déco.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-44",
-    title: "Jusqu’à 90 000 euros de malus sur une voiture : la France pousse fort vers l’électrique",
-    url: "https://www.01net.com/actualites/la-france-durcit-encore-le-malus-ecologique-pour-pousser-les-automobilistes-vers-lelectrique.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Le malus écologique se durcit encore en 2027, avec un seuil de déclenchement abaissé à 103 g/km de CO2 et une pénalité maximale de 90 000 euros. Une fiscalité toujours plus sévère pour les voitures thermiques, qui rend les modèles électriques mécaniquement plus attractifs.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-45",
-    title: "Claude se met à l’oral : dictée, traduction en 50 langues et tâches lancées à la voix",
-    url: "https://www.01net.com/actualites/claude-se-met-a-loral-dictee-traduction-en-50-langues-et-taches-lancees-a-la-voix.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "Anthropic a lancé ce 17 décembre « Quick write », une fonction en bêta de l'application Claude pour ordinateur. Elle permet de dicter du texte dans presque n'importe quelle application ou site web, sur Mac, Windows et Linux.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-46",
-    title: "C’est officiel, ces deux iPhone sont désormais obsolètes",
-    url: "https://www.01net.com/actualites/cest-officiel-ces-deux-iphone-sont-desormais-obsoletes.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Hardware",
-    desc: "Apple a classé l’iPhone XS Max et l’iPhone 6s Plus parmi ses appareils obsolètes, les privant ainsi de toute prise en charge par son service après-vente. Une décision qui rappelle que certains utilisateurs continuent de conserver leurs anciens smartphones, notamment pour le rendu des photos, malgré l’absence de mises à jour et les risques de sécuri",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-47",
-    title: "eSIM Ubigi au Maroc : pourquoi votre opérateur ne vous parlera jamais de cette alternative au roaming ?",
-    url: "https://www.01net.com/bons-plans/esim-ubigi-au-maroc-pourquoi-votre-operateur-ne-vous-parlera-jamais-de-cette-alternative-au-roaming.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Vous avez prévu un voyage au Maroc pour les vacances d'hiver ? Très bon choix ! À peine sorti de l'aéroport de Marrakech, encore faut-il retrouver l'adresse du riad, commander un taxi ou prévenir ses proches que vous êtes bien arrivé à destination. Et pour ça, il faut avoir Internet.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-48",
-    title: "Claude a formulé des dizaines de milliers d’hypothèses biologiques : Anthropic paie jusqu’à 100 millions de dollars pour les vérifier",
-    url: "https://www.01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "En deux mois, des agents IA de Claude ont fait remonter des dizaines de milliers d’hypothèses biologiques. Anthropic met aujourd'hui jusqu'à 100 millions de dollars sur la table pour payer des chercheurs chargés de vérifier ces idées en laboratoire.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-49",
-    title: "Fuite de données chez Ledger : un prestataire piraté expose à nouveau les détenteurs de crypto",
-    url: "https://www.01net.com/actualites/fuite-donnees-chez-ledger-prestataire-pirate-expose-nouveau-detenteurs-crypto.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Numérique & Société",
-    desc: "Ledger prévient certains de ses clients d'une fuite de données. Des informations liées à leurs commandes ont été dérobées chez Yotpo, le prestataire qui gère les avis sur les produits de Ledger. La licorne française assure que ses propres systèmes n'ont pas été compromis, mais que des escrocs pourraient se servir des données pour tenter de piéger l",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-50",
-    title: "« Nous faisons bouillir la grenouille » : pourquoi le chef de l’IA de Microsoft craint un basculement en 2027",
-    url: "https://www.01net.com/actualites/nous-faisons-bouillir-grenouille-pourquoi-chef-ia-microsoft-craint-basculement-en-2027.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "Mustafa Suleyman, le patron de l'IA chez Microsoft, s’inquiète de la vitesse à laquelle progressent les modèles d’intelligence artificielle. Il compare les humains à des grenouilles dans de l’eau qui chauffe et qui ne se rendent pas compte qu’elle va bientôt bouillir. Il estime que les IA pourraient égaler les capacités humaines dans certains domai",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-51",
-    title: "Bug Windows Update : en attendant un correctif, Microsoft suggère de réinstaller Windows 11",
-    url: "https://www.01net.com/actualites/bug-windows-update-en-attendant-un-correctif-microsoft-suggere-de-reinstaller-windows-11.html",
-    source: "01net",
-    date: "2026-12-18",
-    cat: "Big Tech",
-    desc: "Un vilain bug de Windows 11 empêche certains utilisateurs d’installer des mises à jour sur leur PC. Microsoft travaille sur un correctif, mais suggère en attendant de réinstaller le système d’exploitation via l’outil de récupération de Windows Update.",
-    auto: true
-  },
-  {
-    id: "tech-1797604537-52",
-    title: "Mistral lance Mistral 5 Nano et Flash, développés avec Nvidia",
-    url: "https://www.silicon.fr/data-ia-1372/mistral-ai-lance-mistral-5-nano-et-flash-deux-modeles-231261",
-    source: "Silicon.fr",
-    date: "2026-12-18",
-    cat: "IA & Modèles",
-    desc: "Mistral publie Mistral 5 Nano et Flash, deux modèles à poids ouverts conçus avec Nvidia. The post Mistral lance Mistral 5 Nano et Flash, développés avec Nvidia appeared first on Silicon.fr .",
-    auto: true
-  },
 ];
-window.AUTO_TECH_UPDATED = "2026-12-19T13:45:32";
+window.AUTO_TECH_UPDATED = "2026-12-20T13:59:23";
