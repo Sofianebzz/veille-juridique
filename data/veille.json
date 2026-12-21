@@ -10,6 +10,16 @@
     "auto": true
   },
   {
+    "id": "auto-1797874030-0",
+    "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+    "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+    "source": "CNIL",
+    "date": "2026-12-21",
+    "cat": "RGPD",
+    "desc": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+    "auto": true
+  },
+  {
     "id": "auto-1797687905-0",
     "title": "Revoir le webinaire - La procédure de sanction simplifiée",
     "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
@@ -787,16 +797,6 @@
     "date": "2026-11-26",
     "cat": "RGPD",
     "desc": "Der Beitrag CEDPO Webinar – Light Speed or the Right Speed? erschien zuerst auf Confederation of European Data Protection Organisations .",
-    "auto": true
-  },
-  {
-    "id": "auto-1795716036-0",
-    "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-    "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-    "source": "CNIL",
-    "date": "2026-11-26",
-    "cat": "RGPD",
-    "desc": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
     "auto": true
   }
 ]

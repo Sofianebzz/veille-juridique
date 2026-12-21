@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-20T13:59:18
+// Dernière collecte : 2026-12-21T17:27:32
 window.AUTO_VEILLE = [
   {
     id: "auto-1797518829-68",
@@ -9,6 +9,16 @@ window.AUTO_VEILLE = [
     date: "2027-01-07",
     cat: "Jurisprudence",
     desc: "Faisant face &agrave; la diffusion illicite de matchs du circuit WTA, dont elle d&eacute;tient les droits audiovisuels en France, beIN Sports France a demand&eacute; le blocage de sites pirates par plusieurs r&eacute;solveurs DNS, dont la fondation suisse&nbsp;Quad9. Rappelons qu&#039;un r&eacute;solveur DNS traduit les noms de domaine en adresses ",
+    auto: true
+  },
+  {
+    id: "auto-1797874030-0",
+    title: "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+    url: "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+    source: "CNIL",
+    date: "2026-12-21",
+    cat: "RGPD",
+    desc: "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
     auto: true
   },
   {
@@ -791,15 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Der Beitrag CEDPO Webinar – Light Speed or the Right Speed? erschien zuerst auf Confederation of European Data Protection Organisations .",
     auto: true
   },
-  {
-    id: "auto-1795716036-0",
-    title: "Ordre du jour de la séance plénière du 26 novembre 2026",
-    url: "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-    source: "CNIL",
-    date: "2026-11-26",
-    cat: "RGPD",
-    desc: "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-20T13:59:18";
+window.AUTO_VEILLE_UPDATED = "2026-12-21T17:27:32";
