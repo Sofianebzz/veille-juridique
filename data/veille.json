@@ -10,6 +10,16 @@
     "auto": true
   },
   {
+    "id": "auto-1797953302-41",
+    "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
+    "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
+    "source": "EDPS",
+    "date": "2026-12-21",
+    "cat": "RGPD",
+    "desc": "EDPS publishes Opinion on proposed recast of the Frontex Regulation ileanjoh Mon, 12/21/2026 - 12:53 22 DEC 2026 The EDPS has published an Opinion on the European Commission's proposal for a Regulation on the European Border and Coast Guard (recast). The Opinion acknowledges the need to strengthen the mandate of the European Border and Coast Guard ",
+    "auto": true
+  },
+  {
     "id": "auto-1797874030-0",
     "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
     "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
@@ -787,16 +797,6 @@
     "date": "2026-11-26",
     "cat": "Plateformes",
     "desc": "L’Arcep et la direction générale des médias et des industries culturelles publient une étude du modèle économique des réseaux de portage de la presse réalisée par EY-Parthenon.",
-    "auto": true
-  },
-  {
-    "id": "auto-1795801541-44",
-    "title": "CEDPO Webinar – Light Speed or the Right Speed?",
-    "url": "https://cedpo.eu/cedpo-webinar-light-speed-or-the-right-speed/",
-    "source": "CEDPO",
-    "date": "2026-11-26",
-    "cat": "RGPD",
-    "desc": "Der Beitrag CEDPO Webinar – Light Speed or the Right Speed? erschien zuerst auf Confederation of European Data Protection Organisations .",
     "auto": true
   }
 ]

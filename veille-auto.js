@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-21T17:27:32
+// Dernière collecte : 2026-12-22T15:28:49
 window.AUTO_VEILLE = [
   {
     id: "auto-1797518829-68",
@@ -9,6 +9,16 @@ window.AUTO_VEILLE = [
     date: "2027-01-07",
     cat: "Jurisprudence",
     desc: "Faisant face &agrave; la diffusion illicite de matchs du circuit WTA, dont elle d&eacute;tient les droits audiovisuels en France, beIN Sports France a demand&eacute; le blocage de sites pirates par plusieurs r&eacute;solveurs DNS, dont la fondation suisse&nbsp;Quad9. Rappelons qu&#039;un r&eacute;solveur DNS traduit les noms de domaine en adresses ",
+    auto: true
+  },
+  {
+    id: "auto-1797953302-41",
+    title: "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
+    source: "EDPS",
+    date: "2026-12-21",
+    cat: "RGPD",
+    desc: "EDPS publishes Opinion on proposed recast of the Frontex Regulation ileanjoh Mon, 12/21/2026 - 12:53 22 DEC 2026 The EDPS has published an Opinion on the European Commission's proposal for a Regulation on the European Border and Coast Guard (recast). The Opinion acknowledges the need to strengthen the mandate of the European Border and Coast Guard ",
     auto: true
   },
   {
@@ -791,15 +801,5 @@ window.AUTO_VEILLE = [
     desc: "L’Arcep et la direction générale des médias et des industries culturelles publient une étude du modèle économique des réseaux de portage de la presse réalisée par EY-Parthenon.",
     auto: true
   },
-  {
-    id: "auto-1795801541-44",
-    title: "CEDPO Webinar – Light Speed or the Right Speed?",
-    url: "https://cedpo.eu/cedpo-webinar-light-speed-or-the-right-speed/",
-    source: "CEDPO",
-    date: "2026-11-26",
-    cat: "RGPD",
-    desc: "Der Beitrag CEDPO Webinar – Light Speed or the Right Speed? erschien zuerst auf Confederation of European Data Protection Organisations .",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-21T17:27:32";
+window.AUTO_VEILLE_UPDATED = "2026-12-22T15:28:49";
