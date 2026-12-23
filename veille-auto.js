@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-22T15:28:49
+// Dernière collecte : 2026-12-23T15:25:32
 window.AUTO_VEILLE = [
   {
     id: "auto-1797518829-68",
@@ -9,6 +9,36 @@ window.AUTO_VEILLE = [
     date: "2027-01-07",
     cat: "Jurisprudence",
     desc: "Faisant face &agrave; la diffusion illicite de matchs du circuit WTA, dont elle d&eacute;tient les droits audiovisuels en France, beIN Sports France a demand&eacute; le blocage de sites pirates par plusieurs r&eacute;solveurs DNS, dont la fondation suisse&nbsp;Quad9. Rappelons qu&#039;un r&eacute;solveur DNS traduit les noms de domaine en adresses ",
+    auto: true
+  },
+  {
+    id: "auto-1798039509-53",
+    title: "Paris Call: Cigref lends its support and the voice of user organisations",
+    url: "https://www.cigref.fr/paris-call-cigref-lends-its-support-and-the-voice-of-user-organisations",
+    source: "CIGREF",
+    date: "2026-12-22",
+    cat: "Contrats IT",
+    desc: "Six recommendations to give the initiative staying power and ground it in the realities of the European technology market Cigref supports the ‘Paris call for European technological and industrial leadership and competitiveness’, launched on 2 December 2026 at the Élysée Palace. Emmanuel Sardet, President of Cigref, endorses it on behalf of the asso",
+    auto: true
+  },
+  {
+    id: "auto-1798039509-54",
+    title: "Appel de Paris : le Cigref apporte son soutien et la voix des organisations utilisatrices",
+    url: "https://www.cigref.fr/appel-de-paris-le-cigref-apporte-son-soutien-et-la-voix-des-organisations-utilisatrices",
+    source: "CIGREF",
+    date: "2026-12-22",
+    cat: "Contrats IT",
+    desc: "Six recommandations pour inscrire la démarche dans la durée et dans la réalité du marché technologique européen Le Cigref apporte son soutien à l’Appel de Paris en faveur du rôle moteur et de la compétitivité de l’Europe dans les domaines technologique et industriel (« Paris call for European technological and industrial leadership and competitiven",
+    auto: true
+  },
+  {
+    id: "auto-1798039509-41",
+    title: "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
+    url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
+    source: "EDPS",
+    date: "2026-12-21",
+    cat: "RGPD",
+    desc: "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project ileanjoh Mon, 12/21/2026 - 12:39 22 DEC 2026 The EDPS has closed its first AI regulatory sandbox pilot project and published its Exit Report. The report sets out findings on bias detection, risk management, human oversight, fundamental rights impact assessment and data prot",
     auto: true
   },
   {
@@ -771,35 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Recommandations relatives à l’extinction par les opérateurs mobiles des réseaux 3G",
     auto: true
   },
-  {
-    id: "auto-1795801541-28",
-    title: "La décision en bref : décision n° 2026-1238 QPC du 27 novembre 2026",
-    url: "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1238-qpc-du-27-novembre-2026",
-    source: "Conseil constitutionnel",
-    date: "2026-11-27",
-    cat: "Cybersécurité",
-    desc: "Société d’exploitation des ports du détroit [Obligation de mise à la disposition gratuite de l’État de certains aménagements et installations par les collectivités publiques bénéficiaires du transfert d’un port non autonome relevant de l’État]",
-    auto: true
-  },
-  {
-    id: "auto-1795801541-29",
-    title: "Le Conseil constitutionnel a tenu sa 14e audience publique hors-les-murs au tribunal judiciaire de Bobigny",
-    url: "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-tenu-sa-14e-audience-publique-hors-les-murs-au-tribunal-judiciaire-de",
-    source: "Conseil constitutionnel",
-    date: "2026-11-27",
-    cat: "Jurisprudence",
-    desc: "Après s'être déplacé à Metz, Nantes, et Pau en 2019, à Lyon en 2020, à Bourges en 2021, à Marseille et à Montpellier en 2022, à Bordeaux et à Douai en 2023, à Toulouse et à Rennes en 2024, Versailles en 2025, Mende en mai 2026, le Conseil constitutionnel a siégé une nouvelle fois hors de ses murs, l",
-    auto: true
-  },
-  {
-    id: "auto-1795970350-26",
-    title: "Modèle économique des réseaux de portage de la presse",
-    url: "https://www.arcep.fr/actualites/actualites-et-communiques.html",
-    source: "ARCEP",
-    date: "2026-11-26",
-    cat: "Plateformes",
-    desc: "L’Arcep et la direction générale des médias et des industries culturelles publient une étude du modèle économique des réseaux de portage de la presse réalisée par EY-Parthenon.",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-22T15:28:49";
+window.AUTO_VEILLE_UPDATED = "2026-12-23T15:25:32";
