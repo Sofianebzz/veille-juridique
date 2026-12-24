@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-23T15:25:32
+// Dernière collecte : 2026-12-24T15:19:09
 window.AUTO_VEILLE = [
   {
     id: "auto-1797518829-68",
@@ -59,6 +59,16 @@ window.AUTO_VEILLE = [
     date: "2026-12-21",
     cat: "RGPD",
     desc: "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+    auto: true
+  },
+  {
+    id: "auto-1798125505-10",
+    title: "Taux de rémunération du capital",
+    url: "https://www.arcep.fr/actualites/actualites-et-communiques.html",
+    source: "ARCEP",
+    date: "2026-12-18",
+    cat: "Jurisprudence",
+    desc: "L’Autorité publie la décision n° 2026-2286 fixant le taux de rémunération du capital employé pour la comptabilisation des coûts et le contrôle tarifaire des activités fixes régulées à compter de l’année 2027&nbsp;",
     auto: true
   },
   {
@@ -791,15 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Avec la publication du guide «&amp;nbsp;IA en contexte de soins&amp;nbsp;: accompagner le bon usage&amp;nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes pratiques.",
     auto: true
   },
-  {
-    id: "auto-1795801541-27",
-    title: "Extinction des réseaux mobiles 2G et 3G",
-    url: "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/extinction-des-reseaux-mobiles-2g-et-3g-271126.html",
-    source: "ARCEP",
-    date: "2026-11-27",
-    cat: "Plateformes",
-    desc: "Recommandations relatives à l’extinction par les opérateurs mobiles des réseaux 3G",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-23T15:25:32";
+window.AUTO_VEILLE_UPDATED = "2026-12-24T15:19:09";
