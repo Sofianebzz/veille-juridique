@@ -1,6 +1,336 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-24T15:19:14
+// Dernière collecte : 2026-12-25T15:23:48
 window.AUTO_TECH = [
+  {
+    id: "tech-1798212225-0",
+    title: "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    url: "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    source: "The Verge",
+    date: "2026-12-25",
+    cat: "Big Tech",
+    desc: "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-1",
+    title: "Jensen Huang and the dark side of the founder myth",
+    url: "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    source: "The Verge",
+    date: "2026-12-25",
+    cat: "Big Tech",
+    desc: "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-2",
+    title: "Volkswagen is the canary in China’s automotive coal mine",
+    url: "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    source: "The Verge",
+    date: "2026-12-25",
+    cat: "Startups & VC",
+    desc: "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-12",
+    title: "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    url: "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    source: "Ars Technica",
+    date: "2026-12-25",
+    cat: "Hardware",
+    desc: "This holiday season, give the gift of repairability.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-14",
+    title: "Tiny trackers are unlocking the lives of insects",
+    url: "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    source: "MIT Tech Review",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-18",
+    title: "Faux colis DHL, escroc qui vous observe en direct : attention à cette redoutable arnaque qui frappe l’Europe",
+    url: "https://www.01net.com/actualites/faux-colis-dhl-escroc-qui-vous-observe-en-direct-attention-a-cette-redoutable-arnaque-qui-frappe-leurope.html",
+    source: "01net",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Une campagne de phishing usurpant l’identité de DHL se propage actuellement en Europe et piège les personnes qui attendent un colis. Grâce au kit Kylin, les escrocs suivent leurs victimes en temps réel pour dérober leurs coordonnées bancaires et leurs codes de validation.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-19",
+    title: "Vous comptez acheter une voiture électrique d’occasion ? On risque d’avoir une mauvaise nouvelle pour vous",
+    url: "https://www.01net.com/actualites/vous-comptez-acheter-une-voiture-electrique-doccasion-on-risque-davoir-une-mauvaise-nouvelle-pour-vous.html",
+    source: "01net",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Lancée il y a seulement quatre mois, l'aide à l'achat d'une voiture électrique d'occasion pourrait déjà disparaître. Le gouvernement envisage de supprimer ce dispositif qui permet aux particuliers de bénéficier d'environ 340 euros et aux professionnels de certaines activités d'obtenir jusqu'à 2 000 euros.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-20",
+    title: "Ils ont payé leur iPhone pliant jusqu’à 3 800 euros, Apple préparerait déjà mieux",
+    url: "https://www.01net.com/actualites/ils-ont-paye-leur-iphone-pliant-jusqua-3-800-euros-apple-preparerait-deja-mieux.html",
+    source: "01net",
+    date: "2026-12-25",
+    cat: "Big Tech",
+    desc: "L'iPhone Duo n'est vendu que depuis deux mois, et une fuite décrit déjà son remplaçant. Son bloc photo, comparable à celui de l'iPhone 18 Pro, ne laisserait plus de place au dos pour le porte-cartes MagSafe d'Apple.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-21",
+    title: "La photo papier, un truc de boomers ? La génération Z bouscule les idées reçues",
+    url: "https://www.01net.com/actualites/photo-papier-truc-boomers-generation-z-bouscule-idees-recues.html",
+    source: "01net",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Contrairement aux idées reçues, les jeunes ne sont pas uniquement attachés aux photos numériques. Une enquête réalisée pour Photobox révèle que la génération Z imprime même davantage de clichés que les baby-boomers. Une tendance qui pourrait prendre encore plus d'ampleur à l'approche des fêtes de fin d'année.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-22",
+    title: "Scandale des puces Nvidia : une affaire à 13 milliards de dollars dans le viseur de la justice",
+    url: "https://www.01net.com/actualites/scandale-des-puces-nvidia-une-affaire-a-13-milliards-de-dollars-dans-le-viseur-de-la-justice.html",
+    source: "01net",
+    date: "2026-12-25",
+    cat: "Big Tech",
+    desc: "À Singapour, Megaspeed, soupçonnée d'avoir détourné des puces Nvidia vers la Chine, doit faire face à deux chefs d'accusation. Une nouvelle affaire qui ravive les tensions autour des exportations de semi-conducteurs américains.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-43",
+    title: "Harry Potter sur HBO vs les films : 5 scènes majeures qui changent déjà tout dès les deux premiers épisodes",
+    url: "https://www.numerama.com/pop-culture/2406567-harry-potter-sur-hbo-vs-les-films-5-scenes-majeures-qui-changent-deja-tout-des-les-deux-premiers-episodes.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "C’était la grande crainte des fans à l’annonce de la série : assister à un simple copier-coller plan par plan du film Harry Potter à l’école des sorciers. Nous avons vu les deux premiers épisodes en avant-première, avant leur mise en ligne sur HBO Max ce vendredi 25 décembre 2026, et cette crainte peut retomber.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-44",
+    title: "Comment activer sa carte-cadeau Netflix ?",
+    url: "https://www.numerama.com/pop-culture/807775-comment-utiliser-ma-carte-cadeau-netflix.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "On vous a offert une carte-cadeau pour regarder Netflix ? Voilà comment l'activer en ligne, combien de temps elle vous permet de tenir selon votre forfait et quoi faire si vous êtes déjà abonné.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-45",
+    title: "iPhone, iPad, Android : comment bien configurer le contrôle parental pour un enfant ?",
+    url: "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Big Tech",
+    desc: "Votre enfant a reçu un smartphone ou une tablette à Noël ? Avec iOS 27 et Android 17, Apple et Google ont largement revu leurs contrôles parentaux. Voici comment bien le configurer pour sécuriser son expérience (et protéger votre compte en banque).",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-46",
+    title: "Nintendo Switch 2 : nos 8 conseils pour bien démarrer avec la console",
+    url: "https://www.numerama.com/tech/1984501-nos-6-conseils-pour-bien-demarrer-avec-votre-nintendo-switch-2.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Vous avez trouvé une Nintendo Switch 2 sous le sapin et vous souhaitez la maîtriser à 100 % ? Transfert des données, réglages cachés, jeux Switch 1 améliorés : voici nos recommandations pour bien démarrer.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-47",
+    title: "Harry Potter : on a vu les deux premiers épisodes de la série HBO et c’est un sans faute (critique sans spoiler)",
+    url: "https://www.numerama.com/pop-culture/2404583-harry-potter-on-a-vu-les-deux-premiers-episodes-de-la-serie-hbo-et-cest-un-sans-faute-critique-sans-spoiler.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Nous avons pu découvrir en avant-première les deux premiers épisodes de la très attendue série Harry Potter de HBO, lors d’une projection presse. Vous pouvez ranger vos craintes et votre nostalgie défensive : cette nouvelle adaptation développe ce que les films avaient dû couper et prend le temps de respirer.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-48",
+    title: "Pourquoi votre chien risque de détester Noël (et les bons réflexes pour l’aider à moins stresser)",
+    url: "https://www.numerama.com/sciences/2407643-pourquoi-votre-chien-risque-de-detester-noel-et-les-bons-reflexes-pour-laider-a-moins-stresser.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Si Noël est synonyme de fête et de retrouvailles pour nous, c’est souvent une tout autre histoire pour nos chiens. Entre les horaires bouleversés, le brouhaha des invités et les dangers cachés sur la table du réveillon, les fêtes de fin d'année mettent leur équilibre à rude épreuve.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-49",
+    title: "Harry Potter : à quelle heure voir les premiers épisodes de la série HBO ?",
+    url: "https://www.numerama.com/pop-culture/2407987-harry-potter-a-quelle-heure-voir-les-premiers-episodes-de-la-serie-hbo.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Aujourd'hui, c'est Noël. Mais c'est aussi le début de la diffusion de la série événement adaptée de la saga Harry Potter. Les deux premiers épisodes seront disponibles à partir de 9h, ce vendredi 25 décembre, sur HBO Max.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-3",
+    title: "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    url: "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    source: "The Verge",
+    date: "2026-12-24",
+    cat: "Open Source",
+    desc: "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-4",
+    title: "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+    url: "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+    source: "The Verge",
+    date: "2026-12-24",
+    cat: "Big Tech",
+    desc: "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-5",
+    title: "In defense of OpenAI’s anti-capitalist poet AI agents",
+    url: "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    source: "TechCrunch",
+    date: "2026-12-24",
+    cat: "IA & Modèles",
+    desc: "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-6",
+    title: "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    url: "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    source: "TechCrunch",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-7",
+    title: "Why tech made us feel insane this year",
+    url: "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    source: "TechCrunch",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-8",
+    title: "Roblox to pay $75M to settle Texas child safety lawsuit",
+    url: "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    source: "TechCrunch",
+    date: "2026-12-24",
+    cat: "Hardware",
+    desc: "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-23",
+    title: "Une cyberattaque frappe le ministère de l’Intérieur la veille de Noël, que s’est-il passé ?",
+    url: "https://www.01net.com/actualites/une-cyberattaque-frappe-le-ministere-de-linterieur-la-veille-de-noel-que-sest-il-passe.html",
+    source: "01net",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Des connexions suspectes et malveillantes ont été détectées dans Hesperis, le système de gestion des téléphones mobiles professionnels du ministère de l’Intérieur. Une enquête a été ouverte pour déterminer l’origine et l’ampleur de l’incident. Les agents concernés sont invités à utiliser d'autres applications en attendant que la situation soit régl",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-24",
+    title: "Fuite de données chez IKEA : des clients français sont touchés",
+    url: "https://www.01net.com/actualites/fuite-de-donnees-chez-ikea-des-clients-francais-sont-touches.html",
+    source: "01net",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Après la Belgique et la Suisse, IKEA prévient ses clients français d'une fuite de données. La violation découle d'un incident survenu chez Yotpo, le prestataire qui gère les avis clients du géant suédois.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-25",
+    title: "Derrière le combat Jake Paul – Cédric Doumbé, DAZN envisage une vente et discute avec Disney",
+    url: "https://www.01net.com/actualites/derriere-le-combat-jake-paul-cedric-doumbe-dazn-envisage-une-vente-et-discute-avec-disney.html",
+    source: "01net",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Alors qu'il diffuse ce soir le combat très attendu entre Jake Paul et Cédric Doumbé, DAZN chercherait une solution pour son avenir. Les pertes du diffuseur de la Liga et de la Serie A en France continuent de se creuser, si bien que la plateforme discuterait notamment avec Disney.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-26",
+    title: "Tesla livre son premier Cybercab, mais le robotaxi autonome soulève encore des questions",
+    url: "https://www.01net.com/actualites/tesla-livre-son-premier-cybercab-mais-le-robotaxi-autonome-souleve-encore-des-questions.html",
+    source: "01net",
+    date: "2026-12-24",
+    cat: "Big Tech",
+    desc: "Tesla vient de livrer son tout premier Cybercab à un particulier, marquant une nouvelle étape dans le développement de ses voitures autonomes. Dépourvu de volant et de pédales, ce robotaxi entend révolutionner le transport individuel, mais son utilisation reste soumise à plusieurs contraintes.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-27",
+    title: "« C’est hallucinant ! » : des casiers Mondial Relay s’ouvrent tout seuls, les colis risquent de se faire voler",
+    url: "https://www.01net.com/actualites/cest-hallucinant-des-casiers-mondial-relay-souvrent-tout-seuls-les-colis-risquent-de-se-faire-voler.html",
+    source: "01net",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Des casiers Mondial Relay ont été retrouvés ouverts, laissant les colis accessibles à tous. Deux témoignages publiés le 22 décembre 2026 font état d'un possible dysfonctionnement informatique localisé, sans qu'aucun vol ait été signalé à ce jour.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-50",
+    title: "Comment transférer ses données vers un nouvel iPhone ou smartphone Android ?",
+    url: "https://www.numerama.com/tech/792570-comment-transferer-ses-donnees-vers-son-nouvel-iphone-ou-smartphone-android.html",
+    source: "Numerama",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Vous avez reçu un nouveau smartphone à Noël ? Que vous passiez d'un iPhone à un Android, d'un Android à un iPhone ou que vous restiez fidèle au même système, vous pouvez récupérer vos données. C'est même devenu beaucoup plus simple aujourd'hui !",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-51",
+    title: "On a trouvé la meilleure vidéo de feu de cheminée entre Netflix, Disney+, HBO Max et YouTube",
+    url: "https://www.numerama.com/pop-culture/1219400-on-a-cherche-le-meilleur-feu-de-cheminee-entre-netflix-disney-et-youtube.html",
+    source: "Numerama",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "Même sans vrai feu de cheminée à la maison, il est possible de créer une ambiance qui s'en approche. Les plateformes de vidéo proposent plusieurs programmes centrés sur des bûches crépitantes, et Netflix en a ajouté six cette année.",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-52",
+    title: "A Knight of the Seven Kingdoms saison 2 : le calendrier complet des épisodes dévoilé",
+    url: "https://www.numerama.com/pop-culture/2408139-a-knight-of-the-seven-kingdoms-saison-2-le-calendrier-complet-des-episodes-devoile.html",
+    source: "Numerama",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "HBO a annoncé le 10 décembre la date de la saison 2 d’A Knight of the Seven Kingdoms (Chroniques du Chevalier Errant sur HBO Max en France), le spin-off de Game of Thrones consacré à Dunk et à son écuyer Egg. Les six épisodes sortiront au rythme d’un par semaine, du dimanche 21 février au dimanche 28 mars 2027 aux États-Unis. En France, HBO Max les",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-53",
+    title: "« C’était juste un chasseur qui faisait caca » : Werwulf est déjà l’un des films les plus trash de 2027",
+    url: "https://www.numerama.com/pop-culture/2408063-cetait-juste-un-chasseur-qui-faisait-caca-werwulf-est-deja-lun-des-films-les-plus-trash-de-2027.html",
+    source: "Numerama",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "À l’occasion de la sortie de Werwulf ce vendredi 25 décembre dans les salles américaines, Robert Eggers s’est confié à The Hollywood Reporter. Après le succès commercial de Nosferatu, le cinéaste s’étonne encore que Focus Features ait financé et distribué un film d’horreur médiéval aussi radical. Il revient aussi, avec humour, sur l’unique coupe su",
+    auto: true
+  },
+  {
+    id: "tech-1798212225-54",
+    title: "Next vous souhaite un joyeux réveillon de Noël !",
+    url: "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
+    source: "Next.ink",
+    date: "2026-12-24",
+    cat: "Numérique & Société",
+    desc: "L’ensemble de l’équipe vous souhaite de passer un excellent réveillon de Noël avec vos proches. C’est la dernière ligne droite avant de passer en 2027. On vous épargne le traditionnel chapelet sur l’année chargée, les défis à venir… Profitez du moment présent, avec amis et famille ! Seule certitude, nous serons sur le pont comme [&#8230;]",
+    auto: true
+  },
   {
     id: "tech-1798125549-0",
     title: "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -462,344 +792,14 @@ window.AUTO_TECH = [
     auto: true
   },
   {
-    id: "tech-1798125549-6",
-    title: "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    url: "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-7",
-    title: "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-    url: "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-10",
-    title: "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    url: "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    source: "TechCrunch",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-11",
-    title: "Tesla delivers its first Cybercab to a private customer",
-    url: "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-    source: "TechCrunch",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-12",
-    title: "Inside Anthropic, AI agents run the show and humans try to catch up",
-    url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    source: "TechCrunch",
-    date: "2026-12-23",
-    cat: "IA & Modèles",
-    desc: "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-13",
-    title: "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    url: "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    source: "TechCrunch",
-    date: "2026-12-23",
-    cat: "Sécurité",
-    desc: "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-14",
-    title: "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    url: "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    source: "TechCrunch",
-    date: "2026-12-23",
-    cat: "Sécurité",
-    desc: "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-17",
-    title: "In Memoriam: Our top 12 Clint Eastwood films",
-    url: "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-18",
-    title: "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-    url: "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-19",
-    title: "One of the most intricate planetary missions ever stung by its own complexity",
-    url: "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-20",
-    title: "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    url: "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Without good prompts, AI writes too many words too quickly.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-21",
-    title: "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-    url: "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Hardware",
-    desc: "Feared China crackdown on rare earths could slow chip production globally.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-22",
-    title: "Roku's home screen is recommending Fox apps following acquisition",
-    url: "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Startups & VC",
-    desc: "Users can opt out of recommendations.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-23",
-    title: "US AI regulations, from principles to (a lack of) actions",
-    url: "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-24",
-    title: "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-    url: "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "IA & Modèles",
-    desc: "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-26",
-    title: "The problem with crop-based jet fuel",
-    url: "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-    source: "MIT Tech Review",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-79",
-    title: "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
-    url: "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
+    id: "tech-1798212225-55",
+    title: "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
+    url: "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
     source: "Next.ink",
     date: "2026-12-23",
     cat: "Numérique & Société",
-    desc: "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées. Difficile d&#8217;être précis entre les pirates qui ont tendance à gonfler les chiffres et les victimes qui ont tendance à ne pas les donner. De quoi dresser un portrait toujours plus précis de potentielles [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-80",
-    title: "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
-    url: "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
-    source: "Next.ink",
-    date: "2026-12-23",
-    cat: "Sécurité",
-    desc: "Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l&#8217;amiable avec des auteurs spoliés par sa fonction de révision de textes par IA. L&#8217;entreprise va débourser jusqu&#8217;à 3,5 millions de dollars pour avoir exploité leurs noms sans leur consentement ni rémunération. Les vrais experts se sont rebiffés ",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-0",
-    title: "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-    url: "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-1",
-    title: "Claude is refusing to do a ton of math now",
-    url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "IA & Modèles",
-    desc: "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" saf",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-2",
-    title: "Werwulf is Robert Eggers’ nastiest nightmare yet",
-    url: "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-3",
-    title: "Friend’s AI pendant is now $999 per month",
-    url: "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Startups & VC",
-    desc: "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-4",
-    title: "The year wearables got creepy",
-    url: "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-5",
-    title: "Meta is glasslighting me on smart glasses privacy",
-    url: "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-6",
-    title: "No human in the loop",
-    url: "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-7",
-    title: "This $99 phone has a vibe-codable OS",
-    url: "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-    source: "The Verge",
-    date: "2026-12-23",
-    cat: "Open Source",
-    desc: "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-9",
-    title: "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-    url: "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-    source: "TechCrunch",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-14",
-    title: "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-    url: "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Cloud & Infra",
-    desc: "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-15",
-    title: "Ars Technica's top video games of 2026",
-    url: "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-    source: "Ars Technica",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Wait, were there games released this year that weren't GTA VI ?",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-20",
-    title: "The Download: Science’s existential AI crisis and the right to know",
-    url: "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-    source: "MIT Tech Review",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#82",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-25",
-    title: "Ni Android ni iOS : ce smartphone à 99 dollars vous laisse créer vos applis avec l’IA",
-    url: "https://www.01net.com/actualites/ni-android-ni-ios-smartphone-a-99-dollars-vous-laisse-creer-vos-applis-avec-ia.html",
-    source: "01net",
-    date: "2026-12-23",
-    cat: "Open Source",
-    desc: "À 99 dollars, le Violet Phone de l’entreprise Immortal Protocols ne tourne ni sur Android, ni sous Linux et encore moins sur iOS, mais sous VioletOS. Le principe de ce smartphone est de vous laisser coder vos propres applications en « vibe coding », grâce à l’IA.",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-26",
-    title: "iPhone Duo : l’erreur qu’Apple vous demande d’éviter avec son smartphone pliant",
-    url: "https://www.01net.com/actualites/iphone-duo-lerreur-quapple-vous-demande-deviter-avec-son-smartphone-pliant.html",
-    source: "01net",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "Protéger l'écran d'un smartphone à 2 339 euros paraît logique. Sur l'iPhone Duo, ce réflexe peut pourtant abîmer la dalle intérieure, dont le remplacement coûte 1 149 euros hors garantie.",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-27",
-    title: "Fuites de données en série : Norton aurait-il pu protéger vos informations personnelles ?",
-    url: "https://www.01net.com/bons-plans/fuites-de-donnees-en-serie-norton-aurait-il-pu-proteger-vos-informations-personnelles.html",
-    source: "01net",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "Les fuites de données et les cyberattaques visant les grandes enseignes se multiplient ces derniers mois. Face à cette série d'alertes, une question se pose : installer une suite de sécurité comme Norton 360 Deluxe suffit-il vraiment à protéger ses informations personnelles ?",
-    auto: true
-  },
-  {
-    id: "tech-1798039532-28",
-    title: "Des puces Nvidia dans des drones iraniens : les États-Unis font une découverte glaçante après une série d’attaques",
-    url: "https://www.01net.com/actualites/des-puces-nvidia-dans-des-drones-iraniens-les-etats-unis-font-une-decouverte-glacante-apres-une-serie-dattaques.html",
-    source: "01net",
-    date: "2026-12-23",
-    cat: "Big Tech",
-    desc: "Malgré les restrictions imposées par Washington, des puces Nvidia auraient été acheminées jusqu'en Iran par plusieurs intermédiaires, en passant notamment par la Chine et l'Asie du Sud-Est. Une découverte qui soulève de nouvelles questions sur le contrôle des exportations de technologies sensibles.",
+    desc: "La France n&#8217;est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C&#8217;est le cas également du Portugal qui, ce 22 décembre, a décidé d&#8217;activer sa cellule nationale de crise en matière de cybersécurité. L&#8217;utilisation de l&#8217;IA dans la vague d&#8217;attaques récentes est mise en cause par l",
     auto: true
   },
 ];
-window.AUTO_TECH_UPDATED = "2026-12-24T15:19:14";
+window.AUTO_TECH_UPDATED = "2026-12-25T15:23:48";
