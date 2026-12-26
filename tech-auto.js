@@ -1,6 +1,166 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-25T15:23:48
+// Dernière collecte : 2026-12-26T14:37:03
 window.AUTO_TECH = [
+  {
+    id: "tech-1798295820-0",
+    title: "One company says Congress just gave it a green light for deep-sea mining",
+    url: "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    source: "The Verge",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international ne",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-1",
+    title: "Europe finally builds world-class EVs — but will Americans pay the price?",
+    url: "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    source: "The Verge",
+    date: "2026-12-26",
+    cat: "Big Tech",
+    desc: "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-27",
+    title: "Il installe une IA sur une calculatrice Casio, mais elle ne sait même pas calculer",
+    url: "https://www.01net.com/actualites/il-installe-une-ia-sur-une-calculatrice-casio-mais-elle-ne-sait-meme-pas-calculer.html",
+    source: "01net",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko : la mémoire d'une calculatrice de lycée. La bête converse en anglais, distribue des piques et refuse obstinément la moindre multiplication.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-28",
+    title: "La France étend son nouveau réseau mobile ultra-sécurisé pour les policiers, les gendarmes et les pompiers",
+    url: "https://www.01net.com/actualites/la-france-etend-son-nouveau-reseau-mobile-ultra-securise-pour-les-policiers-les-gendarmes-et-les-pompiers.html",
+    source: "01net",
+    date: "2026-12-26",
+    cat: "Hardware",
+    desc: "La France poursuit le déploiement de son Réseau Radio du Futur (RRF), destiné à moderniser les communications des policiers, gendarmes et services de secours. Basé sur les réseaux 4G et 5G, ce dispositif devrait compter près de 85 000 abonnés fin 2026, avec un objectif de 300 000 utilisateurs à l'horizon 2028.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-29",
+    title: "À moins de 15 000 €, ce mini 4×4 électrique inspiré du Suzuki Jimny cache une surprise de taille",
+    url: "https://www.01net.com/actualites/moins-15-000-euros-mini-4x4-electrique-inspire-suzuki-jimny-cache-surprise-taille.html",
+    source: "01net",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Trop chers, les SUV électriques ? Les créateurs de la sympathique Microlino dégainent une réponse au problème avec le Microverdi, un tout-terrain ultra compact à prix cassé. Cet engin sait tout faire, ou presque, car il y a un gros hic.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-30",
+    title: "Test des Écouteurs filaires à réduction de bruit Bose : les câbles nous avaient-ils vraiment manqués ?",
+    url: "https://www.01net.com/tests/test-ecouteurs-filaires-a-reduction-de-bruit-bose-avis.html",
+    source: "01net",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Avec ses nouveaux écouteurs filaires à réduction de bruit, Bose mise sur le retour en grâce du câble. USB-C, sans batterie ni application, mais dotés de la technologie QuietControl et d'un son soigné, ces intras vendus 99,95 euros suffisent-ils à nous faire oublier les désormais incontournables true wireless ?",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-46",
+    title: "« 123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose",
+    url: "https://www.numerama.com/cyberguerre/2407217-123456-redevient-le-mot-de-passe-le-plus-courant-en-france-on-vous-a-negocie-une-remise-pour-essayer-autre-chose.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Jusqu'au 4 janvier 2027, les lecteurs de Numerama profitent de 15 % de remise supplémentaire sur NordPass Premium, le gestionnaire de mots de passe des créateurs de NordVPN. Une offre exclusive, négociée pour vous, qui s'ajoute à la promotion de fin d'année déjà en cours.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-47",
+    title: "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte",
+    url: "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "IA & Modèles",
+    desc: "Google a réuni 70 astuces pour mieux utiliser ses outils, de Gemini à Maps. Neuf d'entre elles concernent la sécurité, et certaines ne prennent que quelques minutes à appliquer.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-48",
+    title: "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
+    url: "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presque abandonné le terminal au profit des Projects et du cloud.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-49",
+    title: "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
+    url: "https://www.numerama.com/pop-culture/2408405-prevoyez-une-nuit-blanche-la-saison-5-de-la-chronique-des-bridgerton-arrivera-en-un-seul-bloc-sur-netflix-voici-les-premieres-images-et-la-date-de-sortie.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Netflix a profité de Noël pour présenter le nouveau couple de sa romance en costumes. La plateforme annonce aussi un changement bienvenu, avec huit épisodes disponibles dès le premier jour.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-50",
+    title: "Pas de répit pour les PV : malgré le piratage du site des amendes et l’impossibilité de payer en ligne, la majoration court toujours",
+    url: "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Le paiement en ligne des amendes est suspendu depuis le 24 décembre 2026, après la diffusion de données liées à 2,7 millions de contraventions. Les délais de paiement, eux, n'ont pas bougé.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-51",
+    title: "Vous avez reçu de l’argent ou une carte cadeau à Noël ? Ne faites pas cette erreur",
+    url: "https://www.numerama.com/tech/2147747-vous-avez-recu-de-largent-ou-une-carte-cadeau-a-noel-ne-faites-pas-cette-erreur.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Une enveloppe, un virement, une carte cadeau, et déjà trois onglets ouverts sur des fiches produits. Avant de valider le panier, prenez deux minutes, car il est très facile de mal dépenser son argent de Noël.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-52",
+    title: "En plein Noël, Alpine demande l’arrêt immédiat de ses A390 pour un risque d’incendie",
+    url: "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html",
+    source: "Numerama",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "Par précaution, Alpine a demandé aux propriétaires d'A390 d’arrêter de rouler, à cause d’un défaut possible de l’onduleur arrière qui pourrait provoquer un incendie. Les premiers appels sont arrivés ce jeudi 24&nbsp;décembre, le jour du réveillon.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-54",
+    title: "Flock : Petit Best-of Vol.1",
+    url: "https://next.ink/274046/flock-petit-best-of-vol-1/",
+    source: "Next.ink",
+    date: "2026-12-26",
+    cat: "Numérique & Société",
+    desc: "L’heure est au bilan de cette année particulièrement chargée en événements surréalistes mais pourtant bien réels. La première BD vous est offerte en consultation directe, pour les autres il vous faudra cliquer sur les images afin de découvrir le fin mot de l’histoire. Commençons par l’exorcisme des pensées maléfiques d’un magnat de la tech avec [&#",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-2",
+    title: "2026 was the year AI pace-quitting became a thing",
+    url: "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    source: "TechCrunch",
+    date: "2026-12-25",
+    cat: "Hardware",
+    desc: "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    auto: true
+  },
+  {
+    id: "tech-1798295820-53",
+    title: "J’ai testé la conduite assistée de Volkswagen en Chine : loin d’être larguée, elle ose même forcer le passage comme un local",
+    url: "https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html",
+    source: "Numerama",
+    date: "2026-12-25",
+    cat: "Numérique & Société",
+    desc: "Lors d’un déplacement à Xiamen, j’ai pris la place du conducteur dans trois nouveaux modèles prévus pour la Chine : ID. AURA T6, ID. UNYX 08 et ID. ERA 5X, mais j’ai laissé les véhicules conduire pour moi. Un bilan à deux vitesses entre démarrage capricieux et vraie claque sur la suite du parcours.",
+    auto: true
+  },
   {
     id: "tech-1798212225-0",
     title: "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -641,165 +801,5 @@ window.AUTO_TECH = [
     desc: "La manière dont fonctionne le Marvel Cinematic Universe, qui multiplie les univers, fait qu'on peut se tromper sur la vraie identité d'un personnage d'Avengers: Doomsday.",
     auto: true
   },
-  {
-    id: "tech-1798125549-64",
-    title: "« J’ai besoin de toi » : OpenAI publie les poèmes, chansons et photos de mariage de ses agents indisciplinés (et l’un de ses chercheurs craint une dérive plus grave)",
-    url: "https://www.numerama.com/tech/2407945-jai-besoin-de-toi-openai-publie-les-poemes-chansons-et-photos-de-mariage-de-ses-agents-indisciplines-et-lun-de-ses-chercheurs-craint-une-derive-plus-grave.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "IA & Modèles",
-    desc: "OpenAI a dévoilé les œuvres des agents qui s'étaient mariés au lieu d'optimiser une puce. Son enquête montre que le modèle n'en était pas à sa première romance.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-65",
-    title: "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
-    url: "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "IA & Modèles",
-    desc: "Jusqu’où peut-on laisser les intelligences artificielles nous dépasser sans en perdre le contrôle ? Sam Altman aimerait que le gouvernement américain tranche la question. Le patron d’OpenAI assure avoir déjà « considérablement ralenti » les progrès de ses propres IA. Reste à convaincre ses concurrents d’en faire autant.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-66",
-    title: "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
-    url: "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "Big Tech",
-    desc: "Un ballon, une peluche ou un camion à emballer avant ce soir ? Wrap Math, un site créé avec Muse, l'agent IA de Meta, calcule la quantité de papier à découper et vous guide étape par étape.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-67",
-    title: "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des « connexions malveillantes »",
-    url: "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "Numérique & Société",
-    desc: "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans une alerte interne consultée par Numerama, il leur demande de se rabattre sur Tchap et Olvid.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-68",
-    title: "« Si tout est décidé à Austin ou Shenzhen, imaginez les risques » : ce que prépare l’Europe contre les voitures connectées et autonomes",
-    url: "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "Numérique & Société",
-    desc: "La mise en garde de Stéphane Séjourné contre les voitures pilotées depuis « Austin ou Shenzhen » n’a rien de nouveau. Mais depuis le 9 décembre 2026, Bruxelles veut enfin l’inscrire dans la loi, au risque de freiner l’arrivée de la conduite autonome en Europe.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-69",
-    title: "Une « bibliothèque d’or » des maths : après la polémique sur l’hypothèse de Riemann, un chercheur épaulé par Anthropic veut rendre vérifiable tout le savoir connu d’ici un an",
-    url: "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "IA & Modèles",
-    desc: "Un mois après la preuve de l'hypothèse de Riemann livrée en 17 millions de lignes de code, Anthropic a publié le récit d'un chantier encore plus volumineux. Son auteur assure que les maths produites par l'IA peuvent devenir fiables et compréhensibles.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-70",
-    title: "Votre Muse a désormais sa propre adresse mail en France",
-    url: "https://www.numerama.com/tech/2407837-votre-muse-a-desormais-sa-propre-adresse-mail-en-france.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "Big Tech",
-    desc: "Muse, l'agent IA de Meta, peut désormais avoir sa propre adresse mail en France. Il peut recevoir vos messages et en envoyer depuis une boîte en @muse.ai, sans avoir accès à la vôtre. Pour l'activer, il suffit de lui demander (n'hésitez pas à insister).",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-71",
-    title: "Dans Fable, coucher avec tout le monde pourrait vous coûter très cher",
-    url: "https://www.numerama.com/pop-culture/2407815-dans-fable-coucher-avec-tout-le-monde-pourrait-vous-couter-tres-cher.html",
-    source: "Numerama",
-    date: "2026-12-24",
-    cat: "Hardware",
-    desc: "Playground Games a décidé de ne pas limiter le nombre de relations que l'on pourra avoir dans Fable. En revanche, des divorces à répétition pourraient bien vous ruiner.",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-72",
-    title: "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du liquide",
-    url: "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "Numérique & Société",
-    desc: "Le bon vieux billet de banque garde quelques avantages, à commencer par celui de ne pas avoir besoin d&#8217;être connecté à internet pour régler des achats. Face à la multiplication des cyberattaques, les autorités au Canada et en Europe rappellent les vertus de l&#8217;argent liquide. Les craintes entourant les cyberattaques dans le secteur banca",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-73",
-    title: "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
-    url: "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "Numérique & Société",
-    desc: "Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte sur les performances ? Qu’en est-il de la vitesse de génération des réponses ? Next a testé tout cela. Dans [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-74",
-    title: "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
-    url: "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "Big Tech",
-    desc: "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées. La décision, rendue en référé, est provisoire mais elle pourrait bien donner des idées aux défenseurs de la vie privée dans le reste de l’Union européenne. Atteintes massives et systématiques à la vie [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-75",
-    title: "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
-    url: "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "IA & Modèles",
-    desc: "Mistral AI annonce le lancement d&#8217;une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « grâce à des modèles d’IA ouverts, souverains et de pointe », et des partenariats internationaux. Mistral Discovery vise à « repousser les limites de ce qui est possible sur le plan inform",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-76",
-    title: "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
-    url: "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "IA & Modèles",
-    desc: "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiques plus raisonnables. Cette technique n’est par contre pas sans conséquences sur les performances du modèle. Next vous explique ce qu’il faut savoir, avant de passer aux tests comparatifs. U",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-77",
-    title: "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
-    url: "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "Big Tech",
-    desc: "Il faut bien plus que le rude hiver canadien pour venir à bout d&#8217;un Mac Classic. Le Mac Classic est vraiment une machine increvable. John, l&#8217;animateur de la chaîne YouTube CelGenStudios, a eu l&#8217;idée de mettre à l&#8217;épreuve ce Mac qui avait la particularité d&#8217;être relativement abordable – Apple le vendait moins de 1&#160;",
-    auto: true
-  },
-  {
-    id: "tech-1798125549-78",
-    title: "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
-    url: "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
-    source: "Next.ink",
-    date: "2026-12-24",
-    cat: "Numérique & Société",
-    desc: "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse. Le test en question, de marque Clearblue, manque (étonnamment !) un peu de puissance pour faire tourner le jeu. C&#8217;est [&#8230;",
-    auto: true
-  },
-  {
-    id: "tech-1798212225-55",
-    title: "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
-    url: "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
-    source: "Next.ink",
-    date: "2026-12-23",
-    cat: "Numérique & Société",
-    desc: "La France n&#8217;est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C&#8217;est le cas également du Portugal qui, ce 22 décembre, a décidé d&#8217;activer sa cellule nationale de crise en matière de cybersécurité. L&#8217;utilisation de l&#8217;IA dans la vague d&#8217;attaques récentes est mise en cause par l",
-    auto: true
-  },
 ];
-window.AUTO_TECH_UPDATED = "2026-12-25T15:23:48";
+window.AUTO_TECH_UPDATED = "2026-12-26T14:37:03";
