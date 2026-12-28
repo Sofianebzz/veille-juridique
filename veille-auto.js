@@ -1,6 +1,16 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-27T14:59:00
+// Dernière collecte : 2026-12-28T18:23:53
 window.AUTO_VEILLE = [
+  {
+    id: "auto-1798482205-62",
+    title: "Données détenues par des tiers : la remise aux enquêteurs suppose un titre, que l'habilitation de l'enquêteur ne constitue pas",
+    url: "http://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/2027-nweb/donnees-detenues-par-des-tiers-la-remise-aux-enqueteurs-suppose-un-titre-que-l-habilitation-de-l-enqueteur-ne-constitue-pas-DNU100k0",
+    source: "Lextenso",
+    date: "2027-01-07",
+    cat: "Jurisprudence",
+    desc: "L&#039;habilitation des enqu&ecirc;teurs ne vaut pas titre d&#039;acc&egrave;s au fichier d&eacute;tenu par un tiers. La r&eacute;gularit&eacute; doit &ecirc;tre fond&eacute;e sur les articles 60-2 et77-1-2 du Code de proc&eacute;dure p&eacute;nale. La personne qui met en &oelig;uvre un syst&egrave;me de vid&eacute;oprotection ouvert au public est ",
+    auto: true
+  },
   {
     id: "auto-1797518829-68",
     title: "Blocage de DNS : la contestation des mesures de blocage ne fait pas obstacle à leur exécution sous astreinte",
@@ -791,15 +801,5 @@ window.AUTO_VEILLE = [
     desc: "Human Intervention Checklist Helper francesco Fri, 11/27/2026 - 14:40 30 OCT 2026 The EDPS has published the&nbsp; Human Intervention Checklist Helper , a tool that digitalises the checklist published the EDPS in May 2026. This is a fully local tool that lets you record and document how human intervention measures are implemented, or planned, for a",
     auto: true
   },
-  {
-    id: "auto-1795801541-0",
-    title: "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-    url: "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-    source: "CNIL",
-    date: "2026-11-27",
-    cat: "RGPD",
-    desc: "Avec la publication du guide «&amp;nbsp;IA en contexte de soins&amp;nbsp;: accompagner le bon usage&amp;nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes pratiques.",
-    auto: true
-  },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-27T14:59:00";
+window.AUTO_VEILLE_UPDATED = "2026-12-28T18:23:53";
