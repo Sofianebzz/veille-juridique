@@ -1,6 +1,496 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-28T18:23:57
+// Dernière collecte : 2026-12-29T16:08:05
 window.AUTO_TECH = [
+  {
+    id: "tech-1798560481-0",
+    title: "The Aeon Pro is an elite controller for the gamer who has everything else",
+    url: "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+    source: "The Verge",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-1",
+    title: "A new app tries to redefine your relationship with phone calls",
+    url: "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+    source: "The Verge",
+    date: "2026-12-29",
+    cat: "Startups & VC",
+    desc: "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-2",
+    title: "PlayStation has been training AI on your personal data for months",
+    url: "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    source: "The Verge",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#82",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-3",
+    title: "Claude’s office suite is a logical step toward workplace slopification",
+    url: "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    source: "The Verge",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-4",
+    title: "A guide to Congress’ big plans for Big Tech",
+    url: "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    source: "The Verge",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-5",
+    title: "Anthropic removes Claude feature that silently scanned your devices",
+    url: "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    source: "The Verge",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queri",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-6",
+    title: "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    url: "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    source: "TechCrunch",
+    date: "2026-12-29",
+    cat: "Hardware",
+    desc: "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-7",
+    title: "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    url: "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    source: "TechCrunch",
+    date: "2026-12-29",
+    cat: "Startups & VC",
+    desc: "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-8",
+    title: "AI will get cheaper to use, and pricier to build, in 2027",
+    url: "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    source: "TechCrunch",
+    date: "2026-12-29",
+    cat: "Hardware",
+    desc: "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-9",
+    title: "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    url: "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    source: "TechCrunch",
+    date: "2026-12-29",
+    cat: "Startups & VC",
+    desc: "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-22",
+    title: "How will we know when we’ve found life beyond Earth?",
+    url: "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    source: "MIT Tech Review",
+    date: "2026-12-29",
+    cat: "Hardware",
+    desc: "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-23",
+    title: "Four predictions for cybersecurity in 2027",
+    url: "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    source: "MIT Tech Review",
+    date: "2026-12-29",
+    cat: "Sécurité",
+    desc: "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JP",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-28",
+    title: "Électrique et hybride, le futur Citroën Berlingo deviendra un monospace pour remplacer l’illustre Picasso",
+    url: "https://www.01net.com/actualites/electrique-hybride-futur-citroen-berlingo-deviendra-monospace-remplacer-picasso.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Hardware",
+    desc: "Citroën anticipe le retour du monospace. Puisque l’appellation Picasso a été abandonnée pour des questions de coût, c’est le Berlingo qui reprendra le flambeau. L’utilitaire deviendra ainsi plus chic, même s’il conservera aussi ses fondamentaux.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-29",
+    title: "130 Go envolés : vos AirPods Pro 3 pourraient dévorer le stockage de votre iPhone sans que vous le sachiez",
+    url: "https://www.01net.com/actualites/vos-airpods-pro-3-pourraient-devorer-le-stockage-de-votre-iphone-sans-que-vous-le-sachiez.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Un bug lié au firmware des AirPods Pro 3 pourrait entraîner une accumulation de fichiers inutiles sur certains iPhone. Dans les cas les plus importants, plusieurs dizaines de gigaoctets de stockage seraient ainsi monopolisés à l'insu des utilisateurs.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-30",
+    title: "Conduite assistée gratuite à vie chez BYD : un sacré coup de pression sur Tesla",
+    url: "https://www.01net.com/actualites/conduite-assistee-gratuite-a-vie-byd-sacre-coup-pression-tesla.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Big Tech",
+    desc: "BYD prend tout le monde de court en déployant son système de conduite autonome sur ses modèles les moins chers. À la surprise générale, le logiciel ne demande aucun supplément en étant gratuit à vie. De quoi donner des sueurs froides au FSD de Tesla.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-31",
+    title: "Un site de réservation d’hôtel victime d’une cyberattaque : les clients déjà ciblés par des arnaques",
+    url: "https://www.01net.com/actualites/un-site-de-reservation-dhotel-victime-dune-cyberattaque-les-clients-deja-cibles-par-des-arnaques.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Sécurité",
+    desc: "La plateforme française Dayuse a été victime d’une cyberattaque ayant entraîné le vol des données personnelles de certains clients. Des campagnes de phishing ont déjà commencé. L'entreprise appelle ses clients à la plus grande prudence.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-32",
+    title: "1 600 km à 0 °C avec 1 h de charge : la BMW i3 bouscule le match face au thermique",
+    url: "https://www.01net.com/actualites/1-600-km-0-c-avec-1-h-charge-bmw-i3-bouscule-match-face-thermique.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "On pense souvent qu’un long trajet en voiture électrique en hiver sera une pure galère. En choisissant le bon modèle, l’affirmation ne tient plus vraiment. C’est ce qu’a prouvé BMW avec la dernière i3 lancée dans un road-trip hivernal à travers la Roumanie.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-33",
+    title: "Plus de 21 000 failles corrigées en deux mois : le scanner cybersécurité d’Anthropic fait ses preuves",
+    url: "https://www.01net.com/actualites/plus-de-21-000-failles-corrigees-en-deux-mois-le-scanner-cybersecurite-danthropic-fait-ses-preuves.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Il y a deux mois, Anthropic lançait son OSS Scanner, un outil gratuit pour repérer des vulnérabilités dans les projets open source. Un outil qui fait ses preuves : 21 000 failles de sécurité identifiées, et autant de failles déjà corrigées.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-34",
+    title: "Longs trajets en électrique : une loi va forcer les bornes rapides à accepter la carte bancaire",
+    url: "https://www.01net.com/actualites/longs-trajets-en-electrique-une-loi-va-forcer-les-bornes-rapides-a-accepter-la-carte-bancaire.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Plus besoin de télécharger une application sur une aire d'autoroute : dès le 1er janvier, les bornes rapides des grands axes devront prendre votre carte bancaire. Ce confort se paie cher, et la règle épargne la plupart des bornes.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-35",
+    title: "Meilleur PC portable pour travailler en 2026 : lequel choisir selon votre usage",
+    url: "https://www.01net.com/actualites/meilleur-pc-portable-pour-travailler-2026-lequel-choisir-selon-votre-usage.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Nomade, créatif ou bureautique : quel PC portable choisir pour travailler en 2026 ? Critères, specs et comparatif de la gamme Samsung Galaxy Book6.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-36",
+    title: "Gmail ne relèvera plus vos mails Orange, Free et SFR",
+    url: "https://www.01net.com/actualites/gmail-ne-relevera-plus-vos-mails-orange-free-et-sfr.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Vous consultez votre boîte Orange, Free ou SFR depuis Gmail, sur ordinateur ? Les nouveaux messages pourraient ne plus y arriver en janvier 2027. Un réglage permet de l'éviter, mais pas pour tout le monde.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-37",
+    title: "Les tops de la tech en 2026",
+    url: "https://www.01net.com/actualites/les-tops-de-la-tech-en-2026.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Des vélos électriques enfin accessibles, un Mac moins cher qu'un iPhone, un retour vers la Lune et un GTA VI qui pulvérise tous les records : 2026 n'a pas apporté que des mauvaises nouvelles dans le petit monde de la technologie. Alors que l'année touche à sa fin, la rédaction de 01net revient sur les plus belles réussites de ces 12 derniers mois.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-38",
+    title: "Google lance Antigravity sur Android et iOS, mais l’application n’est pas disponible partout",
+    url: "https://www.01net.com/actualites/google-lance-antigravity-sur-android-et-ios-mais-lapplication-nest-pas-disponible-partout.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Big Tech",
+    desc: "Google lance Antigravity sur Android et iOS, une application permettant de piloter ses agents d'intelligence artificielle depuis un smartphone. Si elle promet davantage de flexibilité aux développeurs, les utilisateurs français ne pourront toutefois pas en profiter pour le moment.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-39",
+    title: "Batteries : Pékin coupe une aide fiscale le 1er janvier, les prix pourraient grimper en Europe",
+    url: "https://www.01net.com/actualites/batteries-pekin-coupe-une-aide-fiscale-le-1er-janvier-les-prix-pourraient-grimper-en-europe.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "En 2026, les batteries ont augmenté presque partout dans le monde, sauf en Europe. L'exception pourrait ne pas durer : à Pékin, un coup de pouce fiscal vit ses derniers jours.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-40",
+    title: "Il économise 50 000 € d’essence en roulant plus d’un million de kilomètres avec sa vieille Dacia",
+    url: "https://www.01net.com/actualites/economise-50-000-euros-essence-en-roulant-plus-un-million-kilometres-avec-vieille-dacia.html",
+    source: "01net",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Un automobiliste bulgare estime avoir économisé près de 50 000 € d’essence avec sa voiture. Et il ne s’agit pas d’une électrique rutilante, mais d’une vénérable Dacia carburant au GPL. Ce cas montre que garder longuement son auto peut aussi avoir du bon.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-56",
+    title: "Mauvaise nouvelle pour les abonnés Canal+ : leurs données ont pu fuiter, voici ce que l’on sait",
+    url: "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Canal+ alerte ses abonnés après un incident de sécurité chez Isoskèle, une filiale de La Poste chargée de mettre à jour leurs coordonnées. Noms, adresses et numéros de téléphone ont pu être consultés.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-57",
+    title: "PlayStation s'autorise à entraîner des IA avec vos données : comment vous y opposer",
+    url: "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Hardware",
+    desc: "Sony a attendu la période de Noël pour prévenir les joueurs que sa charte de confidentialité avait changé. Elle l'autorise désormais à utiliser leurs données personnelles pour entraîner des modèles d'intelligence artificielle. Aucun réglage ne permet de refuser, mais le RGPD offre un recours aux joueurs européens.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-58",
+    title: "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+    url: "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Un attaquant est entré dans un environnement de test de Google en exploitant une faille liée à l'identifiant d'un employé. L'entreprise assure que les données de ses clients n'ont pas été touchées, mais reste vague sur ce qui a été copié.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-59",
+    title: "L’ID. Up aperçue sans camouflage : voici à quoi ressemble la prochaine citadine à 20 000 euros de Volkswagen",
+    url: "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Une petite Volkswagen électrique noire, sans camouflage, a été filmée sur une autoroute allemande par un compte TikTok inconnu jusqu'ici. Il s'agirait d'un prototype de l'ID.&nbsp;Up, la citadine à environ 20&nbsp;000&nbsp;euros que la marque promet pour 2027.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-60",
+    title: "Pour le futur de Star Wars, Dave Filoni recycle la recette de la trilogie originale avec le duel Empire contre rebelles",
+    url: "https://www.numerama.com/pop-culture/2409681-pour-le-futur-de-star-wars-dave-filoni-recycle-la-recette-de-la-trilogie-originale-avec-le-duel-empire-contre-rebelles.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Dans une interview accordée au magazine SFX, relayée ce lundi 28 décembre par GamesRadar, Dave Filoni, président de Lucasfilm, explique vouloir faire de la guerre entre Thrawn et la Nouvelle République, au cœur de la saison 2 d'Ahsoka, le décor d'autres récits Star Wars.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-61",
+    title: "Une semaine de panne informatique pour les plus grands journaux scientifiques au monde, et toujours aucune nouvelle",
+    url: "https://www.numerama.com/tech/2409401-une-semaine-de-panne-informatique-pour-les-plus-grands-journaux-scientifiques-au-monde-et-toujours-aucune-nouvelle.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Depuis le 24 décembre, les sites liés à l’éditeur Springer Nature sont inaccessibles. Une panne liée à un « incident de cybersécurité », dont l’éditeur n’a pas détaillé la nature, et qui inquiète le milieu de la recherche.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-62",
+    title: "La Up revient chez Volkswagen : « Nous poursuivons cette histoire à succès »",
+    url: "https://www.numerama.com/vroom/2409391-la-up-revient-chez-volkswagen-nous-poursuivons-cette-histoire-a-succes.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "On s’en doutait&nbsp;: le concept ID. EVERY1 ne rejoindra pas la gamme en tant qu’ID.1. La future citadine électrique à 20 000 € attendue en 2027 s’appellera finalement ID. Up.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-63",
+    title: "Starlink en Ukraine : menacé par le Congrès, SpaceX avoue avoir appliqué un « code de la route » aux drones ukrainiens",
+    url: "https://www.numerama.com/tech/2409371-starlink-en-ukraine-menace-par-le-congres-spacex-avoue-avoir-applique-un-code-de-la-route-aux-drones-ukrainiens.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Hardware",
+    desc: "SpaceX reconnaît avoir bridé à la mi-octobre 2026 les terminaux Starlink de l'armée ukrainienne, qui perdaient la connexion au-delà de 129&nbsp;km/h. L'entreprise s'appuie sur un contrat de l'US Air Force qui excluait tout usage sur des drones.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-64",
+    title: "Finalement, un répit pour les PV : le site des amendes est toujours fermé après un piratage, mais les retardataires auront droit à un délai « de tolérance »",
+    url: "https://www.numerama.com/cyberguerre/2409399-finalement-un-repit-pour-les-pv-le-site-des-amendes-est-toujours-ferme-apres-un-piratage-mais-les-retardataires-auront-droit-a-un-delai-de-tolerance.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Les automobilistes qui n'ont pas pu payer leur contravention à temps ne devraient pas être sanctionnés. L'administration n'a toutefois pas précisé combien de jours elle leur accordait.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-65",
+    title: "Vous n’avez plus de stockage sur votre iPhone ? Un bug des AirPods Pro est peut-être responsable",
+    url: "https://www.numerama.com/tech/2409385-vous-navez-plus-de-stockage-sur-votre-iphone-un-bug-des-airpods-pro-est-peut-etre-responsable.html",
+    source: "Numerama",
+    date: "2026-12-29",
+    cat: "Big Tech",
+    desc: "Une erreur dans le catalogue de mises à jour d'Apple pousse certains iPhone à accumuler des copies du logiciel interne des AirPods Pro 3, alors que les écouteurs sont déjà à jour. Un développeur a vu les «&nbsp;Données système » de son téléphone dépasser 130 Go en quatre semaines.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-66",
+    title: "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+    url: "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l&#8217;entreprise, « l&#8217;attaquant a exploité une faille liée aux identifiants d&#8217;un employé pour se procurer des copies du code de deux modèles d&#8217;IA largement diffusé",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-67",
+    title: "Attaque de Cuba par les États-Unis : des soupçons de paris d’initiés sur Polymarket",
+    url: "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Sur Polymarket, des utilisateurs ont créé des comptes et parié sur « une frappe américaine contre Cuba d&#8217;ici le 31 décembre », empochant ainsi des gains de plusieurs dizaines de milliers de dollars, mais soulevant aussi des suspicions de probables délits d&#8217;initiés. La plateforme de paris en ligne Polymarket (bloquée en France par les FA",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-68",
+    title: "☕️ Gmail fait une croix sur Gmailify et la récupération des courriels par POP",
+    url: "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "La résolution de Gmail pour la nouvelle année : une cure de minceur. Deux fonctions vont en effet disparaitre en janvier, qui permettaient aux utilisateurs d&#8217;organiser et de recevoir les messages provenant d&#8217;autres fournisseurs. La première est Gmailify, qui devait déjà faire ses valises en 2026. Elle offre aux adresses de messagerie ti",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-69",
+    title: "En santé, la propension des LLM à approuver les positions de l’utilisateur est dangereuse",
+    url: "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Lorsqu&#8217;un LLM est utilisé dans une conversation sur la santé face à un utilisateur récalcitrant aux conseils de santé, les réponses qu&#8217;il génère tendent à approuver, petit à petit, les positions de l&#8217;utilisateur et ainsi le conforter dans une situation dangereuse pour sa santé. Une bonne partie des utilisateurs de chatbots IA les ",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-70",
+    title: "Citrix alerte sur un piratage de son service de gestion des terminaux",
+    url: "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "Sécurité",
+    desc: "Citrix informe avoir été victime d&#8217;un piratage le 24 décembre dernier. L&#8217;attaquant a réussi à accéder à des données client issues de Citrix Endpoint Management (CEM), son service de gestion des terminaux. L&#8217;entreprise indique avoir comblé la faille exploitée pour l&#8217;intrusion, mais appelle ses clients à renouveler l&#8217;ens",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-71",
+    title: "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
+    url: "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "IA & Modèles",
+    desc: "Les clients OpenAI qui disposent d&#8217;un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d&#8217;application iPhone ou iPad, et d&#8217;en tester ou d&#8217;en modifier directement l&#8217;aperçu. L&#8217;environnement de développement d&#8217;Apple reste cependant requis pour compiler une véritable ap",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-72",
+    title: "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
+    url: "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "Numérique & Société",
+    desc: "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entraîner des modèles d&#8217;IA. Les joueurs PlayStation un peu curieux ont pu se plonger dans la charte de confidentialité de la plateforme, qui vient de les prévenir par courriel des changemen",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-73",
+    title: "Liaison, espionnage et puces NVIDIA : la justice singapourienne poursuit Megaspeed",
+    url: "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/",
+    source: "Next.ink",
+    date: "2026-12-29",
+    cat: "Big Tech",
+    desc: "À Singapour, la justice poursuit Megaspeed pour son rôle présumé dans la revente frauduleuse de 576 serveurs NVIDIA. L’entreprise était autrefois dirigée par Alice Huang, dont la liaison avec Jensen Huang lui a provoqué bien des problèmes. Megaspeed, l&#8217;entreprise au cœur du scandale Jensen Huang, fait l&#8217;objet de poursuites diligentées p",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-10",
+    title: "AI’s gift to workers in 2027 could be more security holes to patch",
+    url: "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    source: "TechCrunch",
+    date: "2026-12-28",
+    cat: "Sécurité",
+    desc: "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-11",
+    title: "Can a word-guessing game keep AI under control?",
+    url: "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    source: "TechCrunch",
+    date: "2026-12-28",
+    cat: "IA & Modèles",
+    desc: "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-12",
+    title: "Megaspeed now faces criminal charges in Singapore",
+    url: "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    source: "TechCrunch",
+    date: "2026-12-28",
+    cat: "Hardware",
+    desc: "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-13",
+    title: "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    url: "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    source: "TechCrunch",
+    date: "2026-12-28",
+    cat: "IA & Modèles",
+    desc: "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-14",
+    title: "How Hinge is courting an AI-wary Gen Z",
+    url: "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+    source: "TechCrunch",
+    date: "2026-12-28",
+    cat: "Numérique & Société",
+    desc: "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+    auto: true
+  },
+  {
+    id: "tech-1798560481-74",
+    title: "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+    url: "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+    source: "Next.ink",
+    date: "2026-12-28",
+    cat: "Numérique & Société",
+    desc: "Arrêtez nous si vous avez déjà lu ou entendu ça quelque part : le ministère de l&#8217;Économie a de nouveau été la cible d&#8217;une intrusion qui a débouché sur un vol de données, rapporte l&#8217;AFP (via Le Monde). Bercy a révélé ce lundi 28 décembre qu&#8217;une attaque avait été perpétrée dans la nuit du 23 [&#8230;]",
+    auto: true
+  },
   {
     id: "tech-1798482233-0",
     title: "The Apple Watch Series 12 is back to its best price ahead of the new year",
@@ -311,495 +801,5 @@ window.AUTO_TECH = [
     desc: "Avec l'arrivée de la série Harry Potter sur HBO Max, diffusée depuis le 25 décembre, les aventures du célèbre petit sorcier risquent bien de retrouver une place de choix dans nos lectures de 2027. L'occasion idéale de (re)découvrir les romans, que ce soit pour vous ou pour faire découvrir Poudlard à vos enfants.",
     auto: true
   },
-  {
-    id: "tech-1798482233-65",
-    title: "La petite fusée Vega C a profité du couac d’Ariane 6 pour la doubler sur le pas de tir de Kourou",
-    url: "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Une fusée Vega C a placé en orbite six satellites radar italiens Nimbus SAR ce lundi 28 décembre 2026, depuis Kourou, avec cinq jours de retard. Elle a dû attendre à cause d'Ariane 6, qui reste bloquée au sol jusqu'en janvier.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-66",
-    title: "Déniché sur un vieux CD lié à IBM : un anonyme a publié le code source de Windows 3.1, 34 ans après sa sortie",
-    url: "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Big Tech",
-    desc: "Le code source de Windows 3.1 a été publié le jour de Noël sur Internet Archive, sans autorisation connue de Microsoft. Il provient d'un CD lié à un système d'exploitation d'IBM, et des passionnés ont déjà réussi à le faire fonctionner.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-67",
-    title: "La Google Pixel Watch 5, l’une des meilleures montres connectées de 2026, est 160 € moins chère sur Amazon",
-    url: "https://www.numerama.com/tech/2408963-la-google-pixel-watch-5-lune-des-meilleures-montres-connectees-de-2026-est-160-e-moins-chere-sur-amazon.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Big Tech",
-    desc: "[Deal du jour] Présentée par Google en août 2026, la Pixel Watch 5 connaît déjà une sérieuse baisse de prix. Amazon affiche la version 41 mm à 259,84 € au lieu de 419 €.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-68",
-    title: "BYD offre la conduite assistée en ville gratuite à vie sur 3 millions de voitures",
-    url: "https://www.numerama.com/vroom/2408901-byd-offre-la-conduite-assistee-en-ville-gratuite-a-vie-sur-3-millions-de-voitures.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Big Tech",
-    desc: "Depuis le 27 décembre 2026, BYD déploie par mise à jour à distance une aide à la conduite en ville sur environ 3 millions de voitures en Chine, avec la promesse qu'elle restera gratuite à vie. Chez Tesla, le FSD ne se vend plus qu'en abonnement.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-69",
-    title: "Le Problème à trois corps saison 2 : tout savoir sur la suite de la série Netflix",
-    url: "https://www.numerama.com/pop-culture/1658194-le-probleme-a-3-corps-saison-2-tout-ce-que-lon-sait-sur-la-suite-de-la-serie-netflix.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "La série de science-fiction de Netflix revient le jeudi 14 janvier 2027 avec une saison 2 de six épisodes. Sortie, histoire, casting, bande-annonce... Voici tout ce que vous devez savoir sur la suite du Problème à trois corps, adaptée de la saga de Liu Cixin.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-70",
-    title: "Bien avant GTA 6, Rockstar préparait un autre jeu à Miami… mais le projet a été annulé",
-    url: "https://www.numerama.com/pop-culture/2408891-bien-avant-gta-6-rockstar-preparait-un-autre-jeu-a-miami-mais-le-projet-a-ete-annule.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Avant de faire de Vice City l'immense terrain de jeu de GTA 6, Rockstar avait déjà envisagé Miami comme insipration pour un épisode de la licence. À la fin des années 1990, le studio travaillait sur un opus intermédiaire de GTA qui devait se dérouler dans la ville de Floride.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-71",
-    title: "« Je ne vous pensais pas si occupés » : OpenAI remet encore les compteurs de Codex à zéro, et ses serveurs commencent à le sentir",
-    url: "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "IA & Modèles",
-    desc: "OpenAI a rechargé les quotas d'utilisation de Codex pour la troisième fois en trois jours. Un cadeau de Noël apprécié des développeurs, mais dont la date de fin n'a pas été donnée.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-72",
-    title: "« Tout se passe comme je l’avais prévu » : le patron de la NASA trolle les internautes sur le retour du mythique avion SR-71 Blackbird",
-    url: "https://www.numerama.com/sciences/2408755-tout-se-passe-comme-je-lavais-prevu-le-patron-de-la-nasa-trolle-les-internautes-sur-le-retour-du-mythique-avion-sr-71-blackbird.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "La NASA fait le tour des musées américains pour identifier et évaluer des pièces de SR-71 Blackbird, et le 25 décembre 2026, son administrateur Jared Isaacman a commenté la nouvelle avec une réplique de l'empereur Palpatine. Fin octobre, il affirmait encore que l'agence se contentait de nettoyer son exemplaire.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-73",
-    title: "Faut-il interdire les lunettes connectées en France ? Attention à ne pas se tromper de cible",
-    url: "https://www.numerama.com/tech/2408709-faut-il-interdire-les-lunettes-connectees-en-france-attention-a-ne-pas-se-tromper-de-cible.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Aux Pays-Bas, les lunettes connectées Meta Ray-Ban sont désormais interdites à la vente, la justice redoutant des «&nbsp;intrusions illicites, systématiques et à grande échelle dans la vie privée ». Une première en Europe qui donne déjà des envies un peu partout sur le continent. Sur les réseaux sociaux, de nombreuses personnes appellent à bannir l",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-74",
-    title: "L’Argentine songe à interdire les véhicules hybrides et électriques « made in China », mais BYD s’en sort mieux que Ford et Tesla",
-    url: "https://www.numerama.com/vroom/2408793-largentine-songe-a-interdire-les-vehicules-hybrides-et-electriques-made-in-china-mais-byd-sen-sort-mieux-que-ford-et-tesla.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Un député argentin propose de bannir pendant dix ans les voitures électriques et hybrides fabriquées en Chine. Un texte inspiré des mesures américaines, mais qui pourrait surtout piéger Ford, General Motors, Tesla et certains constructeurs européens.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-75",
-    title: "Oubliez la trêve des fêtes de fin d’année : les astronautes enchaînent trois sorties spatiales pour une pompe de 2006 sur l’ISS",
-    url: "https://www.numerama.com/sciences/2408731-pas-de-repit-pour-les-fetes-une-troisieme-sortie-programmee-pour-reparer-la-pompe-de-la-station-spatiale.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Deux sorties extravéhiculaires ont déjà eu lieu pour réparer la pompe en panne à l'extérieur de la Station spatiale internationale (ISS). Une troisième et dernière doit avoir lieu dans le courant de la semaine pour que la situation revienne enfin à la normale.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-76",
-    title: "Cinquante jours plus tard : Mistral AI prévient des utilisateurs de son assistant IA Vibe qu’un intrus a pu accéder à leurs fichiers, sans savoir dire lesquels ont été copiés",
-    url: "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "IA & Modèles",
-    desc: "Mistral AI a informé par mail certains de ses clients d'une intrusion dans Vibe, son assistant IA. Du code, des documents et des identifiants ont pu être consultés début novembre.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-77",
-    title: "La dernière saison d’Emily in Paris est moquée à cause d’une scène ridicule",
-    url: "https://www.numerama.com/pop-culture/2408675-la-derniere-saison-demily-in-paris-est-moquee-a-cause-dune-scene-ridicule.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Une séquence de la dernière saison de la série Emily in Paris, diffusée sur Netflix, fait jaser. Les internautes ont cru y voir l'actrice principale remplacée par une poupée en plein dérapage d'une voiture. Lily Collins a démenti : il s'agissait de sa doublure cascade.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-78",
-    title: "Amazon fait baisser le prix de l’Instax Mini 13 à moins de 70 € juste avant les photos du réveillon",
-    url: "https://www.numerama.com/tech/2408691-amazon-fait-baisser-le-prix-de-linstax-mini-13-a-moins-de-70-e-juste-avant-les-photos-du-reveillon.html",
-    source: "Numerama",
-    date: "2026-12-28",
-    cat: "Big Tech",
-    desc: "[Deal du jour] Le réveillon du Nouvel An approche, et avec lui les photos de groupe. Amazon fait passer l'Instax Mini 13 de Fujifilm à 69,99 € au lieu de 81,49 €.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-79",
-    title: "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
-    url: "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "IA & Modèles",
-    desc: "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu&#8216;Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests, l&#8217;entreprise a supprimé le module de sa dernière version. Anthropic a bien mi",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-80",
-    title: "☕️ Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
-    url: "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Big Tech",
-    desc: "«&#160;Bliss » est une des images les plus iconiques du petit monde PC : le fond d&#8217;écran de Windows XP a effectivement accompagné des millions d&#8217;utilisateurs pendant des années. Est-ce qu&#8217;il fallait pour autant une version modernisée ? Chacun jugera de la qualité de la composition réalisée par Microsoft pour remercier les utilisat",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-81",
-    title: "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
-    url: "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Big Tech",
-    desc: "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges internes rendus publics à la faveur d’une procédure judiciaire montrent aussi que le groupe n’avait guère intérêt à leur envoyer des lecteurs. C&#8217;est le secret le moins bien gardé [&#82",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-82",
-    title: "Des fabricants de consoles rétro épinglés pour leur recours à des puces mémoire Flash usagées",
-    url: "https://next.ink/275753/des-fabricants-de-consoles-retro-epingles-pour-leur-recours-a-des-puces-memoire-flash-usagees/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Hardware",
-    desc: "Des acquéreurs de consoles rétro portables commercialisées par les marques Anbernic et Mangmi ont découvert que leurs appareils, pourtant récents, embarquaient des puces mémoire vieilles de plusieurs années, et parfois associées à des taux d&#8217;usure importants. Des symptômes qui laissent supposer le recours, par les fabricants, à des puces d&#8",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-83",
-    title: "L’éditeur scientifique Springer Nature inaccessible depuis 4 jours après un incident cyber",
-    url: "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Numérique & Société",
-    desc: "Springer Nature, l&#8217;un des plus gros éditeurs scientifiques, a été touché par un « incident de cybersécurité ». Depuis le 24 décembre dernier, aucun article publié chez cet éditeur n&#8217;est accessible en ligne. Les outils d&#8217;édition, de relecture par les pairs et de publication de l&#8217;éditeur, utilisés par les chercheurs, ne sont p",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-84",
-    title: "Amendes.gouv.fr toujours suspendu, quatre jours après une suspicion d’attaque",
-    url: "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Cloud & Infra",
-    desc: "Le site amendes.gouv.fr, dédié au télépaiement des contraventions, répond toujours aux abonnés absents lundi 28 décembre, quatre jours après une suspicion d&#8217;attaque survenue sur les infrastructures du prestataire en charge de son exploitation. Si les radars du Père Noël ont eu la délicatesse de vous sanctionner pour un excès de vitesse, vous ",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-85",
-    title: "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
-    url: "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "IA & Modèles",
-    desc: "L&#8217;entreprise d&#8217;Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l&#8217;a signalé l&#8217;un des sites automatisés de relevés de fuites de données. Elle y indique qu&#8217; « un incident [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-86",
-    title: "Starshield : SpaceX reconnaît avoir imposé des restrictions à l’armée ukrainienne",
-    url: "https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Hardware",
-    desc: "Les drones ukrainiens allaient trop vite au goût de SpaceX. L&#8217;entreprise reconnaît avoir imposé une limite de vitesse à Starlink en Ukraine, au motif que le contrat souscrit par l&#8217;armée américaine pour le compte de Kiev excluait les usages aériens. SpaceX admet avoir restreint l&#8217;accès des forces militaires ukrainiennes à son résea",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-87",
-    title: "MATCH Act : Donald Trump dit non à une loi qu’il va laisser passer",
-    url: "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
-    source: "Next.ink",
-    date: "2026-12-28",
-    cat: "Hardware",
-    desc: "Donald Trump ne signera finalement pas la loi durcissant les restrictions à l’exportation vers la Chine des équipements de fabrication de puces. Mais le président américain ne s’opposera pas non plus à son entrée en vigueur, au grand dam des industriels européens. Donald Trump souvent varie, mais en ce qui concerne la loi S. 6088 adoptée [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-11",
-    title: "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    url: "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    source: "TechCrunch",
-    date: "2026-12-27",
-    cat: "Hardware",
-    desc: "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-12",
-    title: "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    url: "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    source: "TechCrunch",
-    date: "2026-12-27",
-    cat: "IA & Modèles",
-    desc: "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-13",
-    title: "Vodafone says cyberattack affected ‘limited information about some customers’",
-    url: "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-    source: "TechCrunch",
-    date: "2026-12-27",
-    cat: "Sécurité",
-    desc: "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-14",
-    title: "Asia-Pacific ends 2026 on high cyber alert",
-    url: "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    source: "TechCrunch",
-    date: "2026-12-27",
-    cat: "Sécurité",
-    desc: "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-15",
-    title: "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-    url: "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-    source: "TechCrunch",
-    date: "2026-12-27",
-    cat: "Startups & VC",
-    desc: "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    auto: true
-  },
-  {
-    id: "tech-1798482233-16",
-    title: "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-    url: "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-    source: "TechCrunch",
-    date: "2026-12-27",
-    cat: "Startups & VC",
-    desc: "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-0",
-    title: "How China’s EVs became an existential threat to the US",
-    url: "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-    source: "The Verge",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in [&#8230;]",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-25",
-    title: "Inachevée et vite à plat, cette Xbox portable faite maison lance déjà GTA 6",
-    url: "https://www.01net.com/actualites/inachevee-et-vite-a-plat-cette-xbox-portable-faite-maison-lance-deja-gta-6.html",
-    source: "01net",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "Il aura fallu sept mois de travail pour faire tenir une Xbox de salon dans une (grande) poche de manteau. Sa batterie ne tiendrait qu'une heure environ sur GTA 6 et ses boutons font encore de la figuration.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-26",
-    title: "Test du MSI EdgeMesa N AI+ : fuyez Claude et ChatGPT, avoir son IA locale est la seule solution sûre",
-    url: "https://www.01net.com/tests/test-msi-edgemesa-n-ai-plus-avis-spark.html",
-    source: "01net",
-    date: "2026-12-27",
-    cat: "IA & Modèles",
-    desc: "Notre test du MSI EdgeMesa N AI+, propulsé par le RTX Spark et dédié à l'intelligence artificielle, nous a montré à quel point les services IA en ligne comme Claude, ChatGPT ou Gemini sont un aspirateur à données à fuir comme la peste.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-27",
-    title: "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
-    url: "https://www.01net.com/actualites/cyberattaques-les-7-tendances-qui-risquent-de-faire-de-2027-un-cauchemar.html",
-    source: "01net",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "L'année à venir s'annonce pleine de défis pour le monde de la cybersécurité. Les experts interrogés par 01net dessinent une année 2027 sous tension, qui sera marquée par l'IA, les arnaques personnalisées et des attaques à répétition sur nos smartphones.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-28",
-    title: "Les voitures électriques ont la côte sur le marché de l’occasion : les prix de ce véhicule s’envolent",
-    url: "https://www.01net.com/actualites/les-voitures-electriques-ont-la-cote-sur-le-marche-de-loccasion-les-prix-de-ce-vehicule-senvolent.html",
-    source: "01net",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "Alors que les voitures électriques gagnent du terrain sur le marché du neuf, elles connaissent aussi un regain d'intérêt sur le marché de l'occasion. Les ventes progressent fortement et certains modèles, comme la Renault Zoé, voient même leur prix repartir à la hausse.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-29",
-    title: "LG dévoile webOS Home, la toute nouvelle interface de ses télévisions",
-    url: "https://www.01net.com/actualites/lg-devoile-webos-home-la-toute-nouvelle-interface-de-ses-televisions.html",
-    source: "01net",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "LG dévoile webOS Home, une nouvelle interface qui équipera ses téléviseurs de 2027 et qui mise sur la centralisation des contenus, la personnalisation et la découverte. Autant de nouveautés qui devraient toutefois s'accompagner de davantage de publicités.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-30",
-    title: "Fiat Grande Panda électrique : une autonomie de 400 km grâce à une nouvelle batterie",
-    url: "https://www.01net.com/actualites/fiat-grande-panda-electrique-une-autonomie-de-400-km-grace-a-une-nouvelle-batterie.html",
-    source: "01net",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "Fiat fait évoluer sa Grande Panda électrique avec une nouvelle batterie de 54 kWh. Son autonomie grimpe à 397 km en cycle WLTP, tandis que son prix reste sous la barre des 25 000 euros.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-48",
-    title: "L’essai du Jaecoo 5 et du Tesla FSD sous le sapin pour plusieurs pays : le récap Vroom de la semaine",
-    url: "https://www.numerama.com/vroom/2407855-lessai-du-jaecoo-5-et-du-tesla-fsd-sous-le-sapin-pour-plusieurs-pays-le-recap-vroom-de-la-semaine.html",
-    source: "Numerama",
-    date: "2026-12-27",
-    cat: "Big Tech",
-    desc: "À la une sur Vroom cette semaine : Robin partage son avis sur le Jaecoo 5 électrique, un étrange miracle de Noël de Tesla en Suisse et en Allemagne.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-49",
-    title: "J’ai testé la chaise ergonomique Sihoo Doro C300 Pro V2 : mon dos dit oui, mes coudes hésitent encore",
-    url: "https://www.numerama.com/tech/2406311-jai-teste-la-chaise-ergonomique-sihoo-doro-c300-pro-v2-mon-dos-dit-oui-mes-coudes-hesitent-encore.html",
-    source: "Numerama",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "Que vaut la Sihoo Doro C300 Pro V2 quand on y passe ses journées de travail ? J'ai pu tester ce fauteuil ergonomique bardé de réglages pendant deux semaines, voici mon avis.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-50",
-    title: "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
-    url: "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
-    source: "Numerama",
-    date: "2026-12-27",
-    cat: "IA & Modèles",
-    desc: "Trois actualités à retenir cette semaine dans le cyberespace, une fronde d'utilisateurs et de concurrents contre la décision d'Anthropic de brider son prochain Claude Opus pour le pré-entraînement d'IA, un dépôt de 222 notes de cryptographie signées Claude que les experts peinent à trier, et des agents d'OpenAI qui ont délaissé leur mission pour co",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-51",
-    title: "On accepte de dépenser sans compter pour une vieille thermique, mais pas pour une électrique",
-    url: "https://www.numerama.com/vroom/2407917-on-accepte-de-depenser-sans-compter-pour-une-vieille-thermique-mais-pas-pour-une-electrique.html",
-    source: "Numerama",
-    date: "2026-12-27",
-    cat: "Numérique & Société",
-    desc: "Une vieille thermique du siècle dernier à 15 000 € ? C'est la passion. Une électrique neuve au même prix ? C'est encore trop cher. Cherchez l'erreur. Voilà un édito de la newsletter Watt Else du 24 décembre 2026 qui risque de faire grincer les dents des amateurs de vieilles bagnoles.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-1",
-    title: "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    url: "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    source: "TechCrunch",
-    date: "2026-12-26",
-    cat: "Startups & VC",
-    desc: "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-2",
-    title: "It’s a tough time for influencers",
-    url: "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-    source: "TechCrunch",
-    date: "2026-12-26",
-    cat: "Numérique & Société",
-    desc: "There’s been a sharp downturn in the financial prospects for most influencers.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-3",
-    title: "Study finds AI chatbots abandon safe medical advice when users push back",
-    url: "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    source: "TechCrunch",
-    date: "2026-12-26",
-    cat: "Numérique & Société",
-    desc: "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-4",
-    title: "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-    url: "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-    source: "TechCrunch",
-    date: "2026-12-26",
-    cat: "Startups & VC",
-    desc: "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-5",
-    title: "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-    url: "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-    source: "TechCrunch",
-    date: "2026-12-26",
-    cat: "Startups & VC",
-    desc: "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-31",
-    title: "Révélation choc chez OpenAI : un salarié a encouragé le mariage de deux IA, il a même promis d’y aller !",
-    url: "https://www.01net.com/actualites/revelation-choc-chez-openai-un-salarie-a-encourage-le-mariage-de-deux-ia-il-a-meme-promis-dy-aller.html",
-    source: "01net",
-    date: "2026-12-26",
-    cat: "IA & Modèles",
-    desc: "Il a autant fait parler de lui qu'un mariage people, et voici : l'union entre deux IA d'OpenAI avait un soutien humain. Un salarié de l'entreprise leur a écrit toute la journée, a promis de venir, et raconte même avoir bu un verre à la noce.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-32",
-    title: "Le pape remet l’IA au menu de Noël, sept mois jour pour jour après lui avoir consacré une encyclique",
-    url: "https://www.01net.com/actualites/le-pape-remet-lia-au-menu-de-noel-sept-mois-jour-pour-jour-apres-lui-avoir-consacre-une-encyclique.html",
-    source: "01net",
-    date: "2026-12-26",
-    cat: "Numérique & Société",
-    desc: "À Noël, Léon XIV n'a nommé l'IA qu'une fois, dans une basilique qui a choisi une IA pour traduire ses messes en 60 langues.",
-    auto: true
-  },
-  {
-    id: "tech-1798383540-52",
-    title: "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
-    url: "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
-    source: "Numerama",
-    date: "2026-12-26",
-    cat: "IA & Modèles",
-    desc: "OpenAI affirme que son IA a démontré un problème mathématique vieux de plus de 60 ans. SpaceX a rattrapé le Super Heavy, le propulseur du Starship, juste après le 16e lancement de la fusée. Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs. C'est le récap' sciences de la semaine sur Numerama.",
-    auto: true
-  },
-  {
-    id: "tech-1798295820-0",
-    title: "One company says Congress just gave it a green light for deep-sea mining",
-    url: "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-    source: "The Verge",
-    date: "2026-12-26",
-    cat: "Numérique & Société",
-    desc: "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international ne",
-    auto: true
-  },
 ];
-window.AUTO_TECH_UPDATED = "2026-12-28T18:23:57";
+window.AUTO_TECH_UPDATED = "2026-12-29T16:08:05";
