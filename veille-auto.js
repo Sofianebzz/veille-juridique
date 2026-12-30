@@ -1,5 +1,5 @@
 // Généré automatiquement par GitHub Actions — ne pas modifier.
-// Dernière collecte : 2026-12-29T16:08:01
+// Dernière collecte : 2026-12-30T15:42:24
 window.AUTO_VEILLE = [
   {
     id: "auto-1798482205-62",
@@ -802,4 +802,4 @@ window.AUTO_VEILLE = [
     auto: true
   },
 ];
-window.AUTO_VEILLE_UPDATED = "2026-12-29T16:08:01";
+window.AUTO_VEILLE_UPDATED = "2026-12-30T15:42:24";
